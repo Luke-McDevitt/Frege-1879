@@ -28,9 +28,9 @@ we have:
           yes F(y)
               if follows-in-seq(x, y, f, gamma, beta)
               if inherited(F, f, delta, alpha, 1)
-              if all fa satisfy
+              if (all fa satisfy
                  (F(fa) if f(x, fa))
-              if inherited(F, f, delta, alpha, 1) (=79),
+                 if inherited(F, f, delta, alpha, 1)) (=79),
 
           from which via (5 [replacing
               (a with F(y) 
@@ -51,10 +51,10 @@ we have:
                  if F(x)) (=80),
 
           from which via (74 [replacing
-              (y with a)
+              (y with fa)
           ])::
           we infer: 
           
-          yes F(y) if follows-in-seq(x, y, f, gamma, delta)
+          yes F(y) if follows-in-seq(x, y, f, gamma, beta)
                    if inherited(F, f, delta, alpha, 1)
                    if F(x) (=81).

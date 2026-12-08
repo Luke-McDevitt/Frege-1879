@@ -1,6 +1,6 @@
 we have:
           (69 =)
-          (all fd satisfy
+          yes (all fd satisfy
               ((all fa satisfy 
                     (F(fa) if f(fd, fa)))
                if
@@ -9,6 +9,7 @@ we have:
           inherited(F, f, delta, alpha, 1)
           
           from which via (68 [replacing
+              (fa with fd)
               (f(Gamma) with all fa satisfy (F(fa) if f(Gamma, fa)) if F(Gamma))
               (b with inherited(F, f, delta, alpha, 1))
               (c with x)
@@ -30,8 +31,8 @@ we have:
           yes F(y) if f(x, y)
                    if F(x)
                    if inherited(F, f, delta, alpha, 1)
-                   if (F(y) if f(x, y))
-                   if all fa satisfy (F(fa) if f(x, fa)) (=71),
+                   if (F(y) if f(x, y)
+                       if all fa satisfy (F(fa) if f(x, fa))) (=71),
 
           from which via (58 [replacing
               (f(Gamma) with F(Gamma) if f(x, Gamma))

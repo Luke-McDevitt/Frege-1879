@@ -15,6 +15,6 @@ we have:
           
           yes follows-or-same(x, m, f, gamma, beta)
           if follows-in-seq(y, m, f, gamma, beta)
-          if all fa satisfy (follows-or-same(fx, fa, f, gamma, beta)
+          if all fa satisfy (follows-or-same(x, fa, f, gamma, beta)
                              if f(y, fa))
           (=110).

@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -53,7 +56,7 @@
       <p>This document shows an inference 
 written out in Frege's ‘concept notation’.  The input was:</p>
       <pre>we have: 
-(27=) maybe a if a,
+(27=) yes a if a,
 
 from which via (41
 [replacing: 
@@ -75,7 +78,9 @@ yes a if (a if not a) (=43)</pre>
                <div class="left-label">27</div>
             </div>
             <div class="premise-formula">
-               <img src="f042f_01.svg" alt="(27=) maybe a if a"/>
+               <img src="f042f_01.svg"
+                    alt="(27=) yes a if a"
+                    style="width: 4.07em; height: 2.9em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -88,10 +93,14 @@ yes a if (a if not a) (=43)</pre>
          </div>
          <div class="conclusion">
             <div class="premise-subs">
-               <img src="f042f_st01.svg" alt="[replacing: (a with a if a) ]"/>
+               <img src="f042f_st01.svg"
+                    alt="[replacing: (a with a if a) ]"
+                    style="width: 5.45em; height: 3.7em;"/>
             </div>
             <div class="conclusion-formula">
-               <img src="f042f_02.svg" alt="yes not not (a if a) (=42)"/>
+               <img src="f042f_02.svg"
+                    alt="yes not not (a if a) (=42)"
+                    style="width: 4.73em; height: 2.9em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(42.</div>
@@ -107,10 +116,14 @@ yes a if (a if not a) (=43)</pre>
          </div>
          <div class="conclusion">
             <div class="premise-subs">
-               <img src="f042f_st02.svg" alt="[replacing: (b with not (a if a)) ]"/>
+               <img src="f042f_st02.svg"
+                    alt="[replacing: (b with not (a if a)) ]"
+                    style="width: 5.45em; height: 3.7em;"/>
             </div>
             <div class="conclusion-formula">
-               <img src="f042f_03.svg" alt="yes a if (a if not a) (=43)"/>
+               <img src="f042f_03.svg"
+                    alt="yes a if (a if not a) (=43)"
+                    style="width: 5.39em; height: 4.1em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(43.</div>
@@ -119,6 +132,6 @@ yes a if (a if not a) (=43)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:16:33.291964-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.674-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

@@ -1,1 +1,1 @@
-not ((Alpha if not Beta) if not (not Alpha if Beta))
+not (not (not Alpha if Beta) if (Alpha if not Beta))

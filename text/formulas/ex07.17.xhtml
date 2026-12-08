@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -52,11 +55,13 @@
    <body>
       <p>This document shows a formula 
 written out in Frege's ‘concept notation’.  The input was:</p>
-      <pre>maybe not (Α if not Β if not (not Α if Β))</pre>
+      <pre>maybe not (not (not Α if Β) if (Α if not Β))</pre>
       <hr/>
-      <img src="ex07.17_01.svg" alt="maybe not (Α if not Β if not (not Α if Β))"/>
+      <img src="ex07.17_01.svg"
+           alt="maybe not (not (not Α if Β) if (Α if not Β))"
+           style="width: 5.83em; height: 5.3em;"/>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:13:35.934476-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:50.282-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

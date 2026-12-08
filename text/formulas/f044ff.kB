@@ -16,7 +16,7 @@ we have: (43=)
                 if (a if not c)
                 if (c if not a if (a if not c)) (=45)
 
-          from which via (33 [replacing (b with c)]):
+          from which via (33 [replacing (b with c)])::
           we infer: |p48|
 
           yes a if (a if c)

@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -53,7 +56,7 @@
       <p>This document shows an inference 
 written out in Frege's ‘concept notation’.  The input was:</p>
       <pre>we have: 
-(1=) maybe b if c if b,
+(1=) yes b if c if b,
 
 from which via (9
 [replacing: 
@@ -67,10 +70,14 @@ yes a if b if (a if (b if c)) (=11)</pre>
          <div class="premise">
             <div class="premise-label">
                <div class="left-label">1</div>
-               <img src="f011_st01.svg" alt="[replacing: (a with b) (b with c) ]"/>
+               <img src="f011_st01.svg"
+                    alt="[replacing: (a with b) (b with c) ]"
+                    style="width: 3.05em; height: 3.7em;"/>
             </div>
             <div class="premise-formula">
-               <img src="f011_01.svg" alt="(1=) maybe b if c if b"/>
+               <img src="f011_01.svg"
+                    alt="(1=) yes b if c if b"
+                    style="width: 5.39em; height: 4.1em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -83,10 +90,14 @@ yes a if b if (a if (b if c)) (=11)</pre>
          </div>
          <div class="conclusion">
             <div class="premise-subs">
-               <img src="f011_st02.svg" alt="[replacing: (b with b if c) (c with b) ]"/>
+               <img src="f011_st02.svg"
+                    alt="[replacing: (b with b if c) (c with b) ]"
+                    style="width: 5.45em; height: 4.9em;"/>
             </div>
             <div class="conclusion-formula">
-               <img src="f011_02.svg" alt="yes a if b if (a if (b if c)) (=11)"/>
+               <img src="f011_02.svg"
+                    alt="yes a if b if (a if (b if c)) (=11)"
+                    style="width: 6.71em; height: 6.5em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(11.</div>
@@ -95,6 +106,6 @@ yes a if b if (a if (b if c)) (=11)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:15:56.68234-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.254-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

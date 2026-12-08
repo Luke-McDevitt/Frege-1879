@@ -1,9 +1,9 @@
 we have:
           (115=)
           yes (all fe satisfy
-              all fd satisfy
-              (all fa satisfy (fa equiv fe) if f(fd, fa))
-              if f(fd, fe))
+              (all fd satisfy
+              ((all fa satisfy ((fa equiv fe) if f(fd, fa)))
+              if f(fd, fe))))
               
               EQUIV
 
@@ -11,8 +11,8 @@ we have:
           
           from which via (68 [replacing
               (f(Gamma) with all fd satisfy
-                             (all fa satisfy (fa equiv Gamma) if f(fd, fa))
-                             if f(fd, Gamma))
+                             ((all fa satisfy ((fa equiv Gamma) if f(fd, fa)))
+                             if f(fd, Gamma)))
               (b with unambiguous(f, delta, epsilon))
               (c with x)
               (fa with fe)
@@ -89,7 +89,7 @@ we have:
               (d with f(y, x))
               (e with unambiguous(f, delta, epsilon))
               (a with follows-or-same(x, a, f, gamma, beta))
-          ])::
+          ]):
           we infer: |p79|
           
           yes follows-or-same(x, a, f, gamma, beta)
@@ -104,9 +104,8 @@ we have:
           ])::
           we infer: 
           
-          yes all fa satisfy
-                  (follows-or-same(x, fa, f, gamma, beta)
-                  if f(y, fa))
+          yes follows-or-same(x, a, f, gamma, beta)
+              if f(y, a)
               if f(y, x)
               if unambiguous(f, delta, epsilon)
           (=122).

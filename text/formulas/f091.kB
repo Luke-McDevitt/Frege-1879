@@ -3,7 +3,7 @@ we have:
                  (f with FF)
                  (x with y)
                  (g(Gamma) withf(x, Gamma))
-                 (m with inherited(F, f, delta, alpha, 1))
+                 (m with inherited(FF, f, delta, alpha, 1))
           ] =) yes all FF satisfy
                        (FF(y) 
                        if all fa satisfy (FF(fa) if f(x, fa))
@@ -15,5 +15,5 @@ we have:
           ]):
           we infer: 
 
-          follows-in-seq(x, y, f, gamma, beta)
+          yes follows-in-seq(x, y, f, gamma, beta)
           if f(x, y) (=91).

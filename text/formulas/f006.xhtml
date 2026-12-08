@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -53,7 +56,7 @@
       <p>This document shows an inference 
 written out in Frege's ‘concept notation’.  The input was:</p>
       <pre>we have: 
-(5=) yes a if b if (b if d) if (a if b),
+(5=) yes a if d if (b if d) if (a if b),
 
 from which via (5
 [replacing: 
@@ -67,10 +70,14 @@ yes a if d if (b if d) if c if (a if b if c) (=6)</pre>
          <div class="premise">
             <div class="premise-label">
                <div class="left-label">5</div>
-               <img src="f006_st01.svg" alt="[replacing: (c with d) ]"/>
+               <img src="f006_st01.svg"
+                    alt="[replacing: (c with d) ]"
+                    style="width: 3.05em; height: 2.5em;"/>
             </div>
             <div class="premise-formula">
-               <img src="f006_01.svg" alt="(5=) yes a if b if (b if d) if (a if b)"/>
+               <img src="f006_01.svg"
+                    alt="(5=) yes a if d if (b if d) if (a if b)"
+                    style="width: 6.71em; height: 7.7em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -84,11 +91,13 @@ yes a if d if (b if d) if c if (a if b if c) (=6)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f006_st02.svg"
-                    alt="[replacing: (a with a if d if (b if d)) (b with a if b) ]"/>
+                    alt="[replacing: (a with a if d if (b if d)) (b with a if b) ]"
+                    style="width: 6.65em; height: 8.5em;"/>
             </div>
             <div class="conclusion-formula">
                <img src="f006_02.svg"
-                    alt="yes a if d if (b if d) if c if (a if b if c) (=6)"/>
+                    alt="yes a if d if (b if d) if c if (a if b if c) (=6)"
+                    style="width: 8.03em; height: 10.1em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(6.</div>
@@ -97,6 +106,6 @@ yes a if d if (b if d) if c if (a if b if c) (=6)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:15:49.078101-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.176-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

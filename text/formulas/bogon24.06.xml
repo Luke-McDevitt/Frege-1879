@@ -1,0 +1,3 @@
+<!-- Hand-written (2026-12): the irregular form Frege prints on p. 57 to
+     show what has no sense.  The grammar does not accept it (bogon24.06.kB);
+     @property-on="first" puts F on the upper letter (svg-x-kb.xsl, sec. 4). --><mention><leaf><is-inherited property-on="first"><property>F</property><function><var>f</var></function><dummy-var>α</dummy-var><dummy-var>δ</dummy-var><order-argument>2</order-argument></is-inherited></leaf></mention>

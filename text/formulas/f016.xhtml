@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -53,7 +56,7 @@
       <p>This document shows an inference 
 written out in Frege's ‘concept notation’.  The input was:</p>
       <pre>we have: 
-(12=) yes a if c if b if c if (a if b if c if d),
+(12=) yes a if c if b if d if (a if b if c if d),
 
 from which via (5
 [replacing: 
@@ -71,7 +74,8 @@ yes a if c if b if d if e if (a if b if c if d if e) (=16)</pre>
             </div>
             <div class="premise-formula">
                <img src="f016_01.svg"
-                    alt="(12=) yes a if c if b if c if (a if b if c if d)"/>
+                    alt="(12=) yes a if c if b if d if (a if b if c if d)"
+                    style="width: 8.03em; height: 10.1em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -85,11 +89,13 @@ yes a if c if b if d if e if (a if b if c if d if e) (=16)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f016_st01.svg"
-                    alt="[replacing: (a with a if c if b if d) (b with a if b if c if d) (c with e) ]"/>
+                    alt="[replacing: (a with a if c if b if d) (b with a if b if c if d) (c with e) ]"
+                    style="width: 7.85em; height: 12.1em;"/>
             </div>
             <div class="conclusion-formula">
                <img src="f016_02.svg"
-                    alt="yes a if c if b if d if e if (a if b if c if d if e) (=16)"/>
+                    alt="yes a if c if b if d if e if (a if b if c if d if e) (=16)"
+                    style="width: 9.35em; height: 12.5em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(16.</div>
@@ -98,6 +104,6 @@ yes a if c if b if d if e if (a if b if c if d if e) (=16)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:16:01.263629-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.342-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

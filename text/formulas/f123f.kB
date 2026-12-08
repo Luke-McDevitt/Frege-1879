@@ -30,7 +30,7 @@ we have:
                           (follows-or-same(x, fa, f, gamma, beta)
                           if f(y, fa))) (=123),
           
-          from which via (110):
+          from which via (110)::
           we infer: |p80|
           
           yes follows-or-same(x, m, f, gamma, beta)

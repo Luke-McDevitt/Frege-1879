@@ -28,7 +28,7 @@
 <!ENTITY fraktur-d "&#x1D521;">
 <!ENTITY fe        "&#x1D522;">
 <!ENTITY fraktur-e "&#x1D522;">
-<!ENTITY FF        "&#x1D509;𝔉">
+<!ENTITY FF        "&#x1D509;"><!-- 𝔉 -->
 
 <!ENTITY Alpha  "<ident>&#x0391;</ident>">
 <!ENTITY Beta   "<ident>&#x0392;</ident>">
@@ -101,7 +101,7 @@
           <seg rend="halfspaced">DES REINEN DENKENS.</seg>
           <seg rend="vsmall">VON</seg>
           <seg rend="middle narrow">D<hi rend="sup">R.</hi> GOTTLOB FREGE,</seg>
-          <seg rend="vvsmall">PRIVANTDOCENTEN DER MATHEMATIK AN DER UNIVERSITÄT JENA.</seg>
+          <seg rend="vvsmall">PRIVATDOCENTEN DER MATHEMATIK AN DER UNIVERSITÄT JENA.</seg>
         </p>
         <p>
           <seg rend="foo">Halle <hi rend="sup">a</hi>/S.</seg>
@@ -142,8 +142,8 @@
         <byline>
           <seg>von</seg>
           <docAuthor>
-            <name type="person">Dr. Gottlob Frege</name>.
-            <seg rend="vvsmall">Privantdocenten der Mathematik an der Universität Jena.</seg>
+            <name type="person">Dr. Gottlob Frege</name>,
+            <seg rend="vvsmall">Privatdocenten der Mathematik an der Universität Jena.</seg>
           </docAuthor>
         </byline>
         <docImprint>
@@ -158,14 +158,15 @@
       <div type="tpverso">
         <p>Das Recht der Uebersetzung in fremde Sprachen bleibt vorbehalten.</p>
       </div>
+      <pb n="[III]"/>
       <div type="Vorwort">
         <head>Vorwort.</head>
         <p>
           Das Erkennen einer wissenschaftlichen Wahrheit
-          durschläuft in der Regel mehre Stufen der Sicherheit.  Zuerst
+          durchläuft in der Regel mehre Stufen der Sicherheit.  Zuerst
           vielleicht aus einer ungenügenden Zahl von Einzelfällen errathen,
           wird der allgemeine Satz nach und nach sicherer befestigt,
-          indem er durch Schussketten mit andern Wahrheiten Verbindung
+          indem er durch Schlussketten mit andern Wahrheiten Verbindung
           erhält, sei es dass aus ihm Folgerungen abgeleitet werden, die
           auf andere Weise Bestätigung finden, sei es dass er umgekehrt
           als Folge schon feststehender Sätze erkannt wird.  Es kann
@@ -179,9 +180,9 @@
           rein logische, welche, von der besondern Beschaffenheit der Dinge
           absehend, sich allein auf die Gesetze gründet, auf denen alle
           Erkenntnis beruht.  Wir theilen danach alle Wahrheiten, die einer
-          Begründung bedürfen, in zwei Arten, indem der Beweis bei dem
+          Begründung bedürfen, in zwei Arten, indem der Beweis bei den
           einen rein logisch vorgehen kann, bei den andern sich auf
-          Erfahrungsthatsahen stützen muss.  Es ist aber wohl vereinbar,
+          Erfahrungsthatsachen stützen muss.  Es ist aber wohl vereinbar,
           dass ein Satz zu der ersteren Art gehört und doch ohne
           Sinnesthätigkeit nie in einem menschlichen Geiste zum Bewusstsein
           kommen könnte.<note n="*)" place="foot">
@@ -189,20 +190,20 @@
           den uns bekannten Wesen möglich ist, so gilt das Letztere von allen
           Urtheilen.</p></note>  Also nicht die psychologische
           Entstehungsweise, sondern die vollkommenste Art der Beweisführung liegt
-          <!-- <skel type="signature">*</skel> --><pb n="IV"/>der
+          <fw type="sig" place="bottom">*</fw><pb n="IV"/>der
           Eintheilung zu Grunde. Indem ich mir nun die Frage
           vorlegte, zu welcher dieser beiden Arten die arithmetischen
           Urtheile gehörten, musste ich zunächst versuchen, wie weit man
           in der Arithmetik durch Schlüsse allein gelangen könnte, nur
-          gestützt auf die Gesetze des Denkens die über allen
+          gestützt auf die Gesetze des Denkens, die über allen
           Besonderheiten erhaben sind. Der Gang war hierbei dieser, dass ich
-          zuerst den Begriff der anordnung in einer Reihe auf die
-          <emph>logische</emph> Folge zurüclkzuführen suchte, um von hier aus zum
+          zuerst den Begriff der Anordnung in einer Reihe auf die
+          <emph>logische</emph> Folge zurückzuführen suchte, um von hier aus zum
           Zahlbegriff fortzuschreiten.  Damit sich hierbei nicht
           unbemerkt etwas Anschauliches eindrängen könnte, musste Alles auf
           die Lückenlosigkeit der Schlusskette ankommen.  Indem ich
           diese Forderung auf das strengste zu erfüllen trachtete, fand
-          ich ein Hindernis in der Unzulänglichkeit der Sprache, die bie
+          ich ein Hindernis in der Unzulänglichkeit der Sprache, die bei
           aller entstehenden Schwerfälligkeit des Ausdruckes doch, je
           verwickelter die Beziehungen wurden, desto weniger die
           Genauigkeit erreichen liess, welche mein Zweck verlangte.  Aus
@@ -218,15 +219,15 @@
           Sinne behalten werden, wenn man das Wesen meiner
           Formelsprache richtig auffassen will.  Hieraus ergab sich auch der
           Name <mentioned rend="99l 66u">Begriffsschrift</mentioned>.  Da ich mich fürs erste auf den
-          Ausdruck solcher Beziehnungen beschränkt habe, die von der
+          Ausdruck solcher Beziehungen beschränkt habe, die von der
           besonderen Beschaffenheit der Dinge unabhängig sind, so konnte
           ich auch den Ausdruck <mentioned rend="99l 66u">Formelsprache des reinen Denkens</mentioned>
           gebrauchen.  Die Nachbildung der arithmetischen Formelsprache,
           die ich auf dem Titel angedeutet habe, bezieht sich mehr auf
           die Grundgedanken als die Einzelgestaltung.  Jene Bestrebungen,
           durch Auffassung des Begriffs als Summe seiner Merkmale
-          eine künstlich Aehnlichkeit herzustellen, haben mir dabei
-          durchas fern gelegen.  Am unmittelbarsten berührt sich meine
+          eine künstliche Aehnlichkeit herzustellen, haben mir dabei
+          durchaus fern gelegen.  Am unmittelbarsten berührt sich meine
           Formelsprache mit der arithmetischen in der Verwendungsweise
           der Buchstaben.
         </p>
@@ -236,10 +237,10 @@
           Lebens glaube ich am deutlichsten machen zu können, wenn
           ich es mit dem des Mikroskops zum Auge vergleiche.  Das
           Letztere hat durch den Umfang seiner Anwendbarkeit, durch
-          die Beweglichkeit, mit der es sich den vershiedensten
+          die Beweglichkeit, mit der es sich den verschiedensten
           Umständen anzuschmiegen weiss, eine grosse Ueberlegenheit vor
           dem Mikroskop.  Als optischer Apparat betrachtet, zeigt es
-          freilich viele Unvollkommenheiten, die nur in Folge siner
+          freilich viele Unvollkommenheiten, die nur in Folge seiner
           innigen Verbindung mit dem geistigen Leben gewöhnlich
           unbeachtet bleiben.  Sobald aber wissenschaftliche Zwecke grosse
           Anforderungen an die Schärfe der Unterscheidung stellen, zeigt
@@ -264,7 +265,7 @@
         </p>
         <p>
           Auch <name type="person" rend="spaced">Leibniz</name
-          > had die Vortheile einer angemessenen
+          > hat die Vortheile einer angemessenen
           Bezeichnungsweise erkannt, vielleicht überschätzt.  Sein Gedanke
           einer allgemeinen Charakteristik, eines <foreign xml:lang="lat"
           >calculus philosophicus</foreign>
@@ -276,7 +277,7 @@
           hinausgelangen können.  Die Begeisterung, welche seinen
           Urheber bei der Erwägung ergriff, welch' unermessliche
           Vermehrung der geistigen Kraft der Menschheit aus einer die
-          Sachen selbst treffenden Beeichnungsweise entspringen würde,
+          Sachen selbst treffenden Bezeichnungsweise entspringen würde,
           liess ihn die Schwierigkeiten zu gering schätzen, die einem
           <pb n="VI"/>solchen Unternehmen entgegenstehen.  Wenn aber auch dies
           hohe Ziel mit Einem Anlaufe nicht erreicht werden kann, so
@@ -292,19 +293,19 @@
           benachbart ist.  Von hier aus lässt sich daher mit der grössten
           Aussicht auf Erfolg eine Ausfüllung der Lücken der bestehenden
           Formelsprachen, eine Verbindung ihrer bisher getrennten
-          Gebiete zu dem Bereich einer einzigen und eine Ausdehnung
+          Gebiete zu dem Bereiche einer einzigen und eine Ausdehnung
           auf Gebiete ins Werk setzen, die bisher einer solchen
           ermangelten.
         </p>
         <p>
-          Ich verspreche mir überall da eine erfolgeicheAnwendung
+          Ich verspreche mir überall da eine erfolgreiche Anwendung
           meiner Begriffsschrift, wo ein besonderer Werth auf die
           Bündigkeit der Beweisführung gelegt werden muss, wie bei der
           Grundlegung der Differential- und Integralrechnung.
         </p>
         <p>
           Noch leichter scheint es mir zu sein, das Gebiet dieser
-          formelsprache auf Geometrie auszudehnen.  Es müssten nur
+          Formelsprache auf Geometrie auszudehnen.  Es müssten nur
           für die hier vorkommenden anschaulichen Verhältnisse noch
           einige Zeichen hinzugefügt werden. Auf diese Weise würde
           man eine Art von <foreign>analysis situs</foreign> erhalten.
@@ -312,7 +313,7 @@
         <p>
           Der Uebergang zu der reinen Bewegungslehre und weiter
           zur Mechanik und Physik möchte sich hier anschliessen.  In
-          den letzteren Gebieten, wo neben der Danknothwendigkeit die
+          den letzteren Gebieten, wo neben der Denknothwendigkeit die
           Naturnothwendigkeit sich geltend macht, ist am ehesten eine
           Weiterentwickelung der Bezeichnungsweise mit dem Fortschreiten
           der Erkenntnis vorauszusehen.  Deshalb braucht man aber
@@ -322,7 +323,7 @@
         <p>
           Wenn es eine Aufgabe der Philosophie ist, die Herrschaft
           des Wortes über den menschlichen Geist zu brechen, indem sie
-          die Täuschungen aufdecket, die durch den Sprachgebrauch über
+          die Täuschungen aufdeckt, die durch den Sprachgebrauch über
           die Beziehungen der Begriffe oft fast unvermeidlich entstehen,
           indem sie den Gedanken von demjenigen befreit, womit ihn
           <pb n="VII"/>allein die Beschaffenheit des sprachlichen Ausdrucksmittels
@@ -331,7 +332,7 @@
           können.  Freilich giebt auch sie, wie es bei einem äussern
           Darstellungsmittel wohl nicht anders möglich ist, den Gedanken
           nicht rein wieder; aber einerseits kann man diese Abweichungen
-          auf das Unvermeidliche und Unschädliche beschränken¸
+          auf das Unvermeidliche und Unschädliche beschränken,
           andrerseits ist schon dadurch, dass sie ganz andrer Art sind als die
           der Sprache eigenthümlichen, ein Schutz gegen eine einseitige
           Beeinflussung durch eines dieser Ausdrucksmittel gegeben.
@@ -341,8 +342,8 @@
           wie mir scheint, gefördert.  Ich hoffe, dass die Logiker, wenn
           sie sich durch den ersten Eindruck des Fremdartigen nicht
           zurückschrecken lassen, den Neuerungen, zu denen ich durch
-          einer der Sache selbst innewohnende Nothwendigkeit getrieben
-          wude, ihre Zustimmung nicht verweigern werden.  Diese
+          eine der Sache selbst innewohnende Nothwendigkeit getrieben
+          wurde, ihre Zustimmung nicht verweigern werden.  Diese
           Abweichungen vom Hergebrachten finden ihre Rechtfertigung darin,
           dass die Logik sich bisher immer noch zu eng  an Sprache
           und Grammatik angeschlossen hat.  Insbesondere glaube ich,
@@ -360,21 +361,21 @@
         <p>
           Die in <ref>§ 6</ref> ausgesprochene Beschränkung auf eine einzige
           Schlussweise wird dadurch gerechtfertigt, dass bei der
-          <emph>Grundlegung</emph> einer solchen Begriffsschrit die Urbestandtheile so
+          <emph>Grundlegung</emph> einer solchen Begriffsschrift die Urbestandtheile so
           einfach wie möglich genommen werden müssen, wenn
           Uebersichtlichkeit und Ordnung geschaffen werden sollen.  Dies
-          schliesset nicht aus, dass <emph>später</emph> Uebergänge von mehren
+          schliesst nicht aus, dass <emph>später</emph> Uebergänge von mehren
           Urtheilen zu einem neuen, die bei dieser einzigen Schlussweise
           nur in mittelbarer Weise möglich sind, der Abkürzung wegen
           in unmittelbare verwandelt werden.  In der That möchte sich
           dies bei einer spätern Anwendung empfehlen. Dadurch würden
-          dann weitere Schlusweisen entstehen.
+          dann weitere Schlussweisen entstehen.
         </p>
         <pb n="VIII"/>
         <p>
           Nachträglich habe ich bemerkt, dass die Formeln <ref>(31)</ref> und
           <ref>(41)</ref> in die einzige
-          <formula xml:id="exvw.01">yes (not not a EQUIV a)</formula>
+          <formula xml:id="exvw.01">yes [(not not a) EQUIV a]</formula>
           zusammengezogen werden können, wodurch noch einige
           Vereinfachungen möglich werden.
         </p>
@@ -382,12 +383,12 @@
           Die Arithmetik, wie ich im Anfange bemerkt habe, ist der
           Ausgangspunkt des Gedankenganges gewesen, der mich zu
           meiner Begriffsschrift geleitet hat.  Auf diese Wissenschaft
-          denke ich sie daher auch erst anzuwenden, indem ich ihre
+          denke ich sie daher auch zuerst anzuwenden, indem ich ihre
           Begriffe weiter zu zergliedern und ihre Sätze tiefer zu
-          begründen such.  Vorläufig habe ich im dritten Abschnitte einiges
+          begründen suche.  Vorläufig habe ich im dritten Abschnitte einiges
           von dem mitgetheilt, was sich in dieser Richtung bewegt.  Die
           weitere Verfolgung des angedeuteten Weges, die Beleuchtung
-          der Begriffe er Zahl, der Grösse, u.s.w. sollen den Gegenstand fernerer Untersuchungen bilden, mit denen ich
+          der Begriffe der Zahl, der Grösse u.s.w. sollen den Gegenstand fernerer Untersuchungen bilden, mit denen ich
           unmittelbar nach dieser Schrift hervortreten werde.
         </p>
         <dateline>
@@ -396,9 +397,9 @@
       </div>
       <pb n="[IX]"/>
       <div type="toc">
-        <head rend="spaced">INHALT</head>
+        <head rend="spaced">Inhalt.</head>
         <list>
-          <item><p>I. Erklärung der Bezeichnungen. Sctte</p>
+          <item><p>I. Erklärung der Bezeichnungen.</p>
           <table>
             <row><cell/><cell/><cell>Seite</cell></row>
             <row>
@@ -411,7 +412,7 @@
             </row>
             <row>
               <cell>§ 2.</cell>
-              <cell>Beurtheilbarkeit eines Inhalts. Inhalttsstrich, Urtheilsstrich</cell>
+              <cell>Beurtheilbarkeit eines Inhalts. Inhaltsstrich, Urtheilsstrich</cell>
               <cell>1</cell>
             </row>
             <row>
@@ -469,24 +470,24 @@
               <cell>Gebrauch der Buchstaben als Functionszeichen. <q>A hat die
               Eigenschaft Φ.</q> <q>B steht in der Ψ-Beziehung zu A.</q> <q>B ist
               Ergebnis einer Anwendung des Verfahrens Ψ auf den
-              Gegenstand A.</q> Das Functionszeichen ais Argument.</cell>
+              Gegenstand A.</q> Das Functionszeichen als Argument.</cell>
               <cell>18</cell>
             </row>
             <row>
-              <cell cols="3" rend="grphead">Die Allgemeinheit</cell>
+              <cell cols="3" rend="grphead">Die Allgemeinheit.</cell>
             </row>
             <row>
               <cell>§ 11.</cell>
               <cell>Deutsche Buchstaben. Die Höhlung des Inhaltsstriches. <!-- Er- -->
               <pb n="X"/>
-              Erzetzbarkeit der deutschen Buchstaben. Gebiet derselben.
+              Ersetzbarkeit der deutschen Buchstaben. Gebiet derselben.
               Lateinische Buchstaben</cell>
               <cell>19</cell>
             </row>
             <row>
               <cell>§ 12.</cell>
               <cell>Es giebt einige Dinge, die nicht &mdash;. Es gibt kein &mdash;. Es
-              giebt einige &mdash;.  Jedes. Alle. Ursächliche Zusanmenhänge.
+              giebt einige &mdash;.  Jedes. Alle. Ursächliche Zusammenhänge.
               Kein. Einige nicht. Einige. Es ist möglich, dass &mdash;.  Tafel
               der logischen Gegensätze</cell>
               <cell>22</cell>
@@ -558,7 +559,7 @@
               </row>
               <row>
                 <cell>§ 24.</cell>
-                <cell>Die Vererbung. Verdoppelung des Urtheitsstriches. Kleine
+                <cell>Die Vererbung. Verdoppelung des Urtheilsstriches. Kleine
                 griechische Buchstaben</cell>
                 <cell>55</cell>
               </row>
@@ -584,7 +585,7 @@
               </row>
               <row>
                 <cell>§ 29.</cell>
-                <cell><q>z gehört der mit x anfangendon f-Reihe an.</q> Erklärung
+                <cell><q>z gehört der mit x anfangenden f-Reihe an.</q> Erklärung
                 und Folgerungen</cell>
                 <cell>71</cell>
               </row>
@@ -604,17 +605,18 @@
       </div>
     </front>
     <body>
+      <pb n="1"/>
       <div n="I">
         <head>I. Erklärung der Bezeichnungen.</head>
         <div n="§ 1.">
           <p>
-            Die in der allgemeinen Grössenlehre gebräulichen
+            Die in der allgemeinen Grössenlehre gebräuchlichen
             Zeichen zerfallen in zwei Arten.  Die erstere umfasst die
             Buchstaben, von denen jeder entweder eine unbestimmt gelassene Zahl
-            oder eine unbestimmte gelassene Function vertritt.  Dies
-            Unbestimmtheit macht es möglich die Buchstaben zum Ausdruck der
+            oder eine unbestimmt gelassene Function vertritt.  Diese
+            Unbestimmtheit macht es möglich die Buchstaben zum Ausdrucke der
             Allgemeingiltigkeit von Sätzen zu verwenden wie in
-            <q type="block"><p>(<ident>a</ident> + <ident>b</ident>)<ident>c</ident> = <ident>a</ident><ident>c</ident> + <ident>b</ident><ident>c</ident></p></q>
+            <q type="block"><p>(<ident>a</ident> + <ident>b</ident>)<ident>c</ident> = <ident>a</ident><ident>c</ident> + <ident>b</ident><ident>c</ident>.</p></q>
             Die andere Art umfasst solche Zeichen wie +, -, &#x221A;, 0, 1, 2,
             von denen jedes seine eigenthümliche Bedeutung hat.
           </p>
@@ -630,7 +632,7 @@
             bestimmten Sinn haben</emph>.  Die erstern sind die <emph>Buchstaben</emph>, und diese
             sollen hauptsächlich zum Ausdrucke der <emph>Allgemeinheit</emph> dienen.
             Bei aller Unbestimmtheit muss aber daran festgehalten werden,
-            dass ein Buchstabe die Bedeutung, welche man ihm einmail gegeben
+            dass ein Buchstabe die Bedeutung, welche man ihm einmal gegeben
             hat, in demselben Zusammenhange <emph>beibehält</emph>.          
           </p>
         </div>
@@ -640,12 +642,12 @@
             <p>
               Ein Urtheil werde immer mit Hilfe des Zeichens
               <formula xml:id="ex02.01">yes nil</formula>
-              ausgedrücket, welches links von dem Zeichen oder der
+              ausgedrückt, welches links von dem Zeichen oder der
               Zeichenverbindung steht, die den Inhalt des Urtheils angiebt.  Wenn man
               den kleinen senkrechten Strich am linken Ende des wagerechten
-              <!-- <skel type="signature"><name>Frege</name>, Formelsprache I*</skel> -->
+              <fw type="norm" place="bottom">Frege, Formelsprache.</fw><fw type="sig" place="bottom">1</fw>
               <pb n="2"/>
-              <emph>forlässt</emph>, so soll dies das Urtheil in eine <emph>blosse
+              <emph>fortlässt</emph>, so soll dies das Urtheil in eine <emph>blosse
               Vorstellungsverbindung</emph> verwandeln, von welcher der Schreibende nicht ausdrückt,
               ob er ihr Wahrheit zuerkenne oder nicht.  Bedeute z.B.
               <formula xml:id="ex02.02">yes Alpha</formula><note n="*)" place="foot"><p>
@@ -664,15 +666,15 @@
             </p>
             <p>
               Nicht jeder Inhalt kann durch das vor sein Zeichen gesetzte <formula xml:id="ex02.04" rend="inline">yes nil</formula> ein Urtheil werden, z.B. nicht die Vorstellung <mentioned rend="99l 66u">Haus</mentioned>.
-              Wir unterscheoiden daher <term>beurtheilbare</term> und <term>unbeurtheilbare</term> Inhalte<note n="**)" place="foot"><p>
+              Wir unterscheiden daher <term>beurtheilbare</term> und <term>unbeurtheilbare</term> Inhalte<note n="**)" place="foot"><p>
               Dagegen wäre der Umstand, dass es Häuser (oder ein Haus)
               giebt (vgl. <ref>§ 12</ref>), ein beurtheilbarer Inhalt.  Von diesem ist aber die
-              Vorstellung <mentioned>Haus</mentioned> nur ein Theil.  Man könnte in dem Satze: <q>das Haus des Priamus war von Holz</q> an die Stelle von <q>Haus</q> nicht <q>Umstand das es ein Haus giebt</q> einsetzen. &mdash; Ein Beispiel anderer Art für einen
+              Vorstellung <mentioned>Haus</mentioned> nur ein Theil.  Man könnte in dem Satze: <q>das Haus des Priamus war von Holz</q> an die Stelle von <q>Haus</q> nicht <q>Umstand, dass es ein Haus giebt</q> einsetzen. &mdash; Ein Beispiel anderer Art für einen
               unbeurtheilbaren Inhalt siehe bei <ref>Formel 81</ref>.
-              </p></note>
+              </p></note>.
             </p>
             <p>
-              <emph>Der wagerechte Strich,</emph> aus dem das Zeichen <formula xml:id="ex02.05" rend="inline">yes nil</formula> gebilden
+              <emph>Der wagerechte Strich,</emph> aus dem das Zeichen <formula xml:id="ex02.05" rend="inline">yes nil</formula> gebildet
               ist, <emph>verbindet die darauf folgenden Zeichen zu einem Ganzen, und
               auf dies Ganze bezieht sich die Bejahung, welche durch den
               senkrechten Strich am linken Ende des wagerechten ausgedrückt wird</emph>.
@@ -695,7 +697,7 @@
             die Griechen über die Perser</q> und <q>bei Plataeae wurden die
             Perser von den Griechen besiegt</q> unterscheiden sich in der erstern
             Weise.  Wenn man nun auch eine geringe Verschiedenheit des
-            Sinnes erkenne kann, so ist doch die Uebereinstimmung
+            Sinnes erkennen kann, so ist doch die Uebereinstimmung
             überwiegend.  Ich nenne nun denjenigen Theil des Inhaltes, der in
             beiden <emph>derselbe</emph> ist, den <term>begrifflichen Inhalt</term>.  Da <emph>nur dieser</emph> für
             die Begriffsschrift von Bedeutung ist, so braucht sie keinen
@@ -712,7 +714,7 @@
             Zusammenhanges zu erleichtern.  Alle Erscheinungen nun in der
             Sprache, die nur aus der Wechselwirkung des Sprechenden und
             des Hörenden hervorgehen, indem der Sprechende z.B. auf die
-            Erwartungen des Hörenden Rücksicht nimmt und diese schen vor
+            Erwartungen des Hörenden Rücksicht nimmt und diese schon vor
             dem Aussprechen eines Satzes auf die richtige Fährte zu bringen
             sucht, haben in meiner Formelsprache nichts Entsprechendes, weil
             im Urtheile hier nur das in Betracht kommt, was auf die <emph>möglichen
@@ -728,7 +730,7 @@
             ist eine Thatsache</q>.  Hier kann man zwar auch, wenn man will,
             Subject und Prädicat unterscheiden, aber das Subject enthält den
             ganzen Inhalt, und das Prädicat hat nur den Zweck, diesen als
-            <!-- <skel>1*</skel>--><pb n="4"/>Urtheil hinzustellen.  <emph
+            <fw type="sig" place="bottom">1*</fw><pb n="4"/>Urtheil hinzustellen.  <emph
             >Eine solche Sprache würde nur ein einziges
             Prädicat für alle Urtheile haben, nämlich <q>ist eine Thatsache</q>.</emph>
             Man sieht, dass im gewöhnlichen Sinne von Subject und Prädicat
@@ -751,9 +753,9 @@
             Unterscheidungen, welche man in Bezug auf Urtheile macht, für
             unsere Zwecke erläutern.</p>
             <p>Man unterscheidet <term>allgemeine</term> und <term>besondere</term> Urtheile:  dies
-            ist eigentlich kein Unterschied er Urtheile, sondern der Inhalte.
+            ist eigentlich kein Unterschied der Urtheile, sondern der Inhalte.
             <emph>Man sollte sagen:  <q>ein Urtheil von allgemeinem Inhalte</q>, <q>ein
-            Urtheil von besonderm Inhalte</q>.</emph>  Dies Eigenschaften kommen
+            Urtheil von besonderm Inhalte</q>.</emph>  Diese Eigenschaften kommen
             nämlich dem Inhalte auch zu, wenn er <emph>nicht</emph> als Urtheil hingestellt wird,
             sondern als Satz. (Siehe <ref>§ 2</ref>).</p>
             <p>Dasselbe gilt von der Verneinung.  In einem indirecten Beweise
@@ -802,7 +804,7 @@
               <item n="4)"><p>&Alpha; wird verneint und &Beta; wird verneint.</p></item>
             </list></p>
             <p><formula xml:id="ex05.01">yes Alpha if Beta</formula>
-            bedeutet nun das Urtheil, <emph>das die dritte dieser Möglichkeiten
+            bedeutet nun das Urtheil, <emph>dass die dritte dieser Möglichkeiten
             nicht stattfinde, sondern eine der drei andern</emph>.  Wenn
             <formula xml:id="ex05.02">maybe Alpha if Beta</formula>
             verneint wird, so besagt dies demnach, dass die dritte Möglichkeit
@@ -847,7 +849,7 @@
             <p>Der senkrechte Strich, welcher die beiden wagerechten
             verbindet, heisse <term>Bedingungsstrich</term>.  Der links vom Bedingungsstriche
             befindliche Theil des oberen wagrechten Striches ist der
-            Inhaltsstrich für den eben erklärte Bedeutung der Zeichenverbindung
+            Inhaltsstrich für die eben erklärte Bedeutung der Zeichenverbindung
             <formula xml:id="ex05.07">maybe Alpha if Beta</formula>;<?typog display+punct ?>
             an diesem wird jedes Zeichen angebracht, das sich auf den
             Gesammtinhalt des Ausdruckes beziehen soll.  Der zwischen &Alpha; und
@@ -856,7 +858,7 @@
             ist der Inhaltsstrich von &Beta;.</p>
             <p>Hiernach ist leicht zu erkennen, dass
             <formula xml:id="ex05.08">yes Alpha if Beta if Gamma</formula>
-            <pb n="7"/>den Fall leugnet, wo &Alpha; verneint, &Beta; und &Gamma; bejaht werden.  Man
+            <pb n="7"/>den Fall leugnet, wo &Alpha; verneint, &Beta; und &Gamma; bejaht würden.  Man
             muss dies aus
             <?typog paired-display formulas ?>
             <formula xml:id="ex05.09">Alpha if Beta</formula> und &Gamma;
@@ -865,17 +867,17 @@
             aus &Alpha; und &Beta;.  Zunächst haben wir daher die Verneinung des
             Falles, wo
             <formula xml:id="ex05.11">Alpha if Beta</formula>
-            verneint und &Gamma; bejaht wird.  Die Verneinung von
+            verneint, und &Gamma; bejaht wird.  Die Verneinung von
             <formula xml:id="ex05.12">Alpha if Beta</formula>
             bedeutet aber, dass &Alpha; verneint und &Beta; bejaht wird.  Hieraus
-            ergiebt sich, was oben angegeben wird.  Wenn eine ursächliche
+            ergiebt sich, was oben angegeben ist.  Wenn eine ursächliche
             Verknüpfung vorliegt, so kann man auch sagen:  <q>&Alpha; ist die
             nothwendige Folge von &Beta; und &Gamma;</q>; oder:  <q>wenn die Umstände &Beta; und
             &Gamma; eintreten, so tritt auch &Alpha; ein</q>.</p>
             <p>Nicht minder erkennt man, dass
             <formula xml:id="ex05.13">yes Gamma if (Alpha if Beta)</formula>
             den Fall leugnet, wo &Beta; bejaht wird, &Alpha; und &Gamma; aber verneint
-            werden.  Wenn man einen ursächliche Zusammenhang zwischen
+            werden.  Wenn man einen ursächlichen Zusammenhang zwischen
             &Alpha; und &Beta; voraussetzt, kann man übersetzen:  <q>wenn &Alpha; die
             nothwendige Folge von &Beta; ist, so kann geschlossen werden, dass &Gamma;
             stattfindet.</q></p>
@@ -887,7 +889,7 @@
             <formula xml:id="ex06.01">yes Alpha if Beta</formula> und <formula xml:id="ex06.02">yes Beta</formula>
             das neue Urtheil
             <formula xml:id="ex06.03">yes Alpha</formula>
-            folgt.  Vion den vier oben aufgezählten Fällen ist der dritte durch
+            folgt.  Von den vier oben aufgezählten Fällen ist der dritte durch
             <?typog display+punct ?>
             <formula xml:id="ex06.04">yes Alpha if Beta</formula>,
             der zweite und vierte aber durch
@@ -901,7 +903,7 @@
               from which we infer:
               yes Alpha
             </formula>.<?typog display+punct ?>
-            Dies würde umtständlich werden, wenn an den Stellen von &Alpha; und
+            Dies würde umständlich werden, wenn an den Stellen von &Alpha; und
             &Beta; lange Ausdrücke ständen, weil jeder von ihnen doppelt zu
             schreiben wäre.  Deshalb brauche ich folgende Abkürzung.  Jedes
             Urtheil, welches im Zusammenhange einer Beweisführung vorkommt,
@@ -917,7 +919,7 @@
               from which via (X): we infer:
               yes Alpha
             </formula>.
-            Hierbei ist es dem Lehrer überlassen, sich aus <formula xml:id="ex06.10" rend="inline"
+            Hierbei ist es dem Leser überlassen, sich aus <formula xml:id="ex06.10" rend="inline"
             >yes Beta</formula> und <formula xml:id="ex06.11" rend="inline">yes Alpha</formula>
             das Urtheil
             <formula xml:id="ex06.12">yes Alpha if Beta</formula>
@@ -932,7 +934,7 @@
               yes Alpha
             </formula>.
             Hierbei zeigt das doppelte Kolon an, dass hier auf andere Weise
-            als oben aus den beiden hingeschrieben Urtheilen das durch XX
+            als oben aus den beiden hingeschriebenen Urtheilen das durch XX
             nur angeführte <formula xml:id="ex06.15" rend="inline"
             >yes Beta</formula> gebildet werden müsse.</p>
             <p>Wäre noch etwa das Urtheil <formula xml:id="ex06.16" rend="inline"
@@ -945,7 +947,7 @@
               yes Alpha if Beta
               from which via (XX):: we infer:
               yes Alpha
-            </formula>
+            </formula><note type="misprint" target="#ex06.17">The 1879 print has B instead of A in the last conclusion of this chain.</note>
             <!-- !!! in last line of ex06.17, Frege's Beta is a typo for Alpha !!! -->
             noch kürzer so schreiben:
             <formula xml:id="ex06.18">
@@ -953,20 +955,20 @@
               from which via (XX, XXX):: we infer:
               yes Alpha
             </formula>.</p>
-            <p>In der Logic zählt man nach Aristoteles eine ganze Reihe
-            von Schlussarten auf; if bediene mich nur dieser einen &mdash;
+            <p>In der Logik zählt man nach Aristoteles eine ganze Reihe
+            von Schlussarten auf; ich bediene mich nur dieser einen &mdash;
             wenigstens in allen Fällen, wo aus mehr als einem einzigen
             Urtheile ein neues abgeleitet wird &mdash;.  Man kann nämlich die
             Wahrheit, die in einer andern Schlussart liegt, in einem Urtheile
-            aussprechen in der Form:  wenn &Mu; gitl, und wenn &Nu; gilt, so gilt
+            aussprechen in der Form:  wenn &Mu; gilt, und wenn &Nu; gilt, so gilt
             auch &Lambda;, in Zeichen:
-            <formula xml:id="ex06.19">yes Lamda if Mu if Nu</formula>
-            Aus diesen Urtheile und <formula xml:id="ex06.20" rend="inline"
+            <formula xml:id="ex06.19">yes Lamda if Mu if Nu</formula>.
+            Aus diesem Urtheile und <formula xml:id="ex06.20" rend="inline"
             >yes Nu</formula> und <formula xml:id="ex06.21" rend="inline"
             >yes Mu</formula> folgt dann <formula xml:id="ex06.22" rend="inline"
             >yes Lamda</formula>
             wie oben.  So kann ein Schluss nach irgend einer Schlussart
-            auf undern Fall zurückgeführt werden.  Da es sonach möglich ist,
+            auf unsern Fall zurückgeführt werden.  Da es sonach möglich ist,
             mit einer einzigen Schlussweise auszukommen, so ist es ein Gebot
             der Uebersichtlichkeit, dies auch zu thun.  Hierzu kommt, dass
             andernfalls auch kein Grund wäre, bei den Aristotelischen
@@ -978,7 +980,7 @@
             psychologischer Satz ausgesprochen werden, sondern nur eine
             Formfrage im Sinne der grössten Zweckmässigkeit entschieden
             <pb n="10"/>werden.</emph
-            >  Einige von den Urtheilen, die an der Stelle von
+            >  Einige von den Urtheilen, die an die Stelle von
             Aristotelischen Schlussarten treten, werden in <ref>§ 22 No. 59, 62, 65</ref>
             aufgeführt werden.
             </p>
@@ -995,7 +997,7 @@
             <gloss rend="99l 66u">&Alpha; findet nicht statt</gloss
             >.  Ich nenne diesen kleinen senkrechten
             Strich den <term>Verneinungsstrich</term>.  Der rechts vom Verneinungsstriche
-            befindliche Teil des wagerechten Striches ist der Inhaltsstrich von
+            befindliche Theil des wagerechten Striches ist der Inhaltsstrich von
             &Alpha;, der links vom Verneinungsstriche befindliche Theil dagegen ist
             der Inhaltsstrich der Verneinung von &Alpha;.  Ohne den Urtheilsstrich
             wird hier so wenig wie anderswo in der Begriffsschrift ein Urtheil
@@ -1004,10 +1006,10 @@
             fordert nur dazu auf, die Vorstellung zu bilden, dass &Alpha; nicht
             stattfinde, ohne auszudrücken, ob diese Vorstellung wahr sei.</p>
             <p>Wir betrachten jetzt einige Fälle, in denen die Zeichen der
-            Bedingtheit und der Verneinung mit einander verbunden sinde.
+            Bedingtheit und der Verneinung mit einander verbunden sind.
             <formula xml:id="ex07.03">yes not Alpha if Beta</formula>
             bedeutet:  <gloss>der Fall, wo &Beta; zu bejahen und die Verneinung von &Alpha;
-            zu verneinen ist, findet nicht statt</gloss> mit andern Worten: <gloss>die
+            zu verneinen ist, findet nicht statt</gloss>; mit andern Worten: <gloss>die
             Möglichkeit beide, &Alpha; und &Beta;, zu bejahen besteht nicht</gloss>; oder <gloss>&Alpha;
             und &Beta; schliessen einander aus</gloss>.  Es bleiben also nur folgende
             drei Fälle übrig:
@@ -1020,14 +1022,14 @@
             <p>Nach dem Vorhergehenden ist leicht anzugeben, welche
             Bedeutung jeder der drei Theile des wagerechten Striches vor &Alpha; hat.</p>
             <p>Es bedeutet
-            <formula xml:id="ex07.04">Alpha if not Beta</formula>:<?typog display+punct ?>
+            <formula xml:id="ex07.04">yes Alpha if not Beta</formula>:<?typog display+punct ?>
             <gloss>der Fall, wo &Alpha; verneint und die Verneinung von &Beta; bejaht wird,
             <pb n="11"/>besteht nicht</gloss>; oder <gloss
-            >beide, &Alpha; und &Beta; können nicht verneint
+            >beide, &Alpha; und &Beta;, können nicht verneint
             werden</gloss>.  Es bleiben nur folgende Möglichkeiten übrig:
             <list type="simple">
               <item><p>&Alpha; wird bejaht und &Beta; wird bejaht;</p></item>
-              <item><p>&Alpha; wird bejaht &Beta; wird verneint;</p></item>
+              <item><p>&Alpha; wird bejaht und &Beta; wird verneint;</p></item>
               <item><p>&Alpha; wird verneint und &Beta; wird bejaht.</p></item>
             </list>
             &Alpha; und &Beta; erschöpfen zusammen die ganze Möglichkeit.  Die Wörter
@@ -1036,7 +1038,7 @@
             gebraucht:
             <q type="block"><p><mentioned>&Alpha; oder &Beta;</mentioned></p></q>
             bedeutet erstens nur dasselbe wie
-            <formula xml:id="ex07.05">Alpha if not Beta</formula>
+            <formula xml:id="ex07.05">Alpha if not Beta</formula>,
             also dass ausser &Alpha; und &Beta; nichts denkbar ist.  Z.B.:  wenn eine
             Gasmasse erwärmt wird, so vermehrt sich ihr Volumen oder ihre
             Spannung.  Zweitens vereinigt der Ausdruck
@@ -1044,17 +1046,18 @@
             die Bedeutungen von
             <?typog run-on displays?>
             <formula xml:id="ex07.06">maybe not Alpha if Beta</formula>
-            und
+            und von
             <formula xml:id="ex07.07">maybe Alpha if not Beta</formula>
             in sich, sodass also erstens ausser &Alpha; und &Beta; kein Drittes möglich
             ist, und dass zweitens &Alpha; und &Beta; sich ausschliessen.  Von den
             vier Möglichkeiten bleiben dann nur die folgenden beiden
             bestehen:           
             <list type="simple">
-              <item><p>&Alpha; wird bejaht &Beta; wird verneint;</p></item>
+              <item><p>&Alpha; wird bejaht und &Beta; wird verneint;</p></item>
               <item><p>&Alpha; wird verneint und &Beta; wird bejaht.</p></item>
             </list>
-            Von den beiden Gebrauchsweisen des Ausdruckes <mentioned>&Alpha; oder
+            </p>
+            <p>Von den beiden Gebrauchsweisen des Ausdruckes <mentioned>&Alpha; oder
             &Beta;</mentioned
             > ist die erstere, bei der das Zusammenbestehen von &Alpha; und &Beta;
             nicht ausgeschlossen ist, die wichtigere, und <emph>wir werden das Wort
@@ -1063,7 +1066,7 @@
             angemessen zwischen <mentioned>oder</mentioned> und <mentioned
             >entweder &mdash; oder</mentioned> den
             Unterschied zu machen, dass nur das Letztere die Nebenbedeutung des
-            sich gegenseitig Ausschliessen hat.  Man kann dann
+            sich gegenseitig Ausschliessens hat.  Man kann dann
             <formula xml:id="ex07.08">Alpha if not Beta</formula>
             übersetzen durch <gloss>&Alpha; oder &Beta;</gloss>.  Ebenso hat
             <formula xml:id="ex07.09">Alpha if not Beta if not Gamma</formula>
@@ -1071,17 +1074,17 @@
             <pb n="12"/><!-- n.b. There might be a paragraph break here -->
             <formula xml:id="ex07.10">yes not (not Alpha if Beta)</formula>
             bedeutet:<?typog open-quote-plus-display-formula ?>
-            <gloss><formula xml:id="ex07.11">yes not Alpha if Beta</formula>
+            <gloss><formula xml:id="ex07.11">maybe not Alpha if Beta</formula>
             wird verneint</gloss>, oder <gloss
             >der Fall, wo &Alpha; und &Beta; beide bejaht werden,
-            tritt ein</gloss>.  Die drei Möglichkeiten, welche bei:
+            tritt ein</gloss>.  Die drei Möglichkeiten, welche bei
             <formula xml:id="ex07.12">maybe not Alpha if Beta</formula>
             bestehen blieben, sind dagegen ausgeschlossen.  Demnach kann man
             <formula xml:id="ex07.13">yes not (not Alpha if Beta)</formula>
             übersetzen:  <gloss
             >beide, &Alpha; und &Beta;, sind Thatsachen</gloss>.  Man sieht auch
             leicht, dass
-            <formula xml:id="ex07.14">maybe not Alpha if Beta if Gamma</formula>
+            <formula xml:id="ex07.14">maybe not (not Alpha if Beta if Gamma)</formula>
             durch <gloss
             >&Alpha; und &Beta; und &Gamma;</gloss> wiedergegeben werden kann. Will man
             <gloss>entweder &Alpha; oder &Beta;</gloss> mit der Nebenbedeutung des sich
@@ -1090,7 +1093,7 @@
             <formula xml:id="ex07.16" rend="inline"
                      >maybe Alpha if not Beta</formula> ausdrücken.  Dies giebt:
             <?typog runon paired formulas?>
-            <formula xml:id="ex07.17">not ((Alpha if not Beta) if not (not Alpha if Beta))</formula>
+            <formula xml:id="ex07.17">not (not (not Alpha if Beta) if (Alpha if not Beta))</formula>
             oder auch
             <formula xml:id="ex07.18">not (not (Alpha if not Beta) if (not Alpha if Beta))</formula
             >.<?typog display+punct ?></p>
@@ -1101,13 +1104,15 @@
             <figure>
               <graphic url="formulas/Gamma-and-Alpha.svg"
                        rend="15"/>
-              <figDesc>Gamma und Alpha werden auf verschiedenen Zeilen
-              gescrieben; links von ihnen erscheint eine grosse
+              <figDesc>Gamma und Delta werden auf verschiedenen Zeilen
+              geschrieben; links von ihnen erscheint eine grosse
               geschweifte Klammer.</figDesc>
             </figure>
             <!-- <formula xml:id="Gamma-and-Alpha" rend="adhoc"
-                     >sic:  Gamma and Alpha</formula> -->
-            als Zeichen für den Gesammtinhalt von &Gamma; und &Alpha; einführen
+                     >Gamma and Delta</formula>
+                 (2026-12: the print has Delta, not Alpha; the figure
+                 formulas/Gamma-and-Alpha.svg was corrected.) -->
+            als Zeichen für den Gesammtinhalt von &Gamma; und &Delta; einführen
             und dann
             <pb n="13"/>
             <formula xml:id="ex07.19">Alpha if Beta</formula>
@@ -1131,8 +1136,8 @@
             Der Unterschied zwischen <mentioned>und</mentioned> und <mentioned
             >aber</mentioned> ist von der Art, dass
             er in dieser Begriffsschrift nicht ausgedrückt wird.  Der Sprechende
-            gebraucht <mentioned>aber</mentioned>, wenn er einen Wink geben will, dass da
-            Folgende von dem verschieden ist, was man zunächst vermuthen
+            gebraucht <mentioned>aber</mentioned>, wenn er einen Wink geben will, dass das
+            Folgende von dem verschieden sei, was man zunächst vermuthen
             könnte.
             <formula xml:id="ex07.20">yes not (Alpha if Beta)</formula>
             bedeutet: <gloss rend="99l"
@@ -1143,10 +1148,10 @@
             <formula xml:id="ex07.21">yes not (not Beta if not Alpha)</formula>
             übersetzen.
             <formula xml:id="ex07.22">yes not (Beta if not Alpha)</formula>
-            bedeutet:  <gloss>der Fall, wo &Alpha; und &Beta; beiden verneint werden, tritt ein</gloss>.  Man kan daher übersetzen:
+            bedeutet:  <gloss>der Fall, wo &Alpha; und &Beta; beide verneint werden, tritt ein</gloss>.  Man kann daher übersetzen:
             <q type="block"><p><gloss>weder &Alpha; noch &Beta; ist eine Thatsache</gloss>.</p></q></p>
             <p>Die Wörter:  <mentioned>oder</mentioned>, <mentioned>und</mentioned>, <mentioned>weder &mdash; noch</mentioned> kommen hier
-            selbstverständlich nur insofern in Betracht, als sie <emph>beurtheilbarer</emph>
+            selbstverständlich nur insofern in Betracht, als sie <emph>beurtheilbare</emph>
             Inhalte verbinden.</p>
           </div>
         </div>
@@ -1156,8 +1161,8 @@
             <p>Die Inhaltsgleichheit unterscheidet sich dadurch von
             der Bedingtheit und Verneinung, dass sie sich auf Namen, nicht
             auf Inhalte bezieht.  Während sonst die Zeichen lediglich
-            Vertreter ihres Inhalts sind, sodass jede Verbindung, in welche
-            sie treten, nur eine Beziehung ihrer Inhalte zum Ausdruck bringt,
+            Vertreter ihres Inhaltes sind, sodass jede Verbindung, in welche
+            sie treten, nur eine Beziehung ihrer Inhalte zum Ausdrucke bringt,
             kehren sie plötzlich ihr eignes Selbst hervor, sobald sie durch
             <pb n="14"/>das Zeichen der Inhaltsgleichheit verbunden werden; denn es wird
             dadurch der Umstand bezeichnet, dass zwei Namen denselben
@@ -1167,7 +1172,7 @@
             für sich selber stehen.  Dies erweckt zunächst den Anschein, als
             ob es sich hier um etwas handle, was dem <emph>Ausdrucke</emph> allein, <emph>nicht
             dem Denken</emph> angehöre, und als ob man gar nicht verschiedener
-            Zeichen für denselben Inhalt und also keines Zeichens für
+            Zeichen für denselben Inhalt und also auch keines Zeichens für
             die Inhaltsgleichheit bedürfe.  Um die Nichtigkeit dieses Scheines
             klar zu legen, wähle ich folgendes Beispiel aus der Geometrie.
             Auf einer Kreislinie liege ein fester Punkt &Alpha;<!-- A or Alpha? -->, um den sich ein
@@ -1175,19 +1180,19 @@
             wir das dem &Alpha; entgegengesetzte Ende desselben den zu dieser Lage
             gehörigen Punkt &Beta;.  Dann nennen wir ferner denjenigen Schnittpunkt
             beider Linien den zu der jedesmaligen Lage des Strahles gehörigen
-            Punkt &Beta;, welcer sich aus der Regel ergiebt, dass stetigen
+            Punkt &Beta;, welcher sich aus der Regel ergiebt, dass stetigen
             Lagenänderungen des Strahles immer stetige Lagenänderungen von &Beta;
             entsprechen sollen.  Der Name &Beta; bedeutet also so lange etwas
             Unbestimmtes, als noch nicht die zugehörige Lage des Strahles
             angegeben ist.  Man kann nun fragen:  welcher Punkt gehört der
             Lage des Strahles an, in der er zum Durchmesser senkrecht steht?
             Die Antwort wird sein: der Punkt &Alpha;.  Der Name &Beta; hat also in
-            diesem Falle densselben Inhalt wie der Name &Alpha;; und doch könnte
-            man nicht von vornherein nur Einen Name brauchen, weil erst
+            diesem Falle denselben Inhalt wie der Name &Alpha;; und doch könnte
+            man nicht von vornherein nur Einen Namen brauchen, weil erst
             durch die Antwort die Rechtfertigung dafür gegeben ist.  Derselbe
             Punkt ist in doppelter Weise bestimmt:
             <list>
-              <item n="1)">unmittelbar durch die Anschauung.</item>
+              <item n="1)">unmittelbar durch die Anschauung,</item>
               <item n="2)">als Punkt &Beta;, welcher dem zum Durchmesser senkrechten
               Strahle zugehört.</item>
             </list>
@@ -1199,14 +1204,14 @@
             besondern Falle durch <emph>zwei Bestimmungsweisen</emph> wirklich <emph>Dasselbe</emph>
             gegeben werde, ist der Inhalt eines <emph>Urtheils</emph>. Bevor dies erfolgt
             ist, müssen den beiden Bestimmungsweisen entsprechend zwei
-            verschiedene Namen den dadurch Bestimmten verliehen werden.  Das
+            verschiedene Namen dem dadurch Bestimmten verliehen werden.  Das
             Urtheil aber bedarf zu seinem Ausdrucke eines Zeichens der
             <pb n="15"/>Inhaltsgleichheit, welches jene beiden Namen verbindet.  Hieraus
-            geht hervor, dass die verschiedene Names für denselben Inhalt
+            geht hervor, dass die verschiedenen Namen für denselben Inhalt
             nicht immer blos eine gleichgiltige Formsache sind, sondern dass
             sie das Wesen der Sache selbst betreffen, wenn sie mit
             verschiedenen Bestimmungsweisen zusammenhängen.  In diesem Falle
-            ist das Urtheil, welches die Inhaltsgleichheit zum Gegenstanda hat,
+            ist das Urtheil, welches die Inhaltsgleichheit zum Gegenstande hat,
             im kantischen Sinne ein synthetisches.  Ein mehr äusserer Grund
             zur Einführung eines Zeichens der Inhaltsgleichheit liegt darin,
             dass es zuweilen zweckmässig ist, an der Stelle eines weitläufigen
@@ -1227,10 +1232,10 @@
           <head>Die Function.</head>
           <div n="§ 9."><!-- Goal: 11 April.  Actual: 7- April -->
             <p>Denken wir den Umstand, dass Wasserstoffgas leichter
-            als Kohlensäuregas ist, in unerer Formelsprache ausgedrückt, so
+            als Kohlensäuregas ist, in unserer Formelsprache ausgedrückt, so
             können wir an die Stelle des Zeichens für Wasserstoffgas das
             Zeichen für Sauerstoffgas oder das für Stickstoffgas einsetzen.
-            Hierdurch ändert wich der Sinn in der Weise, dass <mentioned>Sauerstoffgas</mentioned>
+            Hierdurch ändert sich der Sinn in der Weise, dass <mentioned>Sauerstoffgas</mentioned>
             oder <mentioned>Stickstoffgas</mentioned> in die Beziehungen eintritt, in denen zuvor
             <mentioned>Wasserstoffgas</mentioned> stand.  Indem man einen Ausdruck in dieser
             Weise veränderlich denkt, zerfällt derselbe in einen bleibenden
@@ -1240,12 +1245,12 @@
             befindet.  Den ersteren Bestandtheil nenne ich Function, den
             letzteren ihr Argument.  Diese Unterscheidung hat mit dem
             begrifflichen Inhalte nichts zu thun, sondern ist allein Sache der
-            Auffassung,.  Während in der vorhin angedeuteten
+            Auffassung.  Während in der vorhin angedeuteten
             Betrachtungsweise <mentioned>Wasserstoffgas</mentioned
             > das Argument, <mentioned>leichter als Kohlensäuregas
             zu sein</mentioned> die Function war, können wir denselben begrifflichen
             Inhalt auch in der Weise auffassen, dass <mentioned>Kohlensäuregas</mentioned>
-            Argument, <mentioned>schwerer als Wasserstofgas zu sein</mentioned
+            Argument, <mentioned>schwerer als Wasserstoffgas zu sein</mentioned
             > Function wird.  Wir
             <pb n="16"/>brauchen dann nur <mentioned>Kohlensäuregas</mentioned
             > durch andere Vorstellungen,
@@ -1254,7 +1259,7 @@
             <q type="block"><p><q>Der Umstand, dass Kohlensäuregas schwerer als
             Wasserstoffgas ist</q></p></q>
             und
-            <q type="block"><p><q>Der Umstand, dass Kohlensäuregas schwerer als
+            <q type="block"><p><q>der Umstand, dass Kohlensäuregas schwerer als
             Sauerstoffgas ist</q></p></q>
             sind dieselbe Function mit verschiedenen Argumenten, wenn man
             <mentioned>Wasserstoffgas</mentioned> und <mentioned>Sauerstoffgas</mentioned
@@ -1263,7 +1268,7 @@
             wenn man <mentioned>Kohlensäuregas</mentioned> als dieses ansieht.</p>
             <p>Es diene noch als Beispiel <q>der Umstand, dass der
             Massenmittelpunkt des Sonnensystems keine Beschleunigung hat, falls
-            nur innere Kräft im Sonnensystem wirken</q>.  Hier kommt
+            nur innere Kräfte im Sonnensysteme wirken</q>.  Hier kommt
             <mentioned>Sonnensystem</mentioned
             > an zwei Stellen vor.  Wir können dies daher in
             verschiedener Weise als Function des Argumentes <mentioned
@@ -1278,13 +1283,13 @@
             ersten Stelle ersetzbar denken, so ist <mentioned>den Cato zu tödten</mentioned> die
             Function; denken wir <mentioned>Cato</mentioned> an der zweiten Stelle ersetzbar, so
             ist <mentioned>von Cato getödtet zu werden</mentioned> die Function; denken wir
-            endlich <mentioned>Cato</mentioned> an beiden Stellen ersetzbar, so ist <mentioned>sich selbt zu tödten</mentioned> die Funktion.</p>
+            endlich <mentioned>Cato</mentioned> an beiden Stellen ersetzbar, so ist <mentioned>sich selbst zu tödten</mentioned> die Function.</p>
             <p>Wir drücken jetzt die Sache allgemein aus:</p>
             <p><emph>Wenn in einem Ausdrucke, dessen Inhalt nicht beurtheilbar
-            zu sein braucht, ein einfaches oder zusammengesetzte Zeichen an
+            zu sein braucht, ein einfaches oder zusammengesetztes Zeichen an
             einer oder an mehren Stellen vorkommt, und wir denken es an
-            allen oder einigen dieser Stellen durch Anderes, überall aber duch
-            Dasselbe ersetzbar, so nennen wir den hierbei veränderlich
+            allen oder einigen dieser Stellen durch Anderes, überall aber durch
+            Dasselbe ersetzbar, so nennen wir den hierbei unveränderlich
             erscheinenden Theil des Ausdruckes Function, den ersetzbaren ihr
             Argument.</emph></p>
             <p>Da demnach etwas als Argument und zugleich an solchen
@@ -1309,8 +1314,8 @@
             durch die Bemerkung, dass <mentioned>die Zahl 20</mentioned> und <mentioned
             >jede positive
             ganze Zahl</mentioned> nicht Begriffe gleichen Ranges sind.  Was von der
-            Zahl 20 ausgesagt wird, dann nicht in demselben Sinne von <mentioned>jede
-            positive ganze Zahl</mentioned>, allerdings unter Umständen von jeder
+            Zahl 20 ausgesagt wird, kann nicht in demselben Sinne von <mentioned>jede
+            positive ganze Zahl</mentioned>, allerdings aber unter Umständen von jeder
             positiven ganzen Zahl ausgesagt werden.  Der Ausdruck <mentioned>jede
             positive ganze Zahl</mentioned
             > giebt nicht wie <mentioned>die Zahl 20</mentioned> für sich allein
@@ -1321,7 +1326,7 @@
             aufgefasst werden kann, keine Wichtigkeit, solange Function und
             Argument völlig bestimmt sind.  Wenn aber das Argument
             <emph>unbestimmt</emph> wird wie in dem Urtheile:  <q>du kannst als Argument für
-            <q rend="9999l 6666h">als Summe von vier Quadratszahlen darstellbar zu sein</q> eine
+            <q rend="9999l 6666h">als Summe von vier Quadratzahlen darstellbar zu sein</q> eine
             beliebige positive ganze Zahl nehmen:  der Satz bleibt immer
             richtig</q>, so gewinnt die Unterscheidung von Function und
             Argument eine <emph>inhaltliche</emph> Bedeutung.  Es kann auch umgekehrt das
@@ -1336,11 +1341,11 @@
             <p><emph>Wenn man in einer Function ein bis dahin als unersetzbar
             angesehenes Zeichen<note n="*)" place="foot">
             <p>Es kann auch ein schon vorher ersetzbar gedachtes Zeichen an
-            solchen Stellen, wo es bisher als bleiben angesehen würde, jetz
+            solchen Stellen, wo es bisher als bleibend angesehen wurde, jetzt
             ebenfalls als ersetzbar aufgefasst werden.</p>
             </note> an einigen oder allen Stellen, wo es
             vorkommt, ersetzbar denkt, so erhält man durch diese
-            <!-- skel: Frege, Formelsprache. -->
+            <fw type="norm" place="bottom">Frege, Formelsprache.</fw><fw type="sig" place="bottom">2</fw>
             <seg type="accessionstamp" rend="circularstamp">
               <seg>R.F.</seg>
               <seg>BIBLIOTHEQUE NATIONALE</seg>
@@ -1353,24 +1358,24 @@
             leichter als Kohlensäuregas ist</mentioned> als Function der beiden Argumente
             <mentioned>Wasserstoffgas</mentioned> und <mentioned
             >Kohlensäuregas</mentioned> aufgefasst werden.</p>
-            <p>Das Subject ist in dem Sinnes des Sprechenden gewöhnlich
-            das hauptsächliche Agument; das nächst wichtige erscheint oft
+            <p>Das Subject ist in dem Sinne des Sprechenden gewöhnlich
+            das hauptsächliche Argument; das nächst wichtige erscheint oft
             als Object.  Die Sprache hat durch die Wahl zwischen Formen
-            und Wörtern wie
+            und Wörtern, wie
             <list type="simple" rend="centered">
               <item>Activum &mdash; Passivum,</item>
               <item>schwerer &mdash; leichter,</item>
               <item>geben &mdash; empfangen</item>
             </list>
-            die Freiheit, nach Belieben diesen oder jenen Bestandteil des
+            die Freiheit, nach Belieben diesen oder jenen Bestandtheil des
             Satzes als hauptsächliches Argument erscheinen zu lassen, eine
             Freiheit, die jedoch durch den Mangel an Wörtern beschränkt ist.
             </p>
           </div>
           <div n="§ 10."><!-- goal: 12 April.  actual: 9 April -->
-            <p><emph>Um ein unbestimmte Function des Argumentes &Alpha;
+            <p><emph>Um eine unbestimmte Function des Argumentes &Alpha;
             auszudrücken, lassen wir &Alpha; in Klammern eingeschlossen auf einen
-            Buchstben folgen,</emph> z.B.:
+            Buchstaben folgen,</emph> z.B.:
             <formula xml:id="ex10.01">expr Phi(Alpha)</formula>.<?typog diaplay+punct ?>
             <emph>Ebenso bedeutet
             <formula xml:id="ex10.02">expr Psi(Alpha, Beta)</formula>
@@ -1397,7 +1402,7 @@
             <formula xml:id="ex10.07">expr Phi(Alpha)</formula>
             das Zeichen &Phi; an einer Stelle vorkommt, und da wir es durch
             <pb n="19"/>andere Zeichen &Psi;, &Chi; ersetzt denken können &mdash; wodurch dann
-            ander Functionen des Argumentes &Alpha; ausgedrückt würden &mdash;,
+            andere Functionen des Argumentes &Alpha; ausgedrückt würden &mdash;,
             <emph>so kann man <formula xml:id="ex10.08" rend="inline">expr Phi(Alpha)</formula
             > als eine Function des Argumentes &Phi;
             auffassen</emph>.  Man sieht hieran besonders klar, dass der
@@ -1411,7 +1416,7 @@
           <div n="§ 11."><!-- goal: 14 April.  Actual:  9 April. -->
             <p>In dem Ausdrucke eines Urtheils kann man die rechts
             von <formula xml:id="ex11.01" rend="inline">yes nil</formula
-            > stehende Verbindung immer als Function
+            > stehende Verbindung von Zeichen immer als Function
             eines der darin vorkommenden Zeichen ansehen. <emph>Setzt man an
             die Stelle dieses Argumentes einen deutschen Buchstaben, und
             giebt man dem Inhaltsstriche eine Höhlung, in der dieser selbe
@@ -1431,7 +1436,7 @@
             Bedingungen, denen das unterworfen sein muss, was an die Stelle
             eines deutschen Buchstaben gesetzt werden darf, sind in das
             Urtheil aufzunehmen.</emph>  Aus einem solchen Urtheile kann man daher
-            immer eine beliebige Menge von <term>Urtheilen mit weniger allgemeinen
+            immer eine beliebige Menge von <term>Urtheilen mit weniger allgemeinem
             Inhalte</term> herleiten, indem man jedes Mal an die Stelle des deutschen
             Buchstaben etwas Anderes einsetzt, wobei dann die Höhlung im
             Inhaltsstriche wieder verschwindet.  Der links von der Höhlung
@@ -1439,10 +1444,10 @@
             <formula xml:id="ex11.03">yes all fa satisfy Phi(fa)</formula>
             ist der Inhaltsstrich dafür, dass &Phi;(&fraktur-a;) gelte, was man auch an die
             Stelle von &fraktur-a; setzen möge, der rechts von der Höhlung befindliche
-            <!-- skel 2* --><pb n="20"/>
+            <fw type="sig" place="bottom">2*</fw><pb n="20"/>
             ist der Inhaltsstrich von &Phi;(&fraktur-a;), wobei an die Stelle von &fraktur-a; etwas
             Bestimmtes eingesetzt gedacht werden muss.</p>
-            <p>Nach dem, was oben über die Bedeutung ds Urtheilsstriches
+            <p>Nach dem, was oben über die Bedeutung des Urtheilsstriches
             gesagt worden, ist leicht zu sehen, was ein Ausdruck wie
             <formula xml:id="ex11.04">maybe all fa satisfy Chi(fa)</formula>
             bedeutet.  Dieser kann als Theil in einem Urtheile vorkommen
@@ -1452,7 +1457,7 @@
             <formula xml:id="ex11.06">yes Alpha if all fa satisfy Chi(fa)</formula>.
             Es ist einleuchtend, dass man aus diesen Urtheilen nicht wie aus
             <formula xml:id="ex11.07">yes all fa satisfy Phi(fa)</formula>
-            durch Einsetzen von etwas Bestimmtes an die Stelle von &fraktur-a; weniger
+            durch Einsetzen von etwas Bestimmten an die Stelle von &fraktur-a; weniger
             allgemeine Urtheile ableiten kann.  Durch <formula xml:id="ex11.08" rend="inline"
             >yes not all fa satisfy Chi(fa)</formula> wird
             verneint, dass &Chi;(&fraktur-a;) immer eine Thatsache sei, was man auch an
@@ -1466,16 +1471,16 @@
             der Fall, wo &Chi;(&Delta;) bejaht und &Alpha; verneint wird, eintrete; denn,
             wie wir eben sahen, kann &Chi;(&Delta;) bejaht und doch <formula xml:id="ex11.11" rend="inline"
             >all fa satisfy Chi(fa)</formula>
-            verneint werden.  Also auch hier kann man nicht etas Beliebiges
+            verneint werden.  Also auch hier kann man nicht etwas Beliebiges
             an die Stelle von &fraktur-a; setzen, ohne die Richtigkeit des Urtheils zu
             gefährden.  Dies erklärt, weshalb die Höhlung mit dem
             hineingeschriebenen deutschen Buchstaben nöthig ist:  <emph>sie grenzt das
             Gebiet ab, auf welches sich die durch den Buchstaben
             bezeichnete Allgemeinheit bezieht.  Nur innerhalb seines Gebietes hält
             der deutsche Buchstabe seine Bedeutung fest</emph>; in einem Urtheile
-            kann derselbe deutsch Buchstabe in verschiedenen Gebieten
+            kann derselbe deutsche Buchstabe in verschiedenen Gebieten
             vorkommen, ohne dass die Bedeutung, die man ihm etwa in dem
-            einen beilegt, sich auf die übrige miterstreckt.  Das Gebiet eines
+            einen beilegt, sich auf die übrigen miterstreckt.  Das Gebiet eines
             deutschen Buchstaben kann das eines andern einschliessen, wie
             das Beispiel
             <pb n="21"/><formula xml:id="ex11.12">yes all fa satisfy
@@ -1496,16 +1501,16 @@
             in einem Ausdrucke vorkommt, dem kein Urtheilsstrich
             vorhergeht, so ist dieser Ausdruck sinnlos.  <emph>Ein lateinischer Buchstabe
             darf immer durch einen deutschen, der noch nicht im Urtheile
-            vorkommte, ersetzt werden</emph>, wobei die Höhlung unmittelbar nach
-            dem Urtheilsstrich anzubringen ist.  Z.B. kann man statt
+            vorkommt, ersetzt werden</emph>, wobei die Höhlung unmittelbar nach
+            dem Urtheilsstriche anzubringen ist.  Z.B. kann man statt
             <formula xml:id="ex11.13">yes Chi(a)</formula>
             setzen
             <formula xml:id="ex11.14">yes all fa satisfy Chi(fa)</formula>,<?typog d+p ?>
-            wenn &a; nur an den Argumentstellen in &Chi;(&a;) vorkommt.</p>
+            wenn &a; nur an den Argumentsstellen in &Chi;(&a;) vorkommt.</p>
             <p><emph>Auch ist einleuchtend, dass man aus
             <formula xml:id="ex11.15">yes Phi(a) if Alpha</formula>
             ableiten kann
-            <formula xml:id="ex11.16">yes all fa satisfy Phi(fa) if Alpha</formula>
+            <formula xml:id="ex11.16">yes all fa satisfy Phi(fa) if Alpha</formula>,
             wenn &Alpha; ein Ausdruck ist, in welchem &a; nicht vorkommt, und
             wenn &a; in &Phi;(&a;) nur an den Argumentsstellen steht.</emph>  Wenn
             <formula xml:id="ex11.17" rend="inline">all fa satisfy Phi(fa)</formula
@@ -1528,13 +1533,13 @@
             <formula xml:id="ex11.23">yes all fa satisfy Phi(fa) if Alpha if Beta</formula>,<?typog d+p ?>
             wenn &a; in &Alpha; und &Beta; nicht vorkommt und &Phi;(&a;) nur an den
             Argumentsstellen &a; enthält.  Dieser Fall kann auf den vorigen
-            zurücktgeführt werden, da man statt
+            zurückgeführt werden, da man statt
             <formula xml:id="ex11.24">yes Phi(a) if Alpha if Beta</formula>
             <formula xml:id="ex11.25">yes Phi(a) if not (not Alpha if Beta)</formula>
             setzen und
             <formula xml:id="ex11.26">yes all fa satisfy Phi(fa) if not (not Alpha if Beta)</formula>
             wieder in
-            <formula xml:id="ex11.27">yes all fa satisfy Phi(a) if Alpha if Beta</formula>
+            <formula xml:id="ex11.27">yes all fa satisfy Phi(fa) if Alpha if Beta</formula>
             verwandeln kann.  Aehnliches gilt, wenn noch mehr
             Bedingungsstriche vorhanden sind.
             </p>
@@ -1543,10 +1548,10 @@
             <p>Wir betrachten jetzt einige Verbindungen von Zeichen.
             <formula xml:id="ex12.01">yes not all fa satisfy Chi(fa)</formula>
             <pb n="23"/>bedeutet, dass man etwas, z.B. &Delta;, finden könne, sodass &Chi;(&Delta;)
-            verneint werde.  Man kann daher uebersetzen:  <gloss>es giebt einige Dinge,
+            verneint werde.  Man kann daher übersetzen:  <gloss>es giebt einige Dinge,
             die nicht die Eigenschaft &Chi; haben.</gloss></p>
             <p rend="unindented">Hiervon abweichend ist der Sinn von
-            <formula xml:id="ex12.02">yes all fa satisfy not Chi(fa)</formula>,<?typog d+p ?>
+            <formula xml:id="ex12.02">yes all fa satisfy not Chi(fa)</formula>.<?typog d+p ?>
             Dies bedeutet:  <gloss
             >was auch &fraktur-a; sein mag, &Chi;(&fraktur-a;) ist immer zu
             verneinen</gloss>, oder: <gloss
@@ -1565,7 +1570,7 @@
             >§ 2, Anm. 2</ref>.</p></note>
             <formula xml:id="ex12.06">yes all fa satisfy (Rho(fa) if Chi(fa))</formula>
             bedeutet:  <gloss>was man auch an die Stelle von &fraktur-a; setzen möge, der
-            Fall, dass &Rho;(&fraktur-a;) verneint und &Chi;(&fraktur-a;) bejaht werden müste, kommt
+            Fall, dass &Rho;(&fraktur-a;) verneint und &Chi;(&fraktur-a;) bejaht werden müsste, kommt
             nicht vor</gloss>.  Da ist es also möglich, dass bei einigen Bedeutungen,
             die man dem &fraktur-a; geben kann,
             <list type="simple">
@@ -1574,27 +1579,27 @@
               <item>&Rho;(&fraktur-a;) zu verneinen und &Chi;(&fraktur-a;) zu verneinen, wäre.</item>
             </list>
             Man kann daher übersetzen:  <gloss>wenn etwas die Eigenschaft &Chi; hat,
-            so hat es auch die Eigenschaft &Rho;</gloss>, oder <gloss>jedes &Chi; ist in &Rho;</gloss>,
-            oder <gloss>alle &Chi;'s sine &Rho;'s</gloss>.</p>
+            so hat es auch die Eigenschaft &Rho;</gloss>, oder <gloss>jedes &Chi; ist ein &Rho;</gloss>,
+            oder <gloss>alle &Chi;'s sind &Rho;'s</gloss>.</p>
             <p><emph>Dies ist die Art, wie ursächliche Zusammenhänge ausgedrückt
             werden.</emph>
-            <formula xml:id="ex12.07">yes all fa satisfy (not &Rho;(fa) if Psi(fa))</formula>
+            <formula xml:id="ex12.07">yes all fa satisfy (notΡ(fa) if Psi(fa))</formula>
             bedeutet: <gloss>dem &fraktur-a; kann keine solche Bedeutung gegeben werden,
-            dass &Rho;(&fraktur-a;) und &Psi;(&fraktur-a;) beide bejaht werden müssen</gloss>.  Man kann
+            dass &Rho;(&fraktur-a;) und &Psi;(&fraktur-a;) beide bejaht werden könnten</gloss>.  Man kann
             <pb n="24"/>daher übersetzen:  <gloss>was die Eigenschaft &Psi; hat, hat nicht die Eigenschaft &Rho;</gloss>, oder <gloss>kein &Psi; ist ein &Rho;</gloss>.
             <formula xml:id="ex12.08">yes not all fa satisfy (Rho(fa) if Lamda(fa))</formula>
             verneint <formula xml:id="ex12.09" rend="inline"
             >all fa satisfy (Rho(fa) if Lamda(fa))</formula> und kann daher wiedergegeben werden
-            durch <gloss>einige &Lamda;'s sind nicht &Rho;'s</gloss>.
+            durch: <gloss>einige &Lamda;'s sind nicht &Rho;'s</gloss>.
             <formula xml:id="ex12.10">yes not all fa satisfy (not Rho(fa) if Mu(fa))</formula>
             leugnet, dass kein &Mu; ein &Rho; sei, und bedeutet daher: <gloss>einige<note n="*)" place="foot">
             <p>Das Wort <mentioned>einige</mentioned> ist hier immer so zu verstehen, dass es den
             Fall <mentioned>ein</mentioned> mit umfasst.  Weitläufiger würde man sagen:  <gloss>einige oder
             mindestens doch ein</gloss>.</p></note>
             &Mu;'s sind &Rho;'s</gloss>; oder:  <gloss>es ist möglich, dass ein &Mu; ein &Rho; sei</gloss>.</p>
-            <p>So ergiebt sich die Tafel der logischen Gegesätze:
-            <figure>
-              <graphic url="formulas/tafel-sec-12.svg"/>
+            <p>So ergiebt sich die Tafel der logischen Gegensätze:
+            <figure xml:id="tafel12">
+              <graphic url="formulas/tafel-sec-12-inline.svg"/>
               <figDesc>[Die rechteckige Tafel zeigt vier Aussagen in den vier Ecken:
               oben links, die Formel <q>für alle &a; gilt: Rho(&a;) wenn Chi(&a;)</q>
               (oder: <q>alle Chi sind auch Rho</q>);
@@ -1604,17 +1609,17 @@
               nämlich <q>für alle &a; gilt nicht, dass: nicht Rho(&a;) wenn Chi(&a;)</q>
               (oder: <q>manche Chi sind auch Rho</q>).
               Schliesslich, unten rechts die subalterne Formel von der Formel oben rechts:
-              <q>für alle &a; gilt nicht, dass: nicht Rho(&a;) wenn Chi(&a;)</q>
+              <q>für alle &a; gilt nicht, dass: Rho(&a;) wenn Chi(&a;)</q>
               (oder: <q>manche Chi sind nicht Rho</q>).
               Das Wort <mentioned>conträr</mentioned> verbindet die Formel oben links und oben rechts;
-              das Wort <mentioned>subconträr</mentioned> verbindet die Formel unten links und unten rechts.
+              das Wort <mentioned>conträr</mentioned> verbindet auch die Formel unten links und unten rechts.
               Die Formel links oben und links unten werden durch das Wort
               <mentioned>subaltern</mentioned> verbunden; gleichfalls die Formel rechts oben und rechts unten.
               Zweimal diagonal geschrieben verbindet das Wort <mentioned>contradictorisch</mentioned>
-              sowohl die Formel oben links and unten rechts
-              wie auch die Form unten links und oben rechts.]
+              sowohl die Formel oben links und unten rechts
+              wie auch die Formel unten links und oben rechts.]
               </figDesc>
-            </figure>
+            </figure><note type="misprint" target="#tafel12">The 1879 print labels the lower side of this table “conträr”; the correct label, opposite the “conträr” of the upper side, is “subconträr”.</note>
             <!--
             <table xml:id="logical-opposites">
               <row>
@@ -1653,7 +1658,7 @@
         <div n="§ 13."><!-- goal: 17 April.  Actual: 12 April. -->
           <p>Einige Grundsätze des Denkens sind schon im ersten
           Abschnitte herangezogen worden, um in Regeln für die Anwendung
-          unserer Zeich verwandelt zu werden.  Diese Regeln und die
+          unserer Zeichen verwandelt zu werden.  Diese Regeln und die
           Gesetze, deren Abbilder sie sind, können in der Begriffsschrift
           deshalb nicht ausgedrückt werden, weil sie ihr zu Grunde liegen.
           In diesem Abschnitte sollen nun einige Urtheile des reinen Denkens,
@@ -1662,22 +1667,22 @@
           abzuleiten, nicht um sie gewisser zu machen, was meistens
           unnöthig wäre, sondern um die Beziehungen der Urtheile zu einander
           hervortreten zu lassen.  Es ist offenbar nicht dasselbe, ob man blos
-          die Gesetze kennt, oder ob man auch weiss wie die einen durch
+          die Gesetze kennt, oder ob man auch weiss, wie die einen durch
           die andern schon mitgegeben sind.  Auf diese Weise gelangt man zu
           einer kleinen Anzahl von Gesetzen, in welchen, wenn man die
           in den Regeln enthaltenen hinzunimmt, der Inhalt aller, obschon
           unentwickelt, eingeschlossen ist.  Und auch dies ist ein Nutzen der
           ableitenden Darstellungsweise, dass sie jenen Kern kennen lehrt.
           Da man bei der unübersehbaren Menge der aufstellbaren Gesetze
-          nicht all aufzählen kann, so ist Vollständigkeit nicht anders als
+          nicht alle aufzählen kann, so ist Vollständigkeit nicht anders als
           durch Aufsuchung derer zu erreichen, die <emph>der Kraft nach</emph> alle in
-          sich schliessen.  Nun muss freillich zugestanden werden, dass die
+          sich schliessen.  Nun muss freilich zugestanden werden, dass die
           Zurückführung nicht nur in dieser einen Weise möglich ist.  Daher
           werden durch eine solche Darstellungsweise nicht alle Beziehungen
           der Gesetze des Denkens klar gelegt.  Es giebt vielleicht noch
           eine andere Reihe von Urtheilen, aus denen ebenfalls, mit
           Hinzunahme der in den Regeln enthaltenen, alle Denkgesetze
-          abgeleiten werden können.  Immerhin ist mit der hier gegebenen
+          abgeleitet werden können.  Immerhin ist mit der hier gegebenen
           <pb n="26"/>Zurückführungsweise eine solche Menge von Beziehungen dargelegt,
           dass jede andere Ableitung sehr dadurch erleichtert wird.</p>
           <p>Die Zahl der Sätze, die in der folgenden Darstellung den
@@ -1700,9 +1705,9 @@
           und bejaht werden kann.  Man kann das Urtheil auch so in
           Worten ausdrücken:  <gloss>wenn ein Satz &a; gilt, so gilt er auch, falls
           ein beliebiger Satz &b; gilt</gloss>.  Es bedeute z.B. &a; den Satz, dass die
-          Summer der Winkel im Dreiecke <ident>ABC</ident> zwei Rechte betrage;
+          Summe der Winkel im Dreiecke <ident>ABC</ident> zwei Rechte betrage;
           &b; den Satz, dass der Winkel <ident>ABC</ident> ein Rechter sei.<!-- odd indentation --></p>
-          <p>Dan erhalten wir das Urtheil:  <q>wenn die Summe der Winkel
+          <p>Dann erhalten wir das Urtheil:  <q>wenn die Summe der Winkel
           im Dreiecke <ident>ABC</ident> zwei Rechte beträgt, so gilt dies auch für den
           Fall, dass der Winkel <ident>ABC</ident> ein Rechter ist</q>.</p>
           <p>Die 1 rechts von <formula xml:id="ex14.01" rend="inline"
@@ -1720,7 +1725,9 @@
           <formula xml:id="ex14.05">a if c if (b if c)</formula>
           sagt, dass <formula xml:id="ex14.06" rend="inline"
           >a if c</formula> verneint und <formula xml:id="ex14.07" rend="inline"
-          >b if c</formula> bejaht werde.  Die
+          >b if c</formula> bejaht werde.  Die Verneinung von
+          <formula xml:id="add27.01" rend="inline">a if c</formula> aber
+          bedeutet, dass &a; verneint, &c; bejaht werde.  Die
           Verneinung von
           <formula xml:id="ex14.08">a if c if (b if c)</formula>
           bedeutet also, dass &a; verneint, &c; bejaht, <formula xml:id="ex14.09" rend="inline"
@@ -1747,10 +1754,10 @@
           >a if b if c</formula
           >)<?typog bigparen ?>, und wenn der eine von ihnen (&b;)
           wieder die nothwendige Folge des andern (&c;) ist, so ist der
-          Satz (&a;) die nothwendige Folge dieser letzten (&c;) allein.</q></p></q>
+          Satz (&a;) die nothwendige Folge dieses letzten (&c;) allein.</q></p></q>
           <pb n="29"/>Es bedeute z.B.
           <list type="simple">
-            <item>&c;, dass in einer Zahlenreiht <ident>Z</ident> jedes nachfolgende Glied grösser
+            <item>&c;, dass in einer Zahlenreihe <ident>Z</ident> jedes nachfolgende Glied grösser
             als das vorangehende sei;</item>
             <item>&b;, dass ein Glied <ident>M</ident> grösser als <ident>L</ident> sei;</item>
             <item>&a;, dass das Glied <ident>N</ident> grösser als <ident>L</ident> sei.</item>
@@ -1758,7 +1765,7 @@
           Dann erhalten wir folgendes Urtheil:
           <q type="block"><p><q>wenn aus den Sätzen, dass in der Zahlenreihe <ident>Z</ident> jedes
           folgende Glied grösser als das vorangehende ist, und dass das
-          Glied <ident>M</ident> grösser als <ident>L</ident> ist, geschlossen werden dann, dass
+          Glied <ident>M</ident> grösser als <ident>L</ident> ist, geschlossen werden kann, dass
           das Glied <ident>N</ident> grösser als <ident>L</ident> ist, und wenn aus dem Satze, dass
           in der Zahlenreihe <ident>Z</ident> jedes nachfolgende Glied grösser als
           das vorangehende ist, folgt, dass <ident>M</ident> grösser als <ident>L</ident> ist, so kann
@@ -1780,7 +1787,7 @@
             if (b if c)
             if (a if b if c)
             if (a if b) (=3).
-          </formula>
+          </formula><note type="misprint" target="#f003">The 1879 print has no judgement stroke on formula (3) here; it has one where (3) is repeated on p. 30.</note>
           Die 2 links bedeutet, dass rechts davon die Formel (2) steht.
           Der Schluss, welcher den Uebergang von (2) und (1) zu (3)
           bewirkt, ist nach <ref>§ 6</ref> abgekürzt ausgedrückt.  Ausführlich würde
@@ -1805,10 +1812,10 @@
           </formula>
           Um nun den Satz (1) in der verwickelteren Gestalt, in der
           er hier erscheint, leichter erkennbar zu machen, dient die kleine
-          Tabelle under der 1.  Sie besagt, dass man in <formula xml:id="ex15.01" rend="inline"
-          >yes a if b if c</formula>
+          Tabelle unter der 1.  Sie besagt, dass man in <formula xml:id="ex15.01a" rend="inline"
+          >yes a if b if a</formula>
           <pb n="31"/>
-          <formula xml:id="ex15.02">
+          <formula xml:id="ex15.02a">
             a if c if (b if c) if (a if b if c)
           </formula>
           an die Stelle von &a; und
@@ -1860,7 +1867,7 @@
                 if (a if b) (=5).
           </formula></p>
           <pb n="33"/>
-          <p>Die Bedeutung des doppelten Kolons ist in <ref>§ 6</ref> erklärt.
+          <p>Die Bedeutung des doppelten Kolon ist in <ref>§ 6</ref> erklärt.
           Beispiel zu (5).  Es sei
           <list type="simple">
             <item>&a; der Umstand, dass das Stück Eisen &E; magnetisch werde;</item>
@@ -1874,28 +1881,26 @@
                      >wenn der Satz gilt, dass &E; magnetisch wird, sobald durch &D;
             ein galvanischer Strom fliesst;</q></item>
             <item><q xml:id="s15g2" prev="#s15g1" next="#s15g3" rend="nil nil"
-                     >wenn ferner der Satz gild, dass ein galvanischer Strom durch
+                     >wenn ferner der Satz gilt, dass ein galvanischer Strom durch
             &D; fliesst, sobald &T; niedergedrückt wird:</q></item>
             <item><q xml:id="s15g3" prev="#s15g2" rend="nil u66"
                      >so wird &E; magnetisch, wenn &T; niedergedrückt wird.</q></item>
           </list></p>
           <p>Man kann (5) bei Voraussetzung ursächlicher Zusammenhänge
-          so audrücken:
+          so ausdrücken:
           <q type="block"><p><q>wenn &b; eine hinreichende Bedingung für &a;, wenn &c; eine
           hinreichende Bedingung für &b; ist, so ist &c; eine hinreichende
           Bedingung für &a;.</q></p></q></p>
           <!-- invisible paragraph break -->
-          <p><formula xml:id="f006">
-            we have: (5 [replacing (c with d)] =)
-            yes a if b if (b if d) if (a if b),
+          <p><formula xml:id="f006">we have: (5 [replacing (c with d)] =)
+            yes a if d if (b if d) if (a if b),
             from which via (5 [replacing
             (a with a if d if (b if d))
             (b with a if b)]): we infer:
-            yes a if d if (b if d) if c if (a if b if c) (=6).
-          </formula>
+            yes a if d if (b if d) if c if (a if b if c) (=6).</formula>
           </p><!-- taking hr as signal of paragraph break. -->
           <?typog hr ?>
-          <?typog skel Frege, Formelsprache  3 ?>
+          <fw type="norm" place="bottom">Frege, Formelsprache.</fw><fw type="sig" place="bottom">3</fw>
           <pb n="34"/>          
           <p>
           <formula xml:id="f007">
@@ -1914,7 +1919,7 @@
           <list type="simple">
             <!-- unitalicized identifiers ... mark -->
             <item>&d; den Umstand, dass der Kolben K einer Luftpumpe von seiner
-            äussersten Lage links in seine aüsserste Lage rechts bewegt werde;</item>
+            äussersten Lage links in seine äusserste Lage rechts bewegt werde;</item>
             <item>&c; den Umstand, dass der Hahn H in der Stellung I sich befinde;</item>
             <item>&b; den Umstand, dass die Dichtigkeit D der Luft im
             Recipienten der Luftpumpe auf die Hälfte gebracht werde;</item>
@@ -1933,7 +1938,7 @@
             <item><q xml:id="s15g5" prev="#s15g4" next="#s15g6" rend="nil nil"
                      >wenn ferner der Satz gilt, dass die Luftdichtigkeit D auf
             die Hälfte gebracht wird, wenn der Kolben K aus der
-            äussersten Lage links in die äusserste Late rechts bewegt wird, und
+            äussersten Lage links in die äusserste Lage rechts bewegt wird, und
             wenn der Hahn H sich in der Stellung I befindet:</q></item>
             <item><q xml:id="s15g6" prev="#s15g5" rend="nil u66"
                      >so folgt, <?typogr lb ?>
@@ -1970,15 +1975,16 @@
           yes a if c if (a if b) if (b if c) (=9).</formula>
           Dieser Satz unterscheidet sich nur unwesentlich von <ref>(5)</ref>.
           </p><!-- Invisible paragraph break -->
-          <?typog skel 3* ?>
+          <fw type="sig" place="bottom">3*</fw>
           <pb n="36"/><!-- intentionally left typo (b if e if c)
           in premise 8, to test error detection methods. Should be
-          (b if e if d) -->
+          (b if e if d).  2026-12: found by the proofreading pass (and
+          by re-checking each inference step), and corrected. -->
           <p><formula xml:id="f010">we have: 
           (8 [replacing
           (a with b)
           (b with e)] =)
-          yes b if d if e if (b if e if c),
+          yes b if d if e if (b if e if d),
           
           from which via
           (9 [replacing
@@ -1997,7 +2003,7 @@
               (a with b)
               (b with c)
           ] =)
-          b if c if b,
+          yes b if c if b,
           
           from which via (9
           [replacing
@@ -2005,11 +2011,10 @@
               (c with b)]):
           we infer:
               
-          yes a if b if (a if (b if c)) (=11).
-          </formula>
+          yes a if b if (a if (b if c)) (=11).</formula>
           Diese Formel kann man so übersetzen:  <q>wenn der Satz, dass &b;
           oder nicht &c; stattfinde, eine hinreichende Bedingung für &a; ist,
-          so ist &b; allein eine hinreichende Bedingung für &a;</q>.</p>
+          so ist &b; allein eine hinreichende Bedingung für &a;.</q></p>
           <!-- invisible para break -->
           <!-- pb after inference line in derivation of 12 -->
           <p><!-- <pb n="37"/> --><formula xml:id="f012">we have:
@@ -2064,7 +2069,7 @@
           <?typog hr ?>
           <!-- intentionally left error in premise 12 c for d -->
           <p><formula xml:id="f016">we have: (12=)
-          yes a if c if b if c
+          yes a if c if b if d
           if (a if b if c if d)
           from which via (5
             [replacing (a with a if c if b if d)
@@ -2072,8 +2077,7 @@
             (c with e)]):
           we infer:
           yes a if c if b if d if e
-          if (a if b if c if d if e) (=16).
-          </formula>
+          if (a if b if c if d if e) (=16).</formula>
           </p><!-- taking hr as signal of paragraph break -->
           <?typog hr ?>
           <p><formula xml:id="f017">we have:
@@ -2099,7 +2103,7 @@
           (a with a if b)
           (b with c)
           (c with d)] =)
-          yes a if b if c if (c if d)
+          yes a if b if d if (c if d)
           if (a if b if c),
 
           from which via (16 [replacing
@@ -2110,8 +2114,7 @@
 
           yes a if d if b
           if (c if d)
-          if (a if b if c) (=18).
-          </formula>
+          if (a if b if c) (=18).</formula>
           </p><!-- taking hr as signal of paragraph break -->
           <?typog hr?>
           <p><formula xml:id="f019">we have:
@@ -2122,8 +2125,7 @@
           (c with b if c)]):
           we infer:
           yes a if c if d if (a if b)
-          if (b if c if c) (=19).
-          </formula>
+          if (b if c if d) (=19).</formula>
           <pb n="40"/>
           Dieser Satz ist von <ref>(7.)</ref> nur unwesentlich verschieden.</p>
           <p><formula xml:id="f020">we have:
@@ -2239,15 +2241,13 @@
           <p><pb n="43"/>
           <formula xml:id="f027">we have:
           (26 [replacing
-              (b with a if b if a)
-              (b with c)] =)
+              (b with a if b if a)] =)
           yes a if a if (a if b if a)
           
           from which via (1)::
           we infer:
           
-          yes a if a (=27).
-          </formula>
+          yes a if a (=27).</formula>
           Man kann nicht (zugleich) &a; bejahen und &a; verneinen.
           </p>
         </div>
@@ -2380,9 +2380,8 @@
           from which via (9 [replacing (b with b if not c)]):
 
           we infer:
-          yes a if c if (a if b if not c) (=37).
-          </formula>
-          Wenn &a; die nothwendige Folge davong ist, dass &b; oder &c;
+          yes a if c if (a if (b if not c)) (=37).</formula>
+          Wenn &a; die nothwendige Folge davon ist, dass &b; oder &c;
           eintritt, so ist &a; die nothwendige Folge von &c; allein.  Es bedeute z.B.
           <list type="simple">
             <item>&b; den Umstand, dass der erste Factor eines Products P 0 wird;</item>
@@ -2408,22 +2407,21 @@
           (b with a)
           (c with not a)]): we infer:
 
-          yes b if not a if a if not a (=39),
+          yes b if not a if (a if not a) (=39),
 
           from which via (35 [replacing
           (a with b)
           (b with a)
           (c with a if not a)]): we infer:
 
-          yes a if (a if not a) if not b (=40).
-          </formula>
+          yes a if (a if not a) if not b (=40).</formula>
           </p>
         </div>
         <pb n="47"/>
         <div n="§ 19."><!-- Goal 25 April.  Actual 24 April. -->
           <p><formula xml:id="f041">yes not not a if a (=41).</formula>
           Die Bejahung von &a; verneint die Verneinung von &a;.
-          <formula xml:id="f042f">we have: (27=) a if a,
+          <formula xml:id="f042f">we have: (27=) yes a if a,
 
           from which via (41 [replacing
           (a with a if a)]): we infer:
@@ -2433,13 +2431,12 @@
           from which via (40 [replacing
           (b with not (a if a))]): we infer:
 
-          yes a if (a if not a) (=43).
-          </formula>
+          yes a if (a if not a) (=43).</formula>
           Wenn nur die Wahl zwischen &a; und &a; ist, so findet &a; statt.
           Man hat z.B. zwei Fälle zu unterscheiden, welche die ganze
-          Möglichkeit erschöpfen.  Indem man den ersten verfolt, gelangt
+          Möglichkeit erschöpfen.  Indem man den ersten verfolgt, gelangt
           man zu dem Ergebnisse, dass &a; stattfindet; desgleichen, wenn man
-          den zweiten verfolgt.  Dann gilt der Sata &a;.
+          den zweiten verfolgt.  Dann gilt der Satz &a;.
           <formula xml:id="f044ff">we have: (43=)
           yes a if (a if not a)
 
@@ -2458,16 +2455,15 @@
                 if (a if not c)
                 if (c if not a if (a if not c)) (=45)
 
-          from which via (33 [replacing (b with c)]):
+          from which via (33 [replacing (b with c)])::
           we infer: |p48|
 
           yes a if (a if c)
-                if (a if not c) (=46).          
-          </formula>
+                if (a if not c) (=46).</formula>
           <!-- <pb n="48"/> in preceding formula -->
-          Wenn &a; gilt, sowolhl falls &c; eintritt, als auch falls &c; nicht
+          Wenn &a; gilt, sowohl falls &c; eintritt, als auch falls &c; nicht
           eintritt, so gilt &a;.  Ein anderer Ausdruck ist:  <q>wenn &a; oder &c;
-          eintritt, und wenn das Eintreten von &c; zur nothwendigen Folge
+          eintritt, und wenn das Eintreten von &c; &a; zur nothwendigen Folge
           hat, so findet &a; statt.</q>
           <formula xml:id="f047">we have:
           (46=)
@@ -2501,12 +2497,12 @@
           from which via (23 [replacing
               (b with a if c)
               (c with a if b)
-              (d with b if not c)]):
+              (d with b if not c)
+              (e with d)]):
           we infer: |p49|
           
           yes a if d if (a if c) if (a if b)
-                if (b if not c if d) (=48).
-          </formula>
+                if (b if not c if d) (=48).</formula>
           <!-- <pb n="49"/> -->
           Wenn &d; eine hinreichende Bedingung dafür ist, dass &b; oder &c;
           stattfindet, und wenn sowohl &b; als auch &c; eine hinreichende
@@ -2548,8 +2544,8 @@
                 if d
                 if (a if b)
                 if (a if c if d) (= 51).
-          </formula>
-          <!-- skel Frege, Formelsprache.  4 -->
+          </formula><note type="misprint" target="#f049ff">The 1879 print has no judgement stroke on premise 47; it has one on the same formula on p. 48.</note>
+          <fw type="norm" place="bottom">Frege, Formelsprache.</fw><fw type="sig" place="bottom">4</fw>
           <!-- <pb n="50"/> -->
           </p>
         </div>
@@ -2600,7 +2596,7 @@
           
           yes f(c) if f(d) 
                    if (c equiv d) 
-                   if (f(c) if f(c) if (d equiv c)) (=56),
+                   if (f(c) if f(d) if (d equiv c)) (=56),
 
           from which via (52 [replacing
               (d with c)
@@ -2610,8 +2606,7 @@
           
           yes f(c) if f(d) 
                    if (c equiv d) 
-                   (=57).
-          </formula>
+                   (=57).</formula>
           <!-- <pb n="51"/> -->
           </p>
           <?typogr hr?>
@@ -2680,7 +2675,7 @@
           yes f(b) if h(b) if g(b)
               if all fa satisfy (f(fa) if g(fa) if h(fa)) (=60).
           </formula>
-          <!-- skel 4* -->
+          <fw type="sig" place="bottom">4*</fw>
           <!-- <pb n="52"/> -->
           </p><!-- taking hr as signal of paragraph break -->
           <?typogr hr?>
@@ -2710,13 +2705,12 @@
           from which via (8 [replacing
               (a with f(x))
               (b with g(x))
-              (c with all fa satisfy (f(fa) if g(fa)))
+              (d with all fa satisfy (f(fa) if g(fa)))
           ]):
           we infer:
           
           yes f(x) if all fa satisfy (f(fa) if g(fa))
-                   if g(x) (=62).
-          </formula>
+                   if g(x) (=62).</formula>
           Dieses Urtheil ersetzt die Schlussweise Barbara in dem Falle, dass
           der Untersatz (&g;(&x;)) einen besondern Inhalt hat.
           <formula xml:id="f063">we have:
@@ -2778,14 +2772,14 @@
           (=65).
           </formula>
           Hier kommt &fa; in zwei Gebieten vor, ohne dass dies eine
-          besondere Beziehung andeute.  In dem einen Gebiete könnte man
+          besondere Beziehung andeutete.  In dem einen Gebiete könnte man
           statt &fa; auch etwa &fe; schreiben.  Dieses Urtheil ersetzt die
           Schlussweise Barbara für den Fall, dass der Untersatz <formula xml:id="ex22.03" rend="inline"
           >all fa satisfy (g(fa) if h(fa))</formula>
           einen allgemeinen Inhalt hat.  Der Leser, der sich in die
           Ableitungsart der Begriffsschrift hineingedacht hat, wird im Stande
           sein, auch die Urtheile herzuleiten, welche den andern
-          Schlussweisen entsprechen.  Hier mögen diese Beispiele genügen.
+          Schlussweisen entsprechen.  Hier mögen diese als Beispiele genügen.
           <pb n="54"/>
           <formula xml:id="f066">we have:
           (65=)
@@ -2796,14 +2790,13 @@
           from which via (8 [replacing
               (a with f(x) if h(x))
               (b with all fa satisfy (f(fa) if g(fa)))
-              (c with all fa satisfy (g(fa) if h(fa)))
+              (d with all fa satisfy (g(fa) if h(fa)))
           ]):
           we infer:
           
           yes f(x) if h(x)
                    if all fa satisfy (g(fa) if h(fa))
-                   if all fa satisfy (f(fa) if g(fa)) (=66).
-          </formula>
+                   if all fa satisfy (f(fa) if g(fa)) (=66).</formula>
           </p><!-- taking hr as signal of paragraph break -->
           <?typogr hr?>
           <p><formula xml:id="f067f">we have:
@@ -2832,9 +2825,7 @@
           we infer:
           
           yes f(c) if b
-                   if b
-                   if [(all fa satisfy f(fa)) EQUIV b] (=68).
-          </formula>
+                   if [(all fa satisfy f(fa)) EQUIV b] (=68).</formula>
           <?typogr hr?>
           </p>
         </div>
@@ -2845,23 +2836,23 @@
         <div n="§ 23."><!-- Goal: 1 May.  Actual: 29 April -->
           <p>Die folgenden Ableitungen sollen eine allgemeine
           Vorstellung von der Handhabung dieser Begriffsschrift geben, wenn
-          sie auch viellecith nicht hinreichen, deren Nutzen ganz erkennen
+          sie auch vielleicht nicht hinreichen, deren Nutzen ganz erkennen
           zu lassen.  Dieser würde erst bei verwickelteren Sätzen deutlich
           hervortreten.  Ausserdem sieht man an diesem Beispiele, wie das
           von jedem durch die Sinne oder selbst durch eine Anschauung
           a priori gegebenen Inhalte absehende reine Denken allein aus dem
           Inhalte, welcher seiner eigenen Beschaffenheit entspringt, Urtheile
           hervorzubringen vermag, die auf den ersten Blick nur auf Grund
-          irdendeiner Anschauung möglich zu sein scheinen.  Man kann dies
-          mit der Verdichtung vergleichen, mittels derer es gelungen ist,
+          irgendeiner Anschauung möglich zu sein scheinen.  Man kann dies
+          mit der Verdichtung vergleichen, mittels deren es gelungen ist,
           die dem kindlichen Bewusstsein als Nichts erscheinende Luft in
           eine sichtbare tropfenbildende Flüssigkeit zu verwandeln.  Die im
           Folgenden entwickelten Sätze über Reihen übertreffen an
-          Allgemeinheit beiweiten alle ähnlichen, welche aus irgendeiner
+          Allgemeinheit beiweitem alle ähnlichen, welche aus irgendeiner
           Anschauung von Reihen abgeleitet werden können. Wenn man es
           daher für angemessener halten möchte, eine anschauliche
           Vorstellung von Reihe zu Grunde zu legen, so vergesse man nicht,
-          dass die so ewonnenen Sätze, welche etwa gleichen Wortlaut mit
+          dass die so gewonnenen Sätze, welche etwa gleichen Wortlaut mit
           den hier gegebenen hätten, doch lange nicht ebensoviel als diese
           besagen würden, weil sie nur in dem Gebiete eben der
           Anschauung Giltigkeit hätten, auf welche sie gegründet wären.</p>
@@ -2880,15 +2871,15 @@
           </formula>
           <pb n="56"/>
           Dieser Satz unterscheidet sich von den bisher betrachteten
-          Urtheilen dadurch, dass Zeichen darin vorkommen, die forher
+          Urtheilen dadurch, dass Zeichen darin vorkommen, die vorher
           nicht erklärt worden sind; er giebt selber diese Erklärung.  Er
-          sagt nicht:  <q>die rechte Seit der Gleichung hat denselben Inhalt
+          sagt nicht:  <q>die rechte Seite der Gleichung hat denselben Inhalt
           wie die linke</q>; sondern: <q>sie soll denselben Inhalt haben</q>.  Dieser
           Satz ist daher kein Urtheil und folglich auch <emph>kein synthetisches
-          Urteil</emph>, um mich des kantischen Ausdrucks zu bedienen.  Ich
+          Urtheil</emph>, um mich des kantischen Ausdrucks zu bedienen.  Ich
           bemerke dies, weil Kant alle Urtheile der Mathematik für synthetische
           hält.  Wäre nun <ref>(69)</ref> ein synthetisches Urtheil, so wären es
-          auch die daraus abgeleiteten Sätze.  Man kann aer die durch
+          auch die daraus abgeleiteten Sätze.  Man kann aber die durch
           diesen Satz eingeführten Bezeichnungen und daher ihn selbst als
           ihre Erklärung entbehren:  nichts folgt aus ihm, was nicht auch
           ohne ihn erschlossen werden könnte.  Solche Erklärungen haben
@@ -2896,7 +2887,7 @@
           äusserliche Erleichterung herbeizuführen.  Ausserdem dienen sie dazu
           eine besondere Verbindung von Zeichen aus der Fülle der
           möglichen hervorzuheben, um daran einen festern Anhalt für die
-          Vorstellung zu gewinnen.  Wenn nun auch die geannate Erleichterung
+          Vorstellung zu gewinnen.  Wenn nun auch die genannte Erleichterung
           bei der geringen Zahl der hier aufgeführten Urtheile kaum
           merklich ist, so habe ich doch des Beispiels wegen diese Formel
           aufgenommen.</p>
@@ -2905,7 +2896,7 @@
           neuen Zeichen einmal festgesetzt ist, so gilt sie nunmehr, und es
           gilt daher auch Formel <ref>(69)</ref> als Urtheil, aber als analytisches,
           weil es, was in die neuen Zeichen hineingelegt war, nur wieder
-          hervortreten lässt.  Dies Doppelseitigkeit der Formel ist durch
+          hervortreten lässt.  Diese Doppelseitigkeit der Formel ist durch
           die Verdoppelung des Urtheilsstrichs angedeutet.  In Bezug auf
           die folgenden Ableitungen kann also <ref>(69)</ref> als gewöhnliches Urtheil
           behandelt werden.</p>
@@ -2918,7 +2909,7 @@
           nur die Stellen, die vorher von gleichen Buchstaben eingenommen
           waren, auch wieder von gleichen eingenommen werden, und
           wenn verschiedene Buchstaben nicht durch gleiche ersetzt werden.
-          <emph>Dies Gleichheit oder Verschiedenheit der griechischen Buchstaben
+          <emph>Diese Gleichheit oder Verschiedenheit der griechischen Buchstaben
           <pb n="57"/>
           hat aber nur innerhalb der Formel Bedeutung, für die sie wie
           hier für
@@ -2947,12 +2938,12 @@
           keinen Sinn hat.  Man sieht, dass der ausführliche Ausdruck, wie
           verwickelt auch die Functionen &F; und &f; sein mögen, immer mit
           Sicherheit wiedergefunden werden kann, abgesehen von der
-          gleichgiltien Wahl der deutschen Buchstaben.  Es kann
-          <formula xml:id="ex24.07">yes f(Gamma, Lambda)</formula>
-          durch <gloss>&Lambda; ist Ergebnis einer Anwendung des Verfahrens &f; auf
+          gleichgiltigen Wahl der deutschen Buchstaben.  Es kann
+          <formula xml:id="ex24.07">yes f(Gamma, Delta)</formula>
+          durch <gloss>&Delta; ist Ergebnis einer Anwendung des Verfahrens &f; auf
           &Gamma;</gloss>, oder durch <gloss>&Gamma; ist der Gegenstand einer Anwendung des
-          Verfahrens &f;, deren Ergebnis &Lambda; ist</gloss>, oder durch <gloss>&Lambda; steht in der
-          &f;-Beziehung zu &Gamma;</gloss>, oder durch <gloss>&Gamma; steht in der umgekehrten &f;-Beziehung zu &Lambda;</gloss> wiedergegeben werden, welche Ausdrücke als
+          Verfahrens &f;, deren Ergebnis &Delta; ist</gloss>, oder durch <gloss>&Delta; steht in der
+          &f;-Beziehung zu &Gamma;</gloss>, oder durch <gloss>&Gamma; steht in der umgekehrten &f;-Beziehung zu &Delta;</gloss> wiedergegeben werden, welche Ausdrücke als
           gleichbedeutend gelten sollen.
           <pb n="58"/>
           <formula xml:id="ex24.08">expr inherited(F, f, delta, alpha, 1)</formula>
@@ -2960,40 +2951,39 @@
           in der &f;-Reihe vererbt.</gloss>  Diesen Ausdruck kann vielleicht
           folgendes Beispiel annehmbar machen.  Es bedeute
           <list type="simple">
-            <item>&Lamda;(&Mu;, &Nu;) den Umstand, dass &Nu; ein Kind von &Mu; iste;</item>
+            <item>&Lamda;(&Mu;, &Nu;) den Umstand, dass &Nu; ein Kind von &Mu; ist;</item>
             <item>&Sigma;(&Rho;) den Umstand, dass &Rho; ein Mensch ist.  Dann ist</item>
           </list><!-- Yeow.  Sentence extending over list boundary? -->
           <formula xml:id="ex24.09">expr
-          inherited(&Sigma;, &Lambda;, &alpha;, &delta;, 1)
-          </formula><?typogr runon?>
+          inherited(Σ,Λ,α,δ, 1)</formula><note type="misprint" target="#ex24.09">The 1879 print sets α over δ with Σ(α) and Λ(δ, α), the form Frege calls senseless on p. 57; the regular form has Σ(δ) and Λ(α, δ).</note><?typogr runon?>
           oder
           <formula xml:id="ex24.10">
             all fd satisfy
             ((all fa satisfy
               (Sigma(fa) if Lambda(fd, fa)))
             if Sigma(fd))
-          </formula>
+          </formula><note type="misprint" target="#ex24.10">The 1879 print has a Latin d instead of the German 𝔡 in Λ(𝔡, 𝔞).</note>
           der Umstand, dass jedes Kind eines Menschen wieder ein Mensch
           ist, oder dass die Eigenschaft, Mensch zu sein, sich vererbt.  Man
           sieht übrigens, dass die Wiedergabe in Worten schwierig und
-          selbst unmöglich werden kann wenn an die Stellen von &F; und
+          selbst unmöglich werden kann, wenn an die Stellen von &F; und
           &f; sehr verwickelte Functionen treten.  In Worten würde demnach
           der Satz <ref>(69)</ref> so ausgedrückt werden können:
-          <q type="block"><p><q><emph
+          <q type="block"><p><q rend="l99"><emph
           >Wenn aus dem Satze, dass &fraktur-d; die Eigenschaft &F; hat,
-          allgemein, wass auch &fd; sein mag, geschlossen werden kann, dass
+          allgemein, was auch &fd; sein mag, geschlossen werden kann, dass
           jedes Ergebnis einer Anwendung des Verfahrens &f; auf &fd; die
           Eigenschaft &F; habe,</emph></q></p></q>
           <emph>so sage ich:</emph>
           <q type="block"><p><q><q><emph
-          >Die Eigenschaft &F; vererbt sich in der &f;-Reihe.</emph></q></q></p></q>
+          >die Eigenschaft &F; vererbt sich in der &f;-Reihe.</emph></q></q></p></q>
           </p>
         </div>
         <div n="§ 25."><!-- Goal: 3 May.  Actual: 2-3 May ... -->
           <p>
           <formula xml:id="f070ff">we have:
           (69 =)
-          (all fd satisfy
+          yes (all fd satisfy
               ((all fa satisfy 
                     (F(fa) if f(fd, fa)))
                if
@@ -3002,6 +2992,7 @@
           inherited(F, f, delta, alpha, 1)
           
           from which via (68 [replacing
+              (fa with fd)
               (f(Gamma) with all fa satisfy (F(fa) if f(Gamma, fa)) if F(Gamma))
               (b with inherited(F, f, delta, alpha, 1))
               (c with x)
@@ -3023,8 +3014,8 @@
           yes F(y) if f(x, y)
                    if F(x)
                    if inherited(F, f, delta, alpha, 1)
-                   if (F(y) if f(x, y))
-                   if all fa satisfy (F(fa) if f(x, fa)) (=71),
+                   if (F(y) if f(x, y)
+                       if all fa satisfy (F(fa) if f(x, fa))) (=71),
 
           from which via (58 [replacing
               (f(Gamma) with F(Gamma) if f(x, Gamma))
@@ -3035,8 +3026,7 @@
           yes F(y)
            if f(x, y)
            if F(x)
-           if inherited(F, f, delta, alpha, 1) (=72).
-          </formula><!-- <pb n="59"/> -->
+           if inherited(F, f, delta, alpha, 1) (=72).</formula><!-- <pb n="59"/> -->
           <emph>Wenn die Eigenschaft &F; sich in der &f;-Reihe vererbt; wenn
           &x; die Eigenschaft &F; hat und &y; Ergebnis einer Anwendung des
           Verfahrens &f; auf &x; ist: so hat &y; die Eigenschaft &F;.</emph>
@@ -3091,10 +3081,10 @@
           inherited(F, f, delta, alpha, 1)
           
           from which via (52 [replacing
-              (c with all fd satisfy 
-                      (all fa satisfy 
-                      (F(fa) if f(fd, fa))) 
-                      if F(fd))
+              (c with all fd satisfy
+                      ((all fa satisfy
+                      (F(fa) if f(fd, fa)))
+                      if F(fd)))
               (d with inherited(F, f, delta, alpha, 1))
               (f(Gamma) with Gamma)
           ]):
@@ -3105,8 +3095,7 @@
               all fd satisfy 
                   (all fa satisfy
                        (F(fa) if f(fd, fa))
-                  if F(fd)) (=75).
-          </formula><!-- silently corrected quantifiers in outer conditional -->
+                  if F(fd)) (=75).</formula><note type="misprint" target="#f075">In (75) the 1879 print letters the two concavities the wrong way round, 𝔞 outside and 𝔡 inside; the correct form, as in (69), has 𝔡 outside and 𝔞 inside. It also has a stray closing parenthesis after f(δ, α) in the heredity sign.</note><!-- silently corrected quantifiers in outer conditional -->
           <emph>Wenn aus dem Satze, dass &fd; die Eigenschaft &F; hat,  was
           auch &fd; sein mag, geschlossen werden kann, dass jedes Ergebnis
           einer Anwendung des Verfahrens &f; auf &fd; die Eigenschaft &F; habe,
@@ -3132,10 +3121,10 @@
           <formula xml:id="bogon26.02">bogon follows-in-seq(x, y, f)</formula>
           zu schreiben, weil bei einer ausführlich hingeschriebenen Function
           von &x; und &y; diese Buchstaben auch noch ausserhalb der
-          Argumentsstellen vorkommen könnten, wobei dann nich zu ersehen
+          Argumentsstellen vorkommen könnten, wobei dann nicht zu ersehen
           wäre, welche Stellen als Argumentsstellen anzusehen wären.  Die
-          Letzteren müssen also also solche gekennzeichnet werden.  Dies
-          geschieht hier durch die Indices &gamma; und &beta;.  Man muss dies
+          Letzteren müssen also als solche gekennzeichnet werden.  Dies
+          geschieht hier durch die Indices &gamma; und &beta;.  Man muss diese
           verschieden wählen in Anbetracht des Falles, dass die beiden Argumente
           einander gleich wären.  Wir nehmen griechische Buchstaben hierzu,
           damit wir eine gewisse Auswahl haben, um für den Fall, dass
@@ -3147,17 +3136,17 @@
           nur Bedeutung innerhalb des Ausdruckes</emph>
           <formula xml:id="ex26.04">expr follows-in-seq(x, y, f, gamma, beta)</formula>;<?typogr f+p?>
           ausserhalb können dieselben vorkommen, ohne dass hierdurch
-          irgendeine Beziehung zu diesen angedeutete würde.</p>
+          irgendeine Beziehung zu diesen angedeutet würde.</p>
           <p>Wir übersetzen
           <formula xml:id="ex26.05">expr follows-in-seq(x, y, f, gamma, beta)</formula>
           durch <gloss>&y; folgt in der &f;-Reihe auf &x;</gloss>, eine Ausdrucksweise, die
-          freillich nur möglich ist, solange die Function &f; bestimmt ist. In
+          freilich nur möglich ist, solange die Function &f; bestimmt ist. In
           Worten wird demnach <ref>(76)</ref> etwa so ausgesprochen werden können:
-          <q type="block"><p><q><emph
+          <q type="block"><p><q rend="nil nil"><emph
           >Wenn aus den beiden Sätzen, dass jedes Ergebnis einer
           Anwendung des Verfahrens &f; auf &x; die Eigenschaft &F; habe, und
           dass die Eigenschaft &F; sich in der &f;-Reihe vererbe, was auch
-          &F; sein mag, geschlossen werden kann, das &y; die Eigenschaft
+          &F; sein mag, geschlossen werden kann, dass &y; die Eigenschaft
           &F; habe,</emph></q></p></q>
           <emph>so sage ich:</emph>
           <pb n="62"/>
@@ -3184,7 +3173,7 @@
 
           
           from which via (68 [replacing
-              (a with FF)
+              (fa with FF)
               (f(Gamma) with Gamma(y) 
                              if all fa satisfy 
                                 (Gamma(fa) if f(x, fa))
@@ -3197,8 +3186,7 @@
           yes F(y)
               if all fa satisfy (F(fa) if f(x, fa))
               if inherited(F, f, delta, alpha, 1)
-              if follows-in-seq(x, y, f, gamma, beta) (=77).
-          </formula>
+              if follows-in-seq(x, y, f, gamma, beta) (=77).</formula>
           Hier sind nach <ref>§ 10</ref> &F;(&y;), &F;(&fa;), &F;(&alpha;) als verschiedene Functionen
           des Arguments &F; anzusehen.  <ref>(77)</ref> bedeutet:
           <q type="block"><p><emph>Wenn &y; in der &f;-Reihe auf &x; folgt; wenn die Eigenschaft &F;
@@ -3268,23 +3256,23 @@
           yes F(y) if follows-in-seq(x, y, f, gamma, delta)
                    if inherited(F, f, delta, alpha, 1)
                    if F(x) (=81).          
-          </formula><!-- <pb n="63"/> -->
+          </formula><note type="misprint" target="#f078fff">In row c of the table for (2), the 1879 print has F(y) instead of F(α) in the heredity sign.</note><!-- <pb n="63"/> -->
           <pb n="64"/>
           Da in <ref>(74.)</ref> &y; nur in <formula xml:id="ex27.01" rend="inline"
           >maybe F(x) if f(x, y)</formula> vorkommt, so kann bei der
           Ersetzung des &y; durch den deutschen Buchstaben &fa; die Höhlung
           diesem Ausdrucke nach <ref>§ 11</ref> unmittelbar vorhergehen.  Man
           kann <ref>(81)</ref> übersetzen:
-          <q type="block"><p><q>Wenn &x; die Eigenschaft &F; hat, die sich in der &f;-Reihe
+          <q type="block"><p><q rend="nil nil"><emph>Wenn &x; eine Eigenschaft &F; hat, die sich in der &f;-Reihe
           vererbt, und wenn &y; in der &f;-Reihe auf &x; folgt, so hat &y; die
-          Eigenschaft &F;.</q><note place="foot" n="*)">
+          Eigenschaft &F;.</emph></q><note place="foot" n="*)">
           <p>Hierauf beruht die Bernoullische Induction.</p>
           </note></p></q></p>
           <p>Es sei beispielsweise &F; die Eigenschaft, ein Haufe Bohnen
-          zu sein; es sei das Verfahren &f; die Verminderung einse Haufen
+          zu sein; es sei das Verfahren &f; die Verminderung eines Haufens
           Bohnen um eine Bohne, so dass
           <formula xml:id="ex27.02">expr f(a, b)</formula>
-          den Umstand bedeutet, dass &b; alle Bohnen des Haufens &a; ausser
+          den Umstand bedeute, dass &b; alle Bohnen des Haufens &a; ausser
           einer und sonst nichts enthalte. Dann würde man durch unsern
           Satz zu dem Ergebnisse gelangen, dass eine einzige oder selbst
           gar keine Bohne ein Haufe Bohnen sei, wenn die Eigenschaft,
@@ -3294,7 +3282,7 @@
           <!-- invisible paragraph break -->
           <p><formula xml:id="f082">we have:
           (81=)
-          yes F(y) if follows-in-seq(x, y, f, gamma, delta)
+          yes F(y) if follows-in-seq(x, y, f, gamma, beta)
                    if inherited(F, f, delta, alpha, 1)
                    if F(x)
           
@@ -3310,8 +3298,7 @@
               if follows-in-seq(x, y, f, gamma, beta)
               if a
               if inherited(F, f, delta, alpha, 1)
-              if (F(x) if a) (=82).
-          </formula>
+              if (F(x) if a) (=82).</formula>
           </p><!-- taking hr as signal of paragraph break -->
           <?typogr hr?>
           <p><pb n="65"/>
@@ -3343,7 +3330,7 @@
           <?typogr hr?>
           <p><formula xml:id="f084">we have:
           (81=)
-          yes F(y) if follows-in-seq(x, y, f, gamma, delta)
+          yes F(y) if follows-in-seq(x, y, f, gamma, beta)
                    if inherited(F, f, delta, alpha, 1)
                    if F(x)
           
@@ -3357,11 +3344,10 @@
           yes F(y)
               if follows-in-seq(x, y, f, gamma, beta)
               if F(x)
-              if inherited(F, f, delta, alpha, 1) (=84).
-          </formula>
+              if inherited(F, f, delta, alpha, 1) (=84).</formula>
           </p><!-- taking hr as signal of paragraph break -->
           <?typogr hr?>
-          <!-- skel Frege, Formelsprache.   5 -->
+          <fw type="norm" place="bottom">Frege, Formelsprache.</fw><fw type="sig" place="bottom">5</fw>
           <pb n="66"/>
           <p><formula xml:id="f085ff">we have:
           (77=)
@@ -3387,7 +3373,7 @@
               (b with F(y) if inherited(F, f, delta, alpha, 1))
               (c with all fa satisfy (F(fa) if f(x, fa)))
               (d with follows-in-seq(x, y, f, gamma, beta))
-              (e with F(z) if f(y, z) if inherited(F, f, delta, alpha, 1))
+              (a with F(z) if f(y, z) if inherited(F, f, delta, alpha, 1))
           ]):
           we infer:
           
@@ -3405,15 +3391,14 @@
           from which via (73 [replacing
               (y with z)
               (x with y)
-          ]):
+          ])::
           we infer:
           
           yes F(z)
               if f(y, z)
               if inherited(F, f, delta, alpha, 1)
               if all fa satisfy (F(fa) if f(x, fa))
-              if follows-in-seq(x, y, f, gamma, beta) (=87).          
-          </formula>
+              if follows-in-seq(x, y, f, gamma, beta) (=87).</formula>
           <pb n="67"/>
           Die Ableitung dieses Satzes wird in Worten etwa
           folgendermassen lauten:
@@ -3421,7 +3406,7 @@
             <item n="α)">Es folge &y; in der &f;-Reihe auf &x;;</item>
             <item n="β)">es habe jedes Ergebnis einer Anwendung des Verfahrens &f;
             auf &x; die Eigenschaft &F;;</item>
-            <item n="γ)">es vererbe sich die Eigenschaft &F;in der &f;-Reihe.</item>
+            <item n="γ)">es vererbe sich die Eigenschaft &F; in der &f;-Reihe.</item>
           </list>
           Aus diesen Voraussetzungen folgt nach <ref>(85)</ref>:
           <list>
@@ -3464,7 +3449,7 @@
               if f(y, z) (=88).
           </formula>
           <?typogr hr?>
-          <!-- skel 5* -->
+          <fw type="sig" place="bottom">5*</fw>
           </p>
         </div>
         <pb n="68"/>
@@ -3515,7 +3500,7 @@
                  (f with FF)
                  (x with y)
                  (g(Gamma) withf(x, Gamma))
-                 (m with inherited(F, f, delta, alpha, 1))
+                 (m with inherited(FF, f, delta, alpha, 1))
           ] =) yes all FF satisfy
                        (FF(y) 
                        if all fa satisfy (FF(fa) if f(x, fa))
@@ -3527,9 +3512,8 @@
           ]):
           we infer: 
 
-          follows-in-seq(x, y, f, gamma, beta)
-          if f(x, y) (=91).
-          </formula>
+          yes follows-in-seq(x, y, f, gamma, beta)
+          if f(x, y) (=91).</formula>
           <note place="foot" n="*)">
           <p>In Bezug auf die Höhlung mit &FF; siehe <ref>§ 11</ref>.</p>
           </note>
@@ -3537,7 +3521,7 @@
           Es möge hier die Ableitung des Satzes <ref>(91)</ref> in Worten folgen.
           Aus dem Satze:
           <list>
-            <item n="α)"><q>jedes Ergebnis einer Anwendung des Verfahrrens &f;
+            <item n="α)"><q>jedes Ergebnis einer Anwendung des Verfahrens &f;
             auf &x; hat die Eigenschaft &FF;</q></item>
           </list>
           kann, was auch &FF; sein mag, geschlossen werden:
@@ -3549,7 +3533,7 @@
           <q type="block"><p>jedes Ergebnis einer Anwendung des Verfahrens &f; auf
           &x; hat die Eigenschaft &FF;.</p></q>
           Daher gilt nach <ref>(90)</ref> der Satz:
-          <q type="block"><p>><emph>Jedes Ergebnis einer Anwendung eines Verfahrens &f; auf
+          <q type="block"><p><emph>Jedes Ergebnis einer Anwendung eines Verfahrens &f; auf
           einen Gegenstand &x; folgt in der &f;-Reihe auf dies &x;.</emph></p></q></p>
           <!-- invisible paragraph break -->
           <p><formula xml:id="f092">we have:
@@ -3557,7 +3541,7 @@
           yes follows-in-seq(x, y, f, gamma, beta) if f(x, y)
           
           from which via (53 [replacing
-              (f(Alpha) with follows-in-seq(Alpha, y, f, gamma, beta))
+              (f(Alpha) with follows-in-seq(Alpha, y, f, gamma, beta) if f(x, y))
               (c with x)
               (d with z)
           ]):
@@ -3565,8 +3549,7 @@
           
           yes follows-in-seq(z, y, f, gamma, beta)
               if f(x, y)
-              if (x EQUIV z) (=92).
-          </formula>
+              if (x EQUIV z) (=92).</formula>
           </p><!-- taking hr as signal of paragraph break -->
           <?typogr hr?>
           <p><formula xml:id="f093">we have: 
@@ -3577,12 +3560,19 @@
               (h(Gamma) with all fa satisfy (Gamma(fa) if f(x, fa)))
               (b with FF)
           ] =)
-          yes a if b if c
+          yes all FF satisfy
+                  (FF(y)
+                  if all fa satisfy (FF(fa) if f(x, fa))
+                  if inherited(FF, f, delta, alpha, 1))
+              if all FF satisfy
+                  (FF(y)
+                  if inherited(FF, f, delta, alpha, 1)
+                  if all fa satisfy (FF(fa) if f(x, fa)))
           
           from which via (90 [replacing
               (c with all FF satisfy 
                              (FF(y) 
-                             if inherited(Gamma, f, delta, alpha, 1)
+                             if inherited(FF, f, delta, alpha, 1)
                              if all fa satisfy (FF(fa) if f(x, fa))))
           ]):
           we infer: |p70|
@@ -3591,8 +3581,7 @@
               if all FF satisfy
               (FF(y)
               if inherited(FF, f, delta, alpha, 1)
-              if all fa satisfy (FF(fa) if f(x, fa))) (=93).
-          </formula>
+              if all fa satisfy (FF(fa) if f(x, fa))) (=93).</formula>
           <!-- <pb n="70"/> -->
           </p>
           <?typogr hr?>          
@@ -3621,17 +3610,17 @@
           yes follows-in-seq(x, z, f, gamma, beta)
               if follows-in-seq(x, y, f, gamma, beta)
               if f(y, z)
-              if all FF satisfy
-                     (FF(z) 
+              if (all FF satisfy
+                     (FF(z)
                      if inherited(FF, f, delta, alpha, 1)
                      if all fa satisfy
                      (FF(fa) if f(x, fa)))
-              if follows-in-seq(x, y, f, gamma, beta)
-              if f(y, z) (=94),
+                  if follows-in-seq(x, y, f, gamma, beta)
+                  if f(y, z)) (=94),
           
           from which via (88 [replacing
               (F with FF)
-          ]):
+          ])::
           we infer:
           
           yes follows-in-seq(x, z, f, gamma, beta)
@@ -3647,11 +3636,10 @@
           
           yes follows-in-seq(x, z, f, gamma, beta)
           if f(y, z)
-          if follows-in-seq(x, y, f, gamma, beta) (=96).
-          </formula>
+          if follows-in-seq(x, y, f, gamma, beta) (=96).</formula>
           <!-- <pb n="71"/> -->
           </p>
-          <p><emph>Jedes Ergebnis einder Anwendung des Verfahrens &f; auf einen
+          <p><emph>Jedes Ergebnis einer Anwendung des Verfahrens &f; auf einen
           Gegenstand, der in der &f;-Reihe auf &x; folgt, folgt in der &f;-Reihe
           auf &x;.</emph>
           </p>
@@ -3768,22 +3756,21 @@
               (z with v)
           ], 92 [replacing
               (x with z)
-              (z with w)
+              (z with x)
               (y with v)
           ])::
           we infer:
           
           yes follows-in-seq(x, v, f, gamma, beta)
               if f(z, v)
-              if follows-or-same(x, z, f, gamma, beta) (=102).
-          </formula>
+              if follows-or-same(x, z, f, gamma, beta) (=102).</formula>
           <!-- note is attached to first formula in 102 -->
           <note place="foot" n="*)">
             <p>In Betreff des letzten Schlusses siehe <ref>§ 6</ref>.</p>
           </note>
           Die Ableitung von <ref>(102)</ref> mag hier in Worten folgen.
           <q type="block"><p>
-            Wenn &z; dasselbe wie &x; ist, so folgt nach <ref>(92)</ref> jeden Ergebnis
+            Wenn &z; dasselbe wie &x; ist, so folgt nach <ref>(92)</ref> jedes Ergebnis
             einer Anwendung des Verfahrens &f; auf &z; in der  &f;-Reihe auf &x;.
             Wenn &z; in der &f;-Reihe auf &x; folgt, so folgt nach <ref>(96)</ref> jedes
             Ergebnis einer Anwendung von &f; auf &z; in der &f;-Reihe auf &x;.
@@ -3875,7 +3862,7 @@
           ]):
           we infer:
           
-          yes follows-in-seq(x, v, f, gamma, beta)
+          yes follows-or-same(z, v, f, gamma, beta)
               if f(y, v)
               if follows-or-same(z, y, f, gamma, beta)
               if (follows-in-seq(z, v, f, gamma, beta)
@@ -3885,13 +3872,12 @@
           from which via (102 [replacing
               (x with z)
               (z with y)
-          ]):
+          ])::
           we infer:
           
           yes follows-or-same(z, v, f, gamma, beta)
               if f(y, v)
-              if follows-or-same(z, y, f, gamma, beta) (=108).
-          </formula>
+              if follows-or-same(z, y, f, gamma, beta) (=108).</formula><note type="misprint" target="#f107f">In premise 106 with x | z, z | v, the 1879 print has y_β instead of v_β in the second line, i.e. f(z_γ, y_β) instead of f(z_γ, v_β).</note>
           Hier folge die Ableitung von <ref>(108)</ref> in Worten.
           <q type="block"><p>Wenn &y; der mit &z; anfangenden &f;-Reihe angehört, so folgt nach
           <ref>(102)</ref> jedes Ergebnis einer Anwendung des Verfahrens &f; auf &y;
@@ -3928,8 +3914,8 @@
                         1)
           (=109).
           </formula>
-          <emph>Die Eigenschaft, der mit &z; anfangenden &f;-Reihe
-          anzugehören, vererbts sich in der &f;-Reihe.</emph>
+          <emph>Die Eigenschaft, der mit &x; anfangenden &f;-Reihe
+          anzugehören, vererbt sich in der &f;-Reihe.</emph>
           </p>
           <pb n="75"/>
           <!-- invisible paragraph break -->
@@ -3950,15 +3936,16 @@
           
           yes follows-or-same(x, m, f, gamma, beta)
           if follows-in-seq(y, m, f, gamma, beta)
-          if all fa satisfy (follows-or-same(fx, fa, f, gamma, beta)
+          if all fa satisfy (follows-or-same(x, fa, f, gamma, beta)
                              if f(y, fa))
-          (=110).
-          </formula>
+          (=110).</formula>
           </p>
           <?typogr hr?>
           <p><formula xml:id="f111">we have:
           (108=)
           yes follows-or-same(z, v, f, gamma, beta)
+              if f(y, v)
+              if follows-or-same(z, y, f, gamma, beta)
           
           from which via (25 [replacing
               (a with follows-or-same(z, v, f, gamma, beta))
@@ -3971,13 +3958,12 @@
           yes follows-or-same(z, v, f, gamma, beta)
               if not follows-in-seq(v, z, f, gamma, beta)
               if f(y, v)
-              if follows-or-same(z, y, f, gamma, beta) (=111).
-          </formula>
+              if follows-or-same(z, y, f, gamma, beta) (=111).</formula>
           Folgendes ist die Ableitung von <ref>(111)</ref> in Worten.
           <q type="block"><p>Wenn &y; der mit &z; anfangenden &f;-Reihe angehört, so gehört
           nach <ref>(108)</ref> jedes Ergebnis einer Anwendung des Verfahrens
           &f; auf &y; der mit &z; anfangenden &f;-Reihe an.</p>
-          <p>Daher gehört dann jedes Ergebnis einder Anwendung des
+          <p>Daher gehört dann jedes Ergebnis einer Anwendung des
           Verfahrens &f; auf &y; der mit &z; anfangenden &f;-Reihe an, oder geht
           in der &f;-Reihe dem &z; vorher.</p>
           </q>
@@ -4023,13 +4009,12 @@
           from which via (104 [replacing
               (x with z)
               (z with x)
-          ]):
+          ])::
           we infer:
           
           yes follows-or-same(x, z, f, gamma, beta)
               if not follows-in-seq(z, x, f, gamma, beta)
-              if follows-or-same(z, x, f, gamma, beta) (=114).
-          </formula>
+              if follows-or-same(z, x, f, gamma, beta) (=114).</formula>
           Folgendes ist die Ableitung dieser Formel in Worten.
           <list type="simple">
             <item>Es gehöre &x; der mit &z; anfangenden &f;-Reihe an.</item>
@@ -4038,7 +4023,7 @@
           </list>
           </p>
           <pb n="77"/>
-          <p>Aus den letzeten beiden Sätzen folgt:  &z; gehört der mit &x;
+          <p>Aus den letzten beiden Sätzen folgt:  &z; gehört der mit &x;
           anfangenden &f;-Reihe an; oder &x; folgt in der &f;-Reihe auf &z;.
           Daher:
           <q type="block"><p><emph
@@ -4050,14 +4035,13 @@
         <div n="§ 31."><!-- Goal: 12 May.  Actual: 9-19 May. -->
           <p><formula xml:id="f115">let us denote:
           all fe satisfy
-          all fd satisfy
-          (all fa satisfy (fa equiv fe) if f(fd, fa))
-          if f(fd, fe)
+          (all fd satisfy
+          ((all fa satisfy ((fa equiv fe) if f(fd, fa)))
+          if f(fd, fe)))
 
           with the expression:
 
-          unambiguous(f, delta, epsilon) (=115).
-          </formula><note place="foot" n="*)"><!-- footnote marker on right brace of 115 -->
+          unambiguous(f, delta, epsilon) (=115).</formula><note place="foot" n="*)"><!-- footnote marker on right brace of 115 -->
           <p><ref>§ 24</ref>.</p>
           </note>
           Ich übersetze
@@ -4074,9 +4058,9 @@
           <p><formula xml:id="f116ffffff">we have:
           (115=)
           yes (all fe satisfy
-              all fd satisfy
-              (all fa satisfy (fa equiv fe) if f(fd, fa))
-              if f(fd, fe))
+              (all fd satisfy
+              ((all fa satisfy ((fa equiv fe) if f(fd, fa)))
+              if f(fd, fe))))
               
               EQUIV
 
@@ -4084,8 +4068,8 @@
           
           from which via (68 [replacing
               (f(Gamma) with all fd satisfy
-                             (all fa satisfy (fa equiv Gamma) if f(fd, fa))
-                             if f(fd, Gamma))
+                             ((all fa satisfy ((fa equiv Gamma) if f(fd, fa)))
+                             if f(fd, Gamma)))
               (b with unambiguous(f, delta, epsilon))
               (c with x)
               (fa with fe)
@@ -4162,7 +4146,7 @@
               (d with f(y, x))
               (e with unambiguous(f, delta, epsilon))
               (a with follows-or-same(x, a, f, gamma, beta))
-          ])::
+          ]):
           we infer: |p79|
           
           yes follows-or-same(x, a, f, gamma, beta)
@@ -4177,13 +4161,11 @@
           ])::
           we infer: 
           
-          yes all fa satisfy
-                  (follows-or-same(x, fa, f, gamma, beta)
-                  if f(y, fa))
+          yes follows-or-same(x, a, f, gamma, beta)
+              if f(y, a)
               if f(y, x)
               if unambiguous(f, delta, epsilon)
-          (=122).
-          </formula>
+          (=122).</formula>
           <!-- <pb n="78"/>
                <pb n="79"/> -->
           </p>
@@ -4220,14 +4202,13 @@
                           (follows-or-same(x, fa, f, gamma, beta)
                           if f(y, fa))) (=123),
           
-          from which via (110):
+          from which via (110)::
           we infer: |p80|
           
           yes follows-or-same(x, m, f, gamma, beta)
               if follows-in-seq(y, m, f, gamma, beta)
               if f(y, x)
-              if unambiguous(f, delta, epsilon) (=124).
-          </formula><!-- <pb n="80"/> -->
+              if unambiguous(f, delta, epsilon) (=124).</formula><!-- <pb n="80"/> -->
           </p>
           <p>Es folge in Worten die Ableitung der Formeln <ref>(122)</ref> und <ref>(124)</ref>.</p>
           <p>Es sei &x; Ergebnis einer Anwendung des eindeutigen
@@ -4238,7 +4219,7 @@
           des Verfahrens &f; auf &y; der mit &x; anfangenden &f;-Reihe an.</p>
           <p rend="flushleft">Also:
           <q type="block"><p><emph>Wenn &x; Ergebnis einer Anwendung des eindeutigen
-          Verfahrens &f; auf &y; ist, so gehört jedes Ergebnis einder
+          Verfahrens &f; auf &y; ist, so gehört jedes Ergebnis einer
           Anwendung des Verfahrens &f; auf &y; der mit &x; anfangenden &f;-Reihe
           an.</emph> <ref>(Formel 122.)</ref></p></q></p>
           <p>Es folge &m; in der &f;-Reihe auf &y;.  Dann ergiebt sich aus <ref>(110)</ref>:
@@ -4248,9 +4229,9 @@
           <p>Dies mit <ref>(122)</ref> verbunden zeigt,
           <q type="block"><p>dass, wenn &x; Ergebnis einer Anwendung des eindeutigen Verfahrens &f; auf &y; ist, &m; der mit &x; anfangenden &f;-Reihe angehört.</p></q></p>
           <p>Also:
-          <q type="block"><p><emph>Wenn &x; Ergebnix einer Anwendung des eindeutigen Verfahrens
+          <q type="block"><p><emph>Wenn &x; Ergebnis einer Anwendung des eindeutigen Verfahrens
           &f; auf &y; ist, und wenn &m; in der &f;-Reihe auf &y; folgt, so
-          gehört &m; der mit &x; anfangenden &f;-Reihe an.</emph> <ref>(Formal 124).</ref></p>
+          gehört &m; der mit &x; anfangenden &f;-Reihe an.</emph> <ref>(Formel 124).</ref></p></q></p>
           <pb n="81"/>
           <p><formula xml:id="f125f">we have:
           (124=)
@@ -4289,12 +4270,12 @@
               if follows-in-seq(y, m, f, gamma, beta)
               if f(y, x)
               if unambiguous(f, delta, epsilon) (=126).
-          </formula>
-          Hier folgt die Ableitung dieser Formel in Worten.</p>
+          </formula><note type="misprint" target="#f125f">In (125) the 1879 print leaves out ε in f(δ, ε) of the unambiguity sign.</note>
+          Hier folgt die Ableitung dieser Formel in Worten.
           <list type="simple">
           <item>Es sei &x; Ergebnis einer Anwendung des eindeutigen Verfahrens
-          &f; auf &y;.</item>
-          <!-- skel Frege, Formelsprache    6 -->
+          &f; auf &y;.
+          <fw type="norm" place="bottom">Frege, Formelsprache.</fw><fw type="sig" place="bottom">6</fw></item>
           <pb n="82"/>
           <item>Es folge &m; in der &f;-Reihe auf &y;.</item>
           <item>Dann gehört nach <ref>(124)</ref> &m; der mit &x; anfangenden &f;-Reihe an.</item>
@@ -4302,7 +4283,7 @@
           </list>
           Dies kann man auch ausdrücken:
           <q type="block"><p>&x; gehört der mit &m; anfangenden &f;-Reihe an, oder geht in
-          der &f;-Reihe dem &m; voran.</p></q></q>
+          der <choice><sic>&f;-Reise</sic><corr>&f;-Reihe</corr></choice> dem &m; voran.</p></q>
           Daher:
           <q type="block"><p><emph
           >Wenn &m; in der &f;-Reihe auf &y; folgt, und wenn das Verfahren
@@ -4324,7 +4305,7 @@
                       if not follows-in-seq(x, m, f, gamma, beta))
               (b with follows-in-seq(y, m, f, gamma, beta))
               (c with f(y, x))
-              (b with unambiguous(f, delta, epsilon))
+              (d with unambiguous(f, delta, epsilon))
           ]):
           we infer:
           
@@ -4366,8 +4347,7 @@
               if f(y, x)
               if (follows-or-same(m, y, f, gamma, beta)
                   if not follows-in-seq(y, m, f, gamma, beta))
-              if unambiguous(f, delta, epsilon) (=129).
-          </formula>
+              if unambiguous(f, delta, epsilon) (=129).</formula>
           <!-- <pb n="83"/> -->
           In Worten lautet <ref>(129)</ref> so:
           <q type="block"><p><emph
@@ -4377,7 +4357,7 @@
           Verfahrens &f; auf &y; der mit &m; anfangenden &f;-Reihe an, oder
           geht in der &f;-Reihe dem &m; vorher.</emph></p></q>
           </p>
-          <!-- skel 6* -->
+          <fw type="sig" place="bottom">6*</fw>
           <pb n="84"/>
           <p><formula xml:id="f130f">we have:
           (129 [replacing
@@ -4397,7 +4377,8 @@
               (b with all fd satisfy 
                       (all fa satisfy 
                       (follows-or-same(m, fa, f, gamma, beta)
-                      if not follows-in-seq(fa, m, f, gamma, beta))
+                      if not follows-in-seq(fa, m, f, gamma, beta)
+                      if f(fd, fa))
                       if (follows-or-same(m, fd, f, gamma, beta)
                           if not follows-in-seq(fd, m, f, gamma, beta))))
               (c with unambiguous(f, delta, epsilon))
@@ -4435,8 +4416,7 @@
                           if not follows-in-seq(alpha, m, f, gamma, beta), 
                           f, 
                           delta, alpha, 1)
-              if unambiguous(f, delta, epsilon) (=131).
-          </formula>
+              if unambiguous(f, delta, epsilon) (=131).</formula>
           <!-- <pb n="85"/> -->
           In Worten lautet <ref>(131)</ref> so:
           <q type="block"><p><emph
@@ -4484,15 +4464,14 @@
           from which via (83 [replacing
               (g(Gamma) with follows-or-same(m, Gamma, f, gamma, beta))
               (h(Gamma) with follows-in-seq(Gamma, m, f, gamma, beta))
-          ]):
+          ])::
           we infer: 
           
           yes follows-or-same(m, y, f, gamma, beta)
           if not follows-in-seq(y, m, f, gamma, beta)
           if follows-in-seq(x, y, f, gamma, beta)
           if follows-in-seq(x, m, f, gamma, beta)
-          if unambiguous(f, delta, epsilon) (=133).
-          </formula>
+          if unambiguous(f, delta, epsilon) (=133).</formula>
           <!-- <pb n="86"/> -->
           In Worten lautet dieser Satz so:
           <q type="block"><p><emph
@@ -4505,7 +4484,7 @@
           <?typogr hr?>
 
           <p>
-            Ich lasse hier eine Tafel folgen, as der zu ersehen ist, an
+            Ich lasse hier eine Tafel folgen, aus der zu ersehen ist, an
             welchen Stellen von einer Formel zur Ableitung einer andern
             Gebrauch gemacht ist.  Man kann sich ihrer bedienen, um die
             Verwendungsweisen einer Formel nachzusehen.  Auch ist daraus
@@ -4575,6 +4554,7 @@
             <row><cell>9</cell><cell>61</cell></row>
             <row><cell>9</cell><cell>117</cell></row>
             <row><cell>9</cell><cell>130</cell></row>
+            <row><cell>9</cell><cell>132</cell></row>
             <row><cell>10</cell><cell>30</cell></row>
             <row><cell>11</cell><cell>112</cell></row>
             <row><cell>12</cell><cell>13</cell></row>
@@ -4638,7 +4618,7 @@
             <row><cell>38</cell><cell>39</cell></row>
             <row><cell>39</cell><cell>40</cell></row>
             <row><cell>40</cell><cell>43</cell></row>
-            <row><cell>42</cell><cell>42</cell></row>
+            <row><cell>41</cell><cell>42</cell></row>
             <row><cell>42</cell><cell>43</cell></row>
             <row><cell>43</cell><cell>44</cell></row>
             <milestone unit="column"/>
@@ -4655,6 +4635,8 @@
             <row><cell>52</cell><cell>57</cell></row>
             <row><cell>52</cell><cell>89</cell></row>
             <row><cell>52</cell><cell>105</cell></row>
+            <row><cell>53</cell><cell>55</cell></row>
+            <row><cell>52</cell><cell>75</cell></row><!-- sic: out of numerical order in the print -->
             <row><cell>53</cell><cell>92</cell></row>
             <row><cell>54</cell><cell>55</cell></row>
             <row><cell>55</cell><cell>56</cell></row>
@@ -4725,6 +4707,7 @@
             <row><cell>96</cell><cell>97</cell></row>
             <row><cell>96</cell><cell>102</cell></row>
             <row><cell>97</cell><cell>98</cell></row>
+            <milestone unit="column"/>
             <row><cell>98</cell><cell>&mdash;</cell></row>
             <row><cell>99</cell><cell>100</cell></row>
             <row><cell>99</cell><cell>105</cell></row>
@@ -4745,6 +4728,7 @@
             <row><cell>110</cell><cell>124</cell></row>
             <row><cell>111</cell><cell>129</cell></row>
             <row><cell>112</cell><cell>113</cell></row>
+            <row><cell>112</cell><cell>122</cell></row>
             <row><cell>113</cell><cell>114</cell></row>
             <milestone unit="column"/>
             <row><cell>114</cell><cell>126</cell></row>

@@ -6,7 +6,13 @@
   <svg:desc>SVG rendering of the table of opposites at the end of
   section 12 of Frege's Begriffsschrift.
   
-  SVG written by hand. 2023-04-23</svg:desc>
+  SVG written by hand. 2023-04-23
+
+  2026-12-07: the four formulas now come from the generated
+  ex12.11.*_01.svg (the older tafel-*.svg copies drew their text with
+  foreignObject, which image renderers do not show).  For browsers
+  and e-book readers, use tafel-sec-12-inline.svg, which build/build.sh
+  makes from this file with src/inline-svg-images.xsl.</svg:desc>
   <svg:style type="text/css">
         line, path { 
         stroke: black;
@@ -26,22 +32,22 @@
   <svg:defs>
     <svg:g id="ul">
       <svg:title>The upper-left formula</svg:title>
-      <svg:image xlink:href="tafel-ul.svg" transform="translate(0,-10)"
+      <svg:image xlink:href="ex12.11.ul_01.svg" transform="translate(0,-10)"
                  height="30" width="72"/>
     </svg:g>
     <svg:g id="ur">
       <svg:title>The upper-right formula</svg:title>
-      <svg:image xlink:href="tafel-ur.svg" transform="translate(0,-10)"
+      <svg:image xlink:href="ex12.11.ur_01.svg" transform="translate(0,-10)"
                  height="30" width="72"/>
     </svg:g>
     <svg:g id="ll">
       <svg:title>The lower-left formula</svg:title>
-      <svg:image xlink:href="tafel-ll.svg" transform="translate(0,0)"
+      <svg:image xlink:href="ex12.11.ll_01.svg" transform="translate(0,0)"
                  height="30" width="72"/>
     </svg:g>
     <svg:g id="lr">
       <svg:title>The lower-right formula</svg:title>
-      <svg:image xlink:href="tafel-lr.svg" transform="translate(0,0)"
+      <svg:image xlink:href="ex12.11.lr_01.svg" transform="translate(0,0)"
                  height="30" width="72"/>
     </svg:g>
 

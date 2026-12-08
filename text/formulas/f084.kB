@@ -1,6 +1,6 @@
 we have:
           (81=)
-          yes F(y) if follows-in-seq(x, y, f, gamma, delta)
+          yes F(y) if follows-in-seq(x, y, f, gamma, beta)
                    if inherited(F, f, delta, alpha, 1)
                    if F(x)
           

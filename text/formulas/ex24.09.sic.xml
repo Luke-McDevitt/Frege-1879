@@ -1,0 +1,3 @@
+<!-- Hand-written (2026-12): ex24.09 as the 1879 print has it (p. 57):
+     alpha over delta, Sigma(alpha) over Lambda(delta, alpha), the form Frege
+     himself calls senseless.  ex24.09.xml is the regular form. --><mention><leaf><is-inherited property-on="first"><property>Σ</property><function><var>Λ</var></function><dummy-var>α</dummy-var><dummy-var>δ</dummy-var><order-argument>2</order-argument></is-inherited></leaf></mention>

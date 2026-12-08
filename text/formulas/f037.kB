@@ -5,4 +5,4 @@ we have:
           from which via (9 [replacing (b with b if not c)]):
 
           we infer:
-          yes a if c if (a if b if not c) (=37).
+          yes a if c if (a if (b if not c)) (=37).

@@ -3,7 +3,7 @@ we have:
           yes follows-in-seq(x, y, f, gamma, beta) if f(x, y)
           
           from which via (53 [replacing
-              (f(Alpha) with follows-in-seq(Alpha, y, f, gamma, beta))
+              (f(Alpha) with follows-in-seq(Alpha, y, f, gamma, beta) if f(x, y))
               (c with x)
               (d with z)
           ]):

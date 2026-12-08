@@ -9,7 +9,7 @@ we have:
           from which via (8 [replacing
               (a with f(x))
               (b with g(x))
-              (c with all fa satisfy (f(fa) if g(fa)))
+              (d with all fa satisfy (f(fa) if g(fa)))
           ]):
           we infer:
           

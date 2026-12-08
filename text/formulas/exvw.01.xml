@@ -1,1 +1,1 @@
-<formula><yes><not><not><leaf><equivalence><var>a</var><equiv-sign/><var>a</var></equivalence></leaf></not></not></yes></formula>
+<formula><yes><leaf><equivalence><not><not><leaf><var>a</var></leaf></not></not><equiv-sign/><var>a</var></equivalence></leaf></yes></formula>

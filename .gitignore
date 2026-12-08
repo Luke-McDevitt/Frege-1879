@@ -1,0 +1,8 @@
+# Tools fetched for the build (Saxon, EPUBCheck, the reference scan)
+.tools/
+# Build output (the e-books and their staging folders)
+out/
+# Editor backups
+*~
+\#*#
+.#*

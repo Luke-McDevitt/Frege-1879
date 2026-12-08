@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -62,7 +65,7 @@ from which via (18
     (c with b if c)
 ]): we infer:
 
-yes a if c if d if (a if b) if (b if c if c) (=19)</pre>
+yes a if c if d if (a if b) if (b if c if d) (=19)</pre>
       <hr/>
       <div class="inference">
          <div class="premise">
@@ -70,7 +73,9 @@ yes a if c if d if (a if b) if (b if c if c) (=19)</pre>
                <div class="left-label">9</div>
             </div>
             <div class="premise-formula">
-               <img src="f019_01.svg" alt="(9=) yes a if c if (a if b) if (b if c)"/>
+               <img src="f019_01.svg"
+                    alt="(9=) yes a if c if (a if b) if (b if c)"
+                    style="width: 6.71em; height: 7.7em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -84,11 +89,13 @@ yes a if c if d if (a if b) if (b if c if c) (=19)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f019_st01.svg"
-                    alt="[replacing: (a with a if c) (b with a if b) (c with b if c) ]"/>
+                    alt="[replacing: (a with a if c) (b with a if b) (c with b if c) ]"
+                    style="width: 5.45em; height: 8.5em;"/>
             </div>
             <div class="conclusion-formula">
                <img src="f019_02.svg"
-                    alt="yes a if c if d if (a if b) if (b if c if c) (=19)"/>
+                    alt="yes a if c if d if (a if b) if (b if c if d) (=19)"
+                    style="width: 8.03em; height: 10.1em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(19.</div>
@@ -97,6 +104,6 @@ yes a if c if d if (a if b) if (b if c if c) (=19)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:16:05.92674-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.394-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

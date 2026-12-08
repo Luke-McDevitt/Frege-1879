@@ -1,0 +1,231 @@
+/* frege.css:  style sheet for the e-book of Frege's Begriffsschrift.
+   Kept simple on purpose:  e-book reading systems vary widely in what
+   CSS they support, and the reader's own font and size settings should
+   win.  Formulas are images sized in ems (see svg-x-kb.xsl), so they
+   follow the reader's font size.
+
+   Revisions:
+     2026-12-07 : fork : made this style sheet */
+
+body {
+  font-family: serif;
+  line-height: 1.4;
+  margin: 0 0.5em;
+}
+
+p {
+  margin: 0;
+  text-indent: 1.2em;
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
+/* Text continuing after a displayed formula or quotation */
+p.cont, p.unindented, p.flushleft { text-indent: 0; }
+
+h1, h2 {
+  text-align: center;
+  font-weight: normal;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+h1 { font-size: 1.3em; margin: 1.5em 0 1em; }
+h2 { font-size: 1.1em; font-style: italic; margin: 1.2em 0 0.6em; }
+
+section.section { margin-top: 0.6em; }
+.secno { font-weight: bold; }
+p.secno-alone { text-indent: 0; }
+
+/* Letter-spacing (gesperrt), Frege's emphasis by spacing */
+.spaced { letter-spacing: 0.15em; font-style: normal; }
+
+/* Letters in the running text */
+.ident { font-style: italic; }
+.ident.upright { font-style: normal; }
+
+blockquote { margin: 0.5em 2em; }
+blockquote p { text-indent: 0; text-align: left; }
+
+/* Page numbers of the 1879 edition */
+.pb {
+  font-size: 0.65em;
+  color: #888;
+  font-style: normal;
+  font-weight: normal;
+  text-indent: 0;
+}
+div.pb { text-align: right; margin: 0.3em 0; }
+
+/* Printer's signature lines:  kept in the source, not shown */
+.fw { display: none; }
+
+/* Formulas */
+/* Displayed formulas (a div, or a span inside an emphasized sentence) */
+.formula.display {
+  display: block;
+  margin: 0.7em 0;
+  text-align: center;
+  text-indent: 0;
+  font-style: normal;
+}
+span.blockquote { display: block; margin: 0.5em 2em; }
+span.blockquote span.p { display: block; }
+img.formula {
+  height: auto;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.formula-inline img.formula { vertical-align: middle; }
+/* Number of a formula standing alone, at the right margin:  "(1." */
+.formula .fno { float: right; font-style: normal; margin-left: 0.5em; }
+/* Mark of an editorial note on a misprint */
+a.noteref.ednote { margin-left: 0.2em; }
+section.ednotes { font-family: sans-serif; font-size: 0.75em; }
+.foreign { font-style: italic; }
+.formula.kb code { font-size: 0.8em; }
+
+/* Inferences:  premise label | formula | conclusion label */
+table.inference {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.2em 0;
+}
+table.inference td {
+  vertical-align: top;
+  padding: 0 0.3em;
+  text-indent: 0;
+  text-align: left;
+}
+/* Definite column widths:  a formula image (max-width: 100%) in a cell
+   sized only by its content would shrink to nothing. */
+table.inference td:first-child { width: 25%; }
+table.inference td.premise-formula,
+table.inference td.conclusion-formula,
+table.inference td.inference-line-wrap {
+  width: 65%;
+}
+table.inference td.conclusion-label {
+  vertical-align: bottom;
+  text-align: right;
+}
+hr.inference-line {
+  border: 0;
+  border-top: 1px solid black;
+  margin: 0.2em 0;
+  width: 100%;
+}
+hr.double {
+  border: 0;
+  border-top: 3px double black;
+  height: 0;
+}
+
+/* Lists */
+ul.plain, ul.simple { list-style: none; padding-left: 1.5em; margin: 0.4em 0; }
+ul.centered { text-align: center; padding-left: 0; }
+ol { margin: 0.4em 0; }
+li p { text-indent: 0; }
+.itemno { font-style: normal; }
+
+/* Footnotes */
+a.noteref {
+  vertical-align: super;
+  font-size: 0.75em;
+  line-height: 0;
+  text-decoration: none;
+}
+section.footnotes {
+  margin-top: 2em;
+  border-top: 1px solid #999;
+  font-size: 0.85em;
+}
+aside.footnote { margin: 0.5em 0; }
+aside.footnote p { text-indent: 0; }
+a.fnmark { text-decoration: none; }
+
+/* Frege's table of contents (Inhalt) */
+p.toc-part { text-indent: 0; margin-top: 1em; font-weight: bold; }
+table.tei { width: 100%; border-collapse: collapse; margin: 0.3em 0; }
+table.tei td { vertical-align: top; padding: 0.1em 0.3em; text-indent: 0; }
+table.tei td.c1 { width: 3em; white-space: nowrap; }
+table.tei td.c3 { width: 2.5em; text-align: right; vertical-align: bottom; }
+table.tei td.grphead { text-align: center; font-style: italic; padding-top: 0.6em; }
+section.toc a, table.tei a { color: inherit; text-decoration: none; }
+
+/* Cover and title page */
+section.cover { text-align: center; margin: 0; padding: 0; }
+img.cover { max-width: 100%; max-height: 100%; }
+
+.frontcover .lines, .titlepage { text-align: center; }
+p.line { text-align: center; text-indent: 0; margin: 0.25em 0; }
+.big { font-size: 1.8em; }
+.middle { font-size: 1.3em; }
+.small { font-size: 0.85em; }
+.vsmall { font-size: 0.75em; }
+.vvsmall { font-size: 0.65em; }
+.bold { font-weight: bold; }
+.halfspaced { letter-spacing: 0.08em; }
+
+h1.doctitle { font-size: 1em; margin: 2.5em 0 1.5em; }
+.titlepart { display: block; margin: 0.3em 0; }
+.titlepart.t1 { font-size: 2em; font-weight: bold; }
+.titlepart.t3 { font-size: 1.6em; font-weight: bold; }
+.titlepart.t4 { font-size: 1.1em; letter-spacing: 0.05em; }
+p.byline { text-align: center; text-indent: 0; margin: 1.5em 0; }
+.docauthor { display: block; font-size: 1.2em; }
+.docauthor .vvsmall { display: block; }
+.imprint { margin-top: 3em; }
+.imprint p { text-align: center; text-indent: 0; }
+.tpverso p { text-align: center; text-indent: 0; font-size: 0.8em; margin-top: 3em; }
+
+/* Marks of the copy transcribed:  library stamps, handwriting.  Set
+   off from Frege's text. */
+.stamp {
+  display: inline-block;
+  border: 2px solid #5b6f9e;
+  color: #5b6f9e;
+  border-radius: 50%;
+  padding: 0.8em 0.9em;
+  margin: 0.5em;
+  font-family: sans-serif;
+  font-size: 0.55em;
+  text-align: center;
+  text-indent: 0;
+  -webkit-transform: rotate(-8deg);
+  transform: rotate(-8deg);
+}
+.stamp.ovalstamp { border-radius: 45% / 50%; }
+.stamp .stampline, .stamp p { display: block; text-indent: 0; text-align: center; }
+.titlepage .stamps { text-align: right; margin-bottom: 0.5em; }
+.handwritten {
+  font-family: cursive;
+  font-style: italic;
+  color: #3d4f7a;
+  text-indent: 0;
+}
+.handwritten p { text-indent: 0; text-align: left; }
+p.shelfmark { text-align: left; margin-top: 2em; }
+p.ed-note {
+  font-family: sans-serif;
+  font-size: 0.7em;
+  color: #666;
+  text-indent: 0;
+  margin: 1em 0 0.5em;
+}
+del { text-decoration: line-through; }
+ins { text-decoration: none; }
+.unclear { border-bottom: 1px dotted #888; }
+
+/* End of the preface:  place and date */
+p.dateline { text-align: right; text-indent: 0; margin-top: 0.8em; }
+
+/* Publisher's list at the back */
+ul.listbibl li { margin: 0 0 0.5em; padding-left: 1em; text-indent: -1em; }
+
+/* About this edition */
+section.about p { text-indent: 0; margin: 0 0 0.6em; text-align: left; }
+p.modified { font-size: 0.8em; color: #666; }
+
+/* Navigation document */
+body.nav ol { list-style: none; padding-left: 1em; }

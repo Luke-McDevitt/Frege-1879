@@ -1,7 +1,6 @@
 we have:
           (26 [replacing
-              (b with a if b if a)
-              (b with c)] =)
+              (b with a if b if a)] =)
           yes a if a if (a if b if a)
           
           from which via (1)::

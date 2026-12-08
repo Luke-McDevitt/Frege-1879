@@ -3,7 +3,7 @@ we have:
           (a with a if b)
           (b with c)
           (c with d)] =)
-          yes a if b if c if (c if d)
+          yes a if b if d if (c if d)
           if (a if b if c),
 
           from which via (16 [replacing

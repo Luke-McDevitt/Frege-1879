@@ -7,7 +7,7 @@ we have:
           from which via (8 [replacing
               (a with f(x) if h(x))
               (b with all fa satisfy (f(fa) if g(fa)))
-              (c with all fa satisfy (g(fa) if h(fa)))
+              (d with all fa satisfy (g(fa) if h(fa)))
           ]):
           we infer:
           

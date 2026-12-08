@@ -11,7 +11,7 @@ we have:
                       if not follows-in-seq(x, m, f, gamma, beta))
               (b with follows-in-seq(y, m, f, gamma, beta))
               (c with f(y, x))
-              (b with unambiguous(f, delta, epsilon))
+              (d with unambiguous(f, delta, epsilon))
           ]):
           we infer:
           

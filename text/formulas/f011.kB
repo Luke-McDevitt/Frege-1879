@@ -3,7 +3,7 @@ we have:
               (a with b)
               (b with c)
           ] =)
-          b if c if b,
+          yes b if c if b,
           
           from which via (9
           [replacing

@@ -37,7 +37,7 @@ we have:
           from which via (83 [replacing
               (g(Gamma) with follows-or-same(m, Gamma, f, gamma, beta))
               (h(Gamma) with follows-in-seq(Gamma, m, f, gamma, beta))
-          ]):
+          ])::
           we infer: 
           
           yes follows-or-same(m, y, f, gamma, beta)

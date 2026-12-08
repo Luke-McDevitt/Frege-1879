@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -76,10 +79,14 @@ yes b if not a if (a if not b) (=33)</pre>
          <div class="premise">
             <div class="premise-label">
                <div class="left-label">31</div>
-               <img src="f032f_st01.svg" alt="[replacing: (a with b) ]"/>
+               <img src="f032f_st01.svg"
+                    alt="[replacing: (a with b) ]"
+                    style="width: 3.05em; height: 2.5em;"/>
             </div>
             <div class="premise-formula">
-               <img src="f032f_01.svg" alt="(31=) yes b if not not b"/>
+               <img src="f032f_01.svg"
+                    alt="(31=) yes b if not not b"
+                    style="width: 4.73em; height: 2.9em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -93,11 +100,13 @@ yes b if not a if (a if not b) (=33)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f032f_st02.svg"
-                    alt="[replacing: (a with b) (b with not not b) (c with not a) (d with a if not b) ]"/>
+                    alt="[replacing: (a with b) (b with not not b) (c with not a) (d with a if not b) ]"
+                    style="width: 5.45em; height: 7.3em;"/>
             </div>
             <div class="conclusion-formula">
                <img src="f032f_02.svg"
-                    alt="yes b if not a if (a if not b) if (not not b if not a if (a if not b)) (=32)"/>
+                    alt="yes b if not a if (a if not b) if (not not b if not a if (a if not b)) (=32)"
+                    style="width: 7.37em; height: 10.1em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(32.</div>
@@ -113,10 +122,14 @@ yes b if not a if (a if not b) (=33)</pre>
          </div>
          <div class="conclusion">
             <div class="premise-subs">
-               <img src="f032f_st03.svg" alt="[replacing: (b with not b) ]"/>
+               <img src="f032f_st03.svg"
+                    alt="[replacing: (b with not b) ]"
+                    style="width: 4.25em; height: 2.5em;"/>
             </div>
             <div class="conclusion-formula">
-               <img src="f032f_03.svg" alt="yes b if not a if (a if not b) (=33)"/>
+               <img src="f032f_03.svg"
+                    alt="yes b if not a if (a if not b) (=33)"
+                    style="width: 5.39em; height: 5.3em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(33.</div>
@@ -125,6 +138,6 @@ yes b if not a if (a if not b) (=33)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:16:23.390036-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.557-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

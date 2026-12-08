@@ -13,7 +13,7 @@ we have: (36=)
           (b with a)
           (c with not a)]): we infer:
 
-          yes b if not a if a if not a (=39),
+          yes b if not a if (a if not a) (=39),
 
           from which via (35 [replacing
           (a with b)

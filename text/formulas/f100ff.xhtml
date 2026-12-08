@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:kb="http://blackmesatech.com/nss/2023/kb"
+      xmlns:svg="http://www.w3.org/2000/svg"
+      xmlns:xh="http://www.w3.org/1999/xhtml"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      xmlns:xs="http://www.w3.org/2001/XMLSchema">
+   <head>
+      <title>Inference in concept notation</title>
+      <style type="text/css">
+              div.inference { display: table; width: 100%;
+                  text-align: center;
+              }
+
+              div.premise { display: table-row; }
+              div.premise-label { display: table-cell; width: 48%;
+                                  padding-left: 1em; padding-top: 1em; 
+                                  text-align: left; vertical-align: top; }
+              div.left-label { padding-left: 2.0em; }
+              div.premise-formula { display: table-cell; width: 4%;
+                                  padding-right: 1em; padding-top: 0em; 
+                                  text-align: right; vertical-align: top; }
+              div.premise-rhs { display: table-cell; width: 48%; }
+
+              div.inference-step { display: table-row; }
+              div.premise-ref { display: table-cell; width: 48%;
+                                text-align: left; padding-left: 2.5em; }
+              div.inference-line-wrap { display: table-cell; 
+                                        text-align: center; }
+              hr.inference-line {
+                  display: inline-block;
+                  width: 100%;
+                  vertical-align: sub;
+              }
+              hr.double {
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
+              }
+
+              div.conclusion { display: table-row; }
+              div.premise-subs { display: table-cell; width: 48%;
+                                  padding-left: 1em; padding-top: 0em; 
+                                  text-align: left; vertical-align: top; }
+              div.conclusion-formula { display: table-cell; width: 4%;
+                                  padding-right: 1em; padding-top: 0em; 
+                                  text-align: right; vertical-align: top; }
+              div.conclusion-label { display: table-cell; width: 48%; 
+                                  padding-right: 1em; padding-bottom: 2em;
+                                  text-align: right; vertical-align: bottom; }
+              
+            </style>
+   </head>
+   <body>
+      <p>This document shows an inference 
+written out in Frege's ‘concept notation’.  The input was:</p>
+      <pre>we have: 
+(99=) yes ((z≡x) if not follows-in-seq(x, z, f, γ, β)) ≡ follows-or-same(x, z, f, γ, β),
+
+from which via (57
+[replacing: 
+    (f(Γ) with Γ)
+    (c with (z≡x) if not follows-in-seq(x, z, f, γ, β))
+    (d with follows-or-same(x, z, f, γ, β))
+]): we infer:
+
+yes (z≡x) if not follows-in-seq(x, z, f, γ, β) if follows-or-same(x, z, f, γ, β) (=100),
+
+from which via (48
+[replacing: 
+    (b with (z≡x))
+    (c with follows-in-seq(x, z, f, γ, β))
+    (d with follows-or-same(x, z, f, γ, β))
+    (a with follows-in-seq(x, v, f, γ, β) if f(z, v))
+]): we infer:
+
+yes follows-in-seq(x, v, f, γ, β) if f(z, v) if follows-or-same(x, z, f, γ, β) if (follows-in-seq(x, v, f, γ, β) if f(z, v) if follows-in-seq(x, z, f, γ, β)) if (follows-in-seq(x, v, f, γ, β) if f(z, v) if (z≡x)) (=101),
+
+from which via (96
+[replacing: 
+    (y with z)
+    (z with v)
+], 92
+[replacing: 
+    (x with z)
+    (z with x)
+    (y with v)
+]):: we infer:
+
+yes follows-in-seq(x, v, f, γ, β) if f(z, v) if follows-or-same(x, z, f, γ, β) (=102)</pre>
+      <hr/>
+      <div class="inference">
+         <div class="premise">
+            <div class="premise-label">
+               <div class="left-label">99</div>
+            </div>
+            <div class="premise-formula">
+               <img src="f100ff_01.svg"
+                    alt="(99=) yes ((z≡x) if not follows-in-seq(x, z, f, γ, β)) ≡ follows-or-same(x, z, f, γ, β)"
+                    style="width: 20.301em; height: 4.59em;"/>
+            </div>
+         </div>
+         <div class="inference-step">
+            <div class="premise-ref">
+               <div class="premise-reference">(<span class="f-num">57</span>): </div>
+            </div>
+            <div class="inference-line-wrap">
+               <hr class="inference-line"/>
+            </div>
+         </div>
+         <div class="conclusion">
+            <div class="premise-subs">
+               <img src="f100ff_st01.svg"
+                    alt="[replacing: (f(Γ) with Γ) (c with (z≡x) if not follows-in-seq(x, z, f, γ, β)) (d with follows-or-same(x, z, f, γ, β)) ]"
+                    style="width: 11.553em; height: 7.6em;"/>
+            </div>
+            <div class="conclusion-formula">
+               <img src="f100ff_02.svg"
+                    alt="yes (z≡x) if not follows-in-seq(x, z, f, γ, β) if follows-or-same(x, z, f, γ, β) (=100)"
+                    style="width: 10.178em; height: 5.6em;"/>
+            </div>
+            <div class="conclusion-label">
+               <div class="right-label">(100.</div>
+            </div>
+         </div>
+         <div class="inference-step">
+            <div class="premise-ref">
+               <div class="premise-reference">(<span class="f-num">48</span>): </div>
+            </div>
+            <div class="inference-line-wrap">
+               <hr class="inference-line"/>
+            </div>
+         </div>
+         <div class="conclusion">
+            <div class="premise-subs">
+               <img src="f100ff_st02.svg"
+                    alt="[replacing: (b with (z≡x)) (c with follows-in-seq(x, z, f, γ, β)) (d with follows-or-same(x, z, f, γ, β)) (a with follows-in-seq(x, v, f, γ, β) if f(z, v)) ]"
+                    style="width: 9.803em; height: 9.49em;"/>
+            </div>
+            <div class="conclusion-formula">
+               <img src="f100ff_03.svg"
+                    alt="yes follows-in-seq(x, v, f, γ, β) if f(z, v) if follows-or-same(x, z, f, γ, β) if (follows-in-seq(x, v, f, γ, β) if f(z, v) if follows-in-seq(x, z, f, γ, β)) if (follows-in-seq(x, v, f, γ, β) if f(z, v) if (z≡x)) (=101)"
+                    style="width: 12.818em; height: 14.87em;"/>
+            </div>
+            <div class="conclusion-label">
+               <div class="right-label">(101.</div>
+            </div>
+         </div>
+         <div class="inference-step">
+            <div class="premise-ref">
+               <div class="premise-reference">(<span class="f-num">96</span>, <span class="f-num">92</span>):: </div>
+            </div>
+            <div class="inference-line-wrap">
+               <hr class="inference-line double"/>
+            </div>
+         </div>
+         <div class="conclusion">
+            <div class="premise-subs">
+               <img src="f100ff_st03.svg"
+                    alt="[replacing: (y with z) (z with v) ]"
+                    style="width: 3.05em; height: 3.7em;"/>
+               <img src="f100ff_st04.svg"
+                    alt="[replacing: (x with z) (z with x) (y with v) ]"
+                    style="width: 3.05em; height: 4.9em;"/>
+            </div>
+            <div class="conclusion-formula">
+               <img src="f100ff_04.svg"
+                    alt="yes follows-in-seq(x, v, f, γ, β) if f(z, v) if follows-or-same(x, z, f, γ, β) (=102)"
+                    style="width: 10.178em; height: 5.6em;"/>
+            </div>
+            <div class="conclusion-label">
+               <div class="right-label">(102.</div>
+            </div>
+         </div>
+      </div>
+      <hr/>
+      <p>End of demo.</p>
+      <p>Generated 2026-12-07T23:51:52.429-05:00 by svg-x-kb.xsl.</p>
+   </body>
+</html>

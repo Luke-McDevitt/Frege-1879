@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -60,6 +63,7 @@ from which via (23
     (b with a if c)
     (c with a if b)
     (d with b if not c)
+    (e with d)
 ]): we infer:
 
 yes a if d if (a if c) if (a if b) if (b if not c if d) (=48)</pre>
@@ -71,7 +75,8 @@ yes a if d if (a if c) if (a if b) if (b if not c if d) (=48)</pre>
             </div>
             <div class="premise-formula">
                <img src="f048_01.svg"
-                    alt="(47=) yes a if (a if c) if (a if b) if (b if not c)"/>
+                    alt="(47=) yes a if (a if c) if (a if b) if (b if not c)"
+                    style="width: 8.03em; height: 8.9em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -85,11 +90,13 @@ yes a if d if (a if c) if (a if b) if (b if not c if d) (=48)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f048_st01.svg"
-                    alt="[replacing: (b with a if c) (c with a if b) (d with b if not c) ]"/>
+                    alt="[replacing: (b with a if c) (c with a if b) (d with b if not c) (e with d) ]"
+                    style="width: 5.45em; height: 9.7em;"/>
             </div>
             <div class="conclusion-formula">
                <img src="f048_02.svg"
-                    alt="yes a if d if (a if c) if (a if b) if (b if not c if d) (=48)"/>
+                    alt="yes a if d if (a if c) if (a if b) if (b if not c if d) (=48)"
+                    style="width: 8.03em; height: 11.3em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(48.</div>
@@ -98,6 +105,6 @@ yes a if d if (a if c) if (a if b) if (b if not c if d) (=48)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:16:37.714307-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.736-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

@@ -14,7 +14,7 @@ we have:
           ]):
           we infer:
           
-          yes follows-in-seq(x, v, f, gamma, beta)
+          yes follows-or-same(z, v, f, gamma, beta)
               if f(y, v)
               if follows-or-same(z, y, f, gamma, beta)
               if (follows-in-seq(z, v, f, gamma, beta)
@@ -24,7 +24,7 @@ we have:
           from which via (102 [replacing
               (x with z)
               (z with y)
-          ]):
+          ])::
           we infer:
           
           yes follows-or-same(z, v, f, gamma, beta)

@@ -1,0 +1,4 @@
+<!-- Hand-written (2026-12): the irregular form Frege prints on p. 61,
+     with Latin letters over and under the tilde and no subscripts, to show
+     why the argument places must be marked.  The grammar does not accept it
+     (bogon26.02.kB); @subscripts="no" (svg-x-kb.xsl, sec. 4). --><mention><leaf><follows subscripts="no"><var>x</var><var>y</var><function><var>f</var></function><dummy-var>x</dummy-var><dummy-var>y</dummy-var></follows></leaf></mention>

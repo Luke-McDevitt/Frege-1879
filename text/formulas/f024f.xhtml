@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -77,10 +80,14 @@ yes a if b if c if d if (a if c if d) (=25)</pre>
          <div class="premise">
             <div class="premise-label">
                <div class="left-label">1</div>
-               <img src="f024f_st01.svg" alt="[replacing: (a with a if c) ]"/>
+               <img src="f024f_st01.svg"
+                    alt="[replacing: (a with a if c) ]"
+                    style="width: 5.45em; height: 3.7em;"/>
             </div>
             <div class="premise-formula">
-               <img src="f024f_01.svg" alt="(1=) yes a if c if b if (a if c)"/>
+               <img src="f024f_01.svg"
+                    alt="(1=) yes a if c if b if (a if c)"
+                    style="width: 6.71em; height: 6.5em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -94,10 +101,13 @@ yes a if b if c if d if (a if c if d) (=25)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f024f_st02.svg"
-                    alt="[replacing: (b with c) (c with b) (d with a if c) ]"/>
+                    alt="[replacing: (b with c) (c with b) (d with a if c) ]"
+                    style="width: 5.45em; height: 6.1em;"/>
             </div>
             <div class="conclusion-formula">
-               <img src="f024f_02.svg" alt="yes a if b if c if (a if c) (=24)"/>
+               <img src="f024f_02.svg"
+                    alt="yes a if b if c if (a if c) (=24)"
+                    style="width: 6.71em; height: 6.5em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(24.</div>
@@ -114,10 +124,13 @@ yes a if b if c if d if (a if c if d) (=25)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f024f_st03.svg"
-                    alt="[replacing: (a with a if b if c) (b with a if c) (c with d) ]"/>
+                    alt="[replacing: (a with a if b if c) (b with a if c) (c with d) ]"
+                    style="width: 6.65em; height: 8.5em;"/>
             </div>
             <div class="conclusion-formula">
-               <img src="f024f_03.svg" alt="yes a if b if c if d if (a if c if d) (=25)"/>
+               <img src="f024f_03.svg"
+                    alt="yes a if b if c if d if (a if c if d) (=25)"
+                    style="width: 8.03em; height: 8.9em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(25.</div>
@@ -126,6 +139,6 @@ yes a if b if c if d if (a if c if d) (=25)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:16:13.528674-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.477-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

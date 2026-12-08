@@ -16,7 +16,8 @@ we have:
               (b with all fd satisfy 
                       (all fa satisfy 
                       (follows-or-same(m, fa, f, gamma, beta)
-                      if not follows-in-seq(fa, m, f, gamma, beta))
+                      if not follows-in-seq(fa, m, f, gamma, beta)
+                      if f(fd, fa))
                       if (follows-or-same(m, fd, f, gamma, beta)
                           if not follows-in-seq(fd, m, f, gamma, beta))))
               (c with unambiguous(f, delta, epsilon))

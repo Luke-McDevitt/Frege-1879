@@ -4,9 +4,12 @@
   <svg:desc>SVG rendering of non-Begriffsschrift notation for the 
   expression:
 
-  Gamma and Alpha
+  Gamma and Delta
 
-  SVG written by hand based on p05.2.svg</svg:desc>
+  SVG written by hand based on p05.2.svg
+
+  2026-12-07: the lower letter is Delta, as in the 1879 print
+  (p. 12); it was Alpha.  (The file name is kept.)</svg:desc>
   <svg:style type="text/css">
     line, path { 
     stroke: black;
@@ -21,7 +24,7 @@
   </svg:style>
   <svg:defs>
     <svg:g id="conjunction-3">
-      <svg:title>Gamma and Alpha</svg:title>
+      <svg:title>Gamma and Delta</svg:title>
 
       <svg:g>
         <svg:use xlink:href="#var-9" transform="translate(6, 0)"/>
@@ -29,14 +32,13 @@
         <svg:text transform="translate(0,12)
                              scale(1 2.2)"
                   >{</svg:text>
-        -->
       </svg:g>
     </svg:g>
     <svg:g id="var-6">
-      <svg:title>Α</svg:title>
+      <svg:title>Δ</svg:title>
       <?kb var-6 5 7 12 0?>
       <svg:g>
-        <svg:text transform="translate(2, 3)" style="font-style: italic;">Α</svg:text>
+        <svg:text transform="translate(2, 3)" style="font-style: italic;">Δ</svg:text>
       </svg:g>
     </svg:g>
     <svg:g id="var-9">

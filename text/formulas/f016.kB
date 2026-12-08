@@ -1,5 +1,5 @@
 we have: (12=)
-          yes a if c if b if c
+          yes a if c if b if d
           if (a if b if c if d)
           from which via (5
             [replacing (a with a if c if b if d)

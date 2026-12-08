@@ -1,1 +1,1 @@
-yes (not not a EQUIV a)
+yes [(not not a) EQUIV a]

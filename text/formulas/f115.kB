@@ -1,8 +1,8 @@
 let us denote:
           all fe satisfy
-          all fd satisfy
-          (all fa satisfy (fa equiv fe) if f(fd, fa))
-          if f(fd, fe)
+          (all fd satisfy
+          ((all fa satisfy ((fa equiv fe) if f(fd, fa)))
+          if f(fd, fe)))
 
           with the expression:
 

@@ -11,6 +11,11 @@
        of a formula -->
 
   <!-- Revisions:
+       2026-12-07 : fork   : Part III notations (inherited, follows-in-seq,
+                             follows-or-same, unambiguous), definitions
+                             (notation-declaration, analytic), and
+                             bound-var elements inside function
+                             applications.  See section 4.
        2023-05-12 : CMSMcQ : support 'mention' element
        2023-03, 2023-04, 2023-05 : CMSMcQ : many additions
        2023-03-28 : CMSMcQ : made this stylesheet
@@ -23,7 +28,7 @@
 
   <!-- To do and questions:
 
-       To do:  
+       Done (2026-12):
        . inherited()
        . follows-in-seq, follows-or-same
        . unambiguous
@@ -94,7 +99,19 @@
   <!-- bowlwidth: width of a universal quantifier's concavity 
        (Höhlung). -->
   <xsl:variable name="bowlwidth" as="xs:decimal" select="$bodysize * 0.8"/>
-  
+
+  <!-- Part III notations (section 4 below):
+       smallsize:  the small Greek letters stacked over and under the
+         sequence signs, and subscripts;
+       subshift:  how far a subscript is lowered;
+       bracketwidth:  width of the tall round brackets (definitions,
+         heredity sign);
+       p3gap:  small gap between the parts of these signs. -->
+  <xsl:variable name="smallsize" as="xs:decimal" select="$bodysize * 0.7"/>
+  <xsl:variable name="subshift" as="xs:decimal" select="$bodysize * 0.25"/>
+  <xsl:variable name="bracketwidth" as="xs:decimal" select="$bodysize * 0.4"/>
+  <xsl:variable name="p3gap" as="xs:decimal" select="2"/>
+
   <xsl:variable name="nsxhtml" as="xs:string"
                 select=" 'http://www.w3.org/1999/xhtml' "/>
   
@@ -129,6 +146,9 @@
                 </xsl:when>
                 <xsl:when test="child::formula">
                   <xsl:text>Formula in concept notation</xsl:text>
+                </xsl:when>
+                <xsl:when test="child::notation-declaration">
+                  <xsl:text>Definition in concept notation</xsl:text>
                 </xsl:when>
                 <xsl:otherwise>
                   <xsl:text>Watch this space.</xsl:text>
@@ -215,11 +235,22 @@
   <!-- N.B. The formula element can also appear as non-root
        element. -->
   <xsl:template match="formula" name="formula">
+    <!-- defs-override:  a caller that is not a formula element (e.g.
+         a notation-declaration at the top of a document) can supply
+         the definitions itself. -->
+    <xsl:param name="defs-override" as="element(svg:g)*" select="()"/>
 
     <!-- The main work of the stylesheet is making a list of
          definitions -->
     <xsl:variable name="defs" as="element(svg:g)*">
-      <xsl:apply-templates select="* except substitutions"/>
+      <xsl:choose>
+        <xsl:when test="exists($defs-override)">
+          <xsl:sequence select="$defs-override"/>
+        </xsl:when>
+        <xsl:otherwise>
+          <xsl:apply-templates select="* except substitutions"/>
+        </xsl:otherwise>
+      </xsl:choose>
     </xsl:variable>
 
     <!-- The 'top' definition should be the first one.
@@ -260,9 +291,12 @@
                           )"/>
     <xsl:element name="img" namespace="{$nsxhtml}">
       <xsl:attribute name="src" select="$filename"/>
-      <xsl:attribute name="alt">        
+      <xsl:attribute name="alt">
         <xsl:apply-templates mode="serialized" select="."/>
       </xsl:attribute>
+      <!-- size in ems, so the formula's text matches the text around it
+           (the 1.1 matches the width attribute of the svg element) -->
+      <xsl:attribute name="style" select="kb:em-size(1.1 * $w, $h)"/>
     </xsl:element>
     
     <xsl:result-document href="{concat($filepath, $filename)}">
@@ -804,8 +838,11 @@
                           tokenize(
                           normalize-space($lpiSubs[1]), 
                           '\s+')[2])" />
+    <!-- (The second term matters only when the first row is taller
+         than a line of text, e.g. a Part III sign.) -->
     <xsl:variable name="szN" as="xs:decimal"
-                  select="($lineheight div 2) + $szN0"/>
+                  select="max(( ($lineheight div 2) + $szN0,
+                                2 * $szN0 + 1 ))"/>
     <!-- South is sum of all height, - N of the first pair, 
          plus padding -->    
     <xsl:variable name="szS" as="xs:decimal"
@@ -820,9 +857,12 @@
                           - $szN0
                           + $padding
                           "/>    
-    <!-- East is the maximum width of any E value -->    
+    <!-- East is the maximum width of any E value, plus the distance
+         at which subst places the given (3/4 bodysize) and a little
+         padding.  (Was bodysize div 2, which cut off the right edge of
+         narrow tables, e.g. a single letter like 𝔉.) -->
     <xsl:variable name="szE" as="xs:decimal"
-                  select="($bodysize div 2) + max(
+                  select="(3 * $bodysize div 4) + $padding + max(
                           for $s in $lpiSubs
                           return xs:decimal(tokenize(
                                  normalize-space($s), 
@@ -860,15 +900,24 @@
                                   normalize-space($piCur), 
                                   '\s+'
                                   )[5])"/>
+            <!-- Each row's top is placed below the rows before it, so
+                 its attachment line is its top plus its own N.  For
+                 rows of equal height this is the original placement
+                 (running total minus N of the first row). -->
+            <xsl:variable name="szNCur" as="xs:decimal"
+                          select="xs:decimal(tokenize(
+                                  normalize-space($piCur),
+                                  '\s+'
+                                  )[2])"/>
             <xsl:variable name="yCur" as="xs:decimal"
                           select="sum(
                                   for $pi in $lpiSubs[position() lt $pos]
-                                  return 
+                                  return
                                   for $t in tokenize(normalize-space($pi), '\s+')
                                   [position() = (2, 3)]
                                   return xs:decimal($t)
-                                  ) 
-                                  - $szN0
+                                  )
+                                  - 2 * $szN0 + $szNCur
                                   "/>
                                   
             <svg:use xlink:href="#{$idCur}"
@@ -949,6 +998,7 @@
     <xsl:element name="img" namespace="{$nsxhtml}">
       <xsl:attribute name="src" select="$filename"/>
       <xsl:attribute name="alt" select="normalize-space($title)"/>
+      <xsl:attribute name="style" select="kb:em-size($w, $h)"/>
     </xsl:element>
   </xsl:template>
 
@@ -1150,12 +1200,15 @@
     <!-- We need an id for this element, and the id of its child. -->
     <xsl:variable name="ID" as="xs:string"
                   select="kb:id(.)"/>
-    <xsl:variable name="child-ID" as="xs:string"
-                  select="kb:id(*)"/>
 
     <xsl:variable name="descendants" as="element(svg:g)*">
       <xsl:apply-templates/>
     </xsl:variable>
+
+    <!-- The id of the child's definition.  (Not kb:id(*):  an ad-hoc
+         child is drawn by its nil, which has an id of its own.) -->
+    <xsl:variable name="child-ID" as="xs:string"
+                  select="string($descendants[1]/@id)"/>
 
     <!-- The definition of the child will be the first one in the
          sequence.  (Make that a rule.) -->
@@ -1297,59 +1350,102 @@
     <xsl:variable name="ID" as="xs:string"
                   select="kb:id(.)"/>
 
-    <!-- Quick and dirty approach:  this will work for now. -->
-    <xsl:variable name="ss" as="xs:string*">
-      <xsl:apply-templates select="*" mode="serialized"/>
-    </xsl:variable>
-    <!-- string-value will work in the short term.  In the long term,
-         you will need to generate g elements for each side of the
-         equivalence, position them, and add equivalence symbol and
-         brackets. -->
-    <xsl:variable name="string-value" as="xs:string"
-                  select="normalize-space(string-join( 
-                          ( '(', $ss, ')' )
-                          ))"/>
-
-    <xsl:variable name="this-g" as="element(svg:g)">
-      <svg:g id="{$ID}">
-        <svg:title>
-          <xsl:sequence select="string()"/>
-        </svg:title>
-        <!--* Calculate new N S E W values from scratch *-->
+    <xsl:choose>
+      <!-- Both sides simple (letters, function applications):  one line
+           of text, in which each letter keeps its own style (Fraktur
+           upright, Latin italic).  (Revised 2026-12:  the whole line
+           used to be italic, which made Fraktur letters look Latin.) -->
+      <xsl:when test="every $c in * satisfies
+                      $c/(self::var or self::bound-var or self::fa
+                          or self::equiv-sign)">
+        <xsl:variable name="ss" as="xs:string*">
+          <xsl:apply-templates select="*" mode="serialized"/>
+        </xsl:variable>
+        <xsl:variable name="string-value" as="xs:string"
+                      select="normalize-space(string-join(('(', $ss, ')')))"/>
         <xsl:variable name="N" as="xs:decimal" select="$bodysize div 2"/>
         <xsl:variable name="S" as="xs:decimal" select="$lineheight - $N"/>
-        <xsl:variable name="E" as="xs:decimal" select="$bodysize * 0.85 * kb:textwidth($string-value)"/>
-        <xsl:variable name="W" as="xs:decimal" select="0"/> 
-
-        <xsl:processing-instruction name="kb">
-          <xsl:sequence select="$ID, $N, $S, $E, $W"/>
-        </xsl:processing-instruction>
-        <svg:g>
-          <!-- debugging: color bg -->
-          <!-- <svg:rect x="0" y="-{$N}" width="{$W + $E}" height="{$N + $S}"
-                    style="fill: yellow;"/> -->
-          <svg:text transform="translate({$padding}, {$sink})"
-                    style="font-style: italic;">
+        <xsl:variable name="E" as="xs:decimal"
+                      select="$bodysize * 0.85 * kb:textwidth($string-value)"/>
+        <svg:g id="{$ID}">
+          <svg:title>
             <xsl:sequence select="$string-value"/>
-          </svg:text>
-          <!-- In principle, vertical-align="central" ought
-               to be better than using $sink, but it appears
-               to have no effect. -->
-          <!-- For debugging:  make a small mark at what we think
-               is the eastern boundary -->
-
-          <!-- <svg:line x1="{$W+$E}" y1="-{$N}"
-                    x2="{$W+$E}" y2="{$S}"
-                    style="stroke: red; stroke-width: 0.25"/> -->
-
-          <!-- end debugging -->
+          </svg:title>
+          <xsl:processing-instruction name="kb">
+            <xsl:sequence select="$ID, $N, $S, $E, 0"/>
+          </xsl:processing-instruction>
+          <svg:g>
+            <svg:text transform="translate({$padding}, {$sink})"
+                      xml:space="preserve"><svg:tspan>(</svg:tspan><xsl:apply-templates
+                      select="*" mode="eqv-tspan"/><svg:tspan>)</svg:tspan></svg:text>
+          </svg:g>
         </svg:g>
-      </svg:g>
-    </xsl:variable>
+      </xsl:when>
 
-    <!-- Return the definition for this element and those for its
-         descendants -->
-    <xsl:sequence select="$this-g"/>
+      <!-- A side is itself a formula (a generality, as in (67) and
+           (68)):  it is set with its own strokes, and the whole
+           equivalence between tall round brackets, as in the print. -->
+      <xsl:otherwise>
+        <xsl:variable name="parts" as="element()*" select="* except equiv-sign"/>
+        <xsl:variable name="lhs-etal" as="element(svg:g)+">
+          <xsl:apply-templates select="$parts[1]"/>
+        </xsl:variable>
+        <xsl:variable name="rhs-etal" as="element(svg:g)+">
+          <xsl:apply-templates select="$parts[2]"/>
+        </xsl:variable>
+        <xsl:variable name="L" as="xs:string*"
+                      select="tokenize(normalize-space(
+                              $lhs-etal[1]/processing-instruction(kb)), '\s+')"/>
+        <xsl:variable name="R" as="xs:string*"
+                      select="tokenize(normalize-space(
+                              $rhs-etal[1]/processing-instruction(kb)), '\s+')"/>
+        <xsl:variable name="half" as="xs:decimal"
+                      select="max((xs:decimal($L[2]), xs:decimal($L[3]),
+                                   xs:decimal($R[2]), xs:decimal($R[3])))
+                              + $p3gap div 2"/>
+        <xsl:variable name="xl" as="xs:decimal" select="$bracketwidth + $p3gap"/>
+        <xsl:variable name="xeq" as="xs:decimal"
+                      select="$xl + xs:decimal($L[5]) + xs:decimal($L[4]) + $p3gap"/>
+        <xsl:variable name="eqw" as="xs:decimal"
+                      select="$bodysize * 0.85 * kb:textwidth('≡')"/>
+        <xsl:variable name="xr" as="xs:decimal" select="$xeq + $eqw + $p3gap"/>
+        <xsl:variable name="xc" as="xs:decimal"
+                      select="$xr + xs:decimal($R[5]) + xs:decimal($R[4])
+                              + $p3gap div 2"/>
+        <svg:g id="{$ID}">
+          <svg:title>
+            <xsl:apply-templates select="." mode="serialized"/>
+          </svg:title>
+          <xsl:processing-instruction name="kb">
+            <xsl:sequence select="$ID, $half, $half, $xc + $bracketwidth, 0"/>
+          </xsl:processing-instruction>
+          <svg:g>
+            <xsl:sequence select="kb:paren(0, 0 - $half, $half, 'left')"/>
+            <svg:use xlink:href="#{$L[1]}" transform="translate({$xl}, 0)"/>
+            <svg:text transform="translate({$xeq}, {$sink})">≡</svg:text>
+            <svg:use xlink:href="#{$R[1]}" transform="translate({$xr}, 0)"/>
+            <xsl:sequence select="kb:paren($xc, 0 - $half, $half, 'right')"/>
+          </svg:g>
+        </svg:g>
+        <xsl:sequence select="$lhs-etal, $rhs-etal"/>
+      </xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+
+  <!-- mode eqv-tspan:  the parts of a one-line equivalence -->
+  <xsl:template match="var | bound-var" mode="eqv-tspan" as="element(svg:tspan)">
+    <xsl:sequence select="kb:letter-tspan(normalize-space(.))"/>
+  </xsl:template>
+
+  <xsl:template match="equiv-sign" mode="eqv-tspan" as="element(svg:tspan)">
+    <svg:tspan>&#x2009;≡&#x2009;</svg:tspan>
+  </xsl:template>
+
+  <xsl:template match="fa" mode="eqv-tspan" as="element(svg:tspan)+">
+    <xsl:apply-templates select="functor"/>
+    <svg:tspan>(</svg:tspan>
+    <xsl:apply-templates select="arg"/>
+    <svg:tspan>)</svg:tspan>
   </xsl:template>
 
   <!--................................................................
@@ -1571,7 +1667,516 @@
     <xsl:variable name="top-g" as="element(svg:g)"
                   select="$defs[1]"/>
      -->
-  </xsl:template>  
+  </xsl:template>
+
+  <!--................................................................
+      3.7 Bound variables written as elements
+      -->
+  <!--* The ixml grammar writes the Fraktur letters of bound variables
+      * inside function applications as bound-var elements (older
+      * transcripts used @bound-var attributes, handled above).
+      * Fraktur letters are set upright. *-->
+  <xsl:template match="functor/bound-var | arg/bound-var"
+                as="element(svg:tspan)">
+    <svg:tspan>
+      <xsl:value-of select="normalize-space(.)"/>
+    </svg:tspan>
+  </xsl:template>
+
+  <!--* A bound variable standing alone as a basic statement or as one
+      * side of a substitution is drawn like var (3.2), but upright. *-->
+  <xsl:template match="leaf/bound-var | taken/bound-var | given/bound-var"
+                as="element(svg:g)+">
+    <xsl:variable name="ID" as="xs:string" select="kb:id(.)"/>
+    <xsl:variable name="N" as="xs:decimal" select="$bodysize div 2"/>
+    <xsl:variable name="S" as="xs:decimal" select="$lineheight - $N"/>
+    <xsl:variable name="E" as="xs:decimal"
+                  select="$bodysize * 0.8 * kb:textwidth(normalize-space(.))"/>
+    <xsl:variable name="this-g" as="element(svg:g)">
+      <svg:g id="{$ID}">
+        <svg:title>
+          <xsl:sequence select="normalize-space(.)"/>
+        </svg:title>
+        <xsl:processing-instruction name="kb">
+          <xsl:sequence select="$ID, $N, $S, $E, 0"/>
+        </xsl:processing-instruction>
+        <svg:g>
+          <svg:text transform="translate({$padding}, {$sink})">
+            <xsl:value-of select="normalize-space(.)"/>
+          </svg:text>
+        </svg:g>
+      </svg:g>
+    </xsl:variable>
+    <xsl:sequence select="$this-g"/>
+  </xsl:template>
+
+  <!--****************************************************************
+      * 4 Part III:  new notations and their definitions (§§ 24-31)
+      ****************************************************************
+      * Frege introduces four new signs in Part III.  Their shapes
+      * follow the 1879 printing (pp. 55, 60, 65, 71, 77), as seen in
+      * the scan of the copy in the library of the Institute of
+      * Mathematics of the Polish Academy of Sciences (archive.org
+      * item rcin.org.pl.WA35_20448_6464_Begriffsschrift_50430).
+      *
+      * is-inherited (§ 24, formula 69):  'the property F is hereditary
+      *   in the f-sequence'.  delta over alpha, with a short tick
+      *   between them where the content stroke attaches; a tall round
+      *   bracket; then F(alpha) over f(delta, alpha).
+      * follows (§ 26, formula 76):  'y follows x in the f-sequence'.
+      *   Small gamma over a tilde over small beta, then f(x_gamma, y_beta).
+      * follows-or-self (§ 29, formula 99):  'z belongs to the f-sequence
+      *   beginning with x'.  As follows, but with a short rule between
+      *   the upper letter and the tilde.
+      *
+      * Irregular forms that Frege prints to show what is NOT allowed
+      * (pp. 57, 61; transcribed as 'bogons') are drawn from hand-made
+      * XML with two extra attributes:  is-inherited/@property-on =
+      * 'first' applies the property to the upper Greek letter, and
+      * follows/@subscripts = 'no' leaves out the subscripts.
+      * unambiguous (§ 31, formula 115):  'the procedure f is
+      *   single-valued'.  delta over a serifed I over epsilon, then
+      *   f(delta, epsilon).
+      *
+      * Definitions (notation-declaration) have a double judgement
+      * stroke and set the defining formula and the new sign in round
+      * brackets:  ||- ((formula) ≡ sign).  A definition that is used
+      * again as a premise (analytic) has the ordinary judgement stroke.
+      *
+      * All four signs are drawn like the text of a basic statement:
+      * W is 0 and E is their full width.  Their attachment point is
+      * on the content-stroke line.
+      *-->
+
+  <!--................................................................
+      4.1 is-inherited (heredity)
+      -->
+  <xsl:template match="is-inherited" as="element(svg:g)+">
+    <xsl:variable name="ID" as="xs:string" select="kb:id(.)"/>
+
+    <xsl:variable name="d1" as="xs:string"
+                  select="normalize-space(dummy-var[1])"/>
+    <xsl:variable name="d2" as="xs:string"
+                  select="normalize-space(dummy-var[2])"/>
+    <xsl:variable name="fname" as="xs:string"
+                  select="normalize-space(function)"/>
+    <!--* order-argument:  '1' (or the first dummy variable) means that
+        * the first dummy variable is the first argument of the
+        * procedure; '2' (or the second dummy variable), the second. *-->
+    <xsl:variable name="ord" as="xs:string"
+                  select="normalize-space(order-argument)"/>
+    <xsl:variable name="fargs" as="xs:string+"
+                  select="if ($ord = ('2', $d2)) then ($d2, $d1)
+                          else ($d1, $d2)"/>
+    <!-- The property applies to the lower letter; only in the irregular
+         forms Frege rejects (pp. 57) to the upper one. -->
+    <xsl:variable name="prop-arg" as="xs:string"
+                  select="if (@property-on = 'first') then $d1 else $d2"/>
+
+    <!--* The property is either a single letter (F, Fraktur F, Gamma,
+        * ...), which is applied to the second dummy variable, or a
+        * compound expression (a conditional, or another of the new
+        * signs) which mentions the dummy variable itself. *-->
+    <xsl:variable name="compound" as="xs:boolean"
+                  select="exists(property/*)"/>
+    <xsl:variable name="prop-etal" as="element(svg:g)*">
+      <xsl:if test="$compound">
+        <xsl:apply-templates select="property/*"/>
+      </xsl:if>
+    </xsl:variable>
+    <xsl:variable name="P" as="xs:string*"
+                  select="if ($compound)
+                          then tokenize(normalize-space(
+                                 $prop-etal[1]/processing-instruction(kb)),
+                                 '\s+')
+                          else ()"/>
+
+    <!-- Extents of the upper slot (property) and the lower slot
+         (procedure) -->
+    <xsl:variable name="tN" as="xs:decimal"
+                  select="if ($compound) then xs:decimal($P[2])
+                          else $bodysize div 2"/>
+    <xsl:variable name="tS" as="xs:decimal"
+                  select="if ($compound) then xs:decimal($P[3])
+                          else $lineheight - $bodysize div 2"/>
+    <xsl:variable name="tWidth" as="xs:decimal"
+                  select="if ($compound)
+                          then xs:decimal($P[4]) + xs:decimal($P[5])
+                          else kb:fa-width(normalize-space(property),
+                                           $prop-arg, ())"/>
+    <xsl:variable name="bN" as="xs:decimal" select="$bodysize div 2"/>
+    <xsl:variable name="bS" as="xs:decimal"
+                  select="$lineheight - $bodysize div 2"/>
+    <xsl:variable name="bWidth" as="xs:decimal"
+                  select="kb:fa-width($fname, $fargs, ())"/>
+
+    <!-- Rows:  the upper slot sits at -d, the lower at +d -->
+    <xsl:variable name="d" as="xs:decimal"
+                  select="max(( $lineheight * 0.7,
+                                ($tS + $bN + $p3gap) div 2 ))"/>
+
+    <!-- Columns:  Greek letters (gx is their centre), bracket, slots -->
+    <xsl:variable name="gw" as="xs:decimal" select="$bodysize * 0.8"/>
+    <xsl:variable name="gx" as="xs:decimal" select="$gw div 2"/>
+    <xsl:variable name="bx" as="xs:decimal" select="$gw + $p3gap"/>
+    <xsl:variable name="px" as="xs:decimal"
+                  select="$bx + $bracketwidth + $p3gap"/>
+
+    <xsl:variable name="N" as="xs:decimal" select="$d + $tN"/>
+    <xsl:variable name="S" as="xs:decimal" select="$d + $bS"/>
+    <xsl:variable name="E" as="xs:decimal"
+                  select="$px + max(($tWidth, $bWidth))"/>
+    <xsl:variable name="W" as="xs:decimal" select="0"/>
+
+    <xsl:variable name="this-g" as="element(svg:g)">
+      <svg:g id="{$ID}">
+        <svg:title>
+          <xsl:apply-templates select="." mode="serialized"/>
+        </svg:title>
+        <xsl:processing-instruction name="kb">
+          <xsl:sequence select="$ID, $N, $S, $E, $W"/>
+        </xsl:processing-instruction>
+        <svg:g>
+          <!-- In a basic statement of a formula, the content stroke
+               runs on to the tick between the Greek letters. -->
+          <xsl:if test="kb:has-content-stroke(.)">
+            <svg:line x1="0" y1="0" x2="{$gx}" y2="0"/>
+          </xsl:if>
+          <svg:line x1="{$gx}" y1="{0 - $lineheight div 4}"
+                    x2="{$gx}" y2="{$lineheight div 4}"/>
+          <xsl:sequence select="kb:centred-letter($d1, $gx,
+                                0 - $d + $sink, $bodysize)"/>
+          <xsl:sequence select="kb:centred-letter($d2, $gx,
+                                $d + $sink, $bodysize)"/>
+          <xsl:sequence select="kb:paren($bx, 0 - $d - $tN,
+                                $d + $bS, 'left')"/>
+          <xsl:choose>
+            <xsl:when test="$compound">
+              <svg:use xlink:href="#{$P[1]}"
+                       transform="translate({$px}, {0 - $d})"/>
+            </xsl:when>
+            <xsl:otherwise>
+              <svg:text transform="translate({$px + $padding}, {0 - $d + $sink})"
+                        xml:space="preserve"><xsl:sequence
+                        select="kb:fa-tspans(normalize-space(property),
+                                $prop-arg, ())"/></svg:text>
+            </xsl:otherwise>
+          </xsl:choose>
+          <svg:text transform="translate({$px + $padding}, {$d + $sink})"
+                    xml:space="preserve"><xsl:sequence
+                    select="kb:fa-tspans($fname, $fargs, ())"/></svg:text>
+        </svg:g>
+      </svg:g>
+    </xsl:variable>
+
+    <xsl:sequence select="$this-g, $prop-etal"/>
+  </xsl:template>
+
+  <!--................................................................
+      4.2 follows (in the f-sequence) and follows-or-self (belongs to
+      the f-sequence beginning with)
+      -->
+  <xsl:template match="follows | follows-or-self" as="element(svg:g)+">
+    <xsl:variable name="ID" as="xs:string" select="kb:id(.)"/>
+
+    <!-- The first two children are the two objects (var or bound-var). -->
+    <xsl:variable name="v1" as="xs:string" select="normalize-space(*[1])"/>
+    <xsl:variable name="v2" as="xs:string" select="normalize-space(*[2])"/>
+    <xsl:variable name="fname" as="xs:string"
+                  select="normalize-space(function)"/>
+    <xsl:variable name="d1" as="xs:string"
+                  select="normalize-space(dummy-var[1])"/>
+    <xsl:variable name="d2" as="xs:string"
+                  select="normalize-space(dummy-var[2])"/>
+
+    <!-- cw:  width of the column of small Greek letters; tw, amp:
+         width and amplitude of the tilde; fx:  where f(...) starts -->
+    <xsl:variable name="cw" as="xs:decimal" select="$smallsize"/>
+    <xsl:variable name="tw" as="xs:decimal" select="$cw * 0.8"/>
+    <xsl:variable name="x0" as="xs:decimal" select="($cw - $tw) div 2"/>
+    <xsl:variable name="amp" as="xs:decimal" select="$bodysize * 0.12"/>
+    <xsl:variable name="fx" as="xs:decimal" select="$cw + $p3gap div 2"/>
+
+    <!-- Vertical positions:  baselines of the upper (yG) and lower (yB)
+         letters, centre of the tilde (yT), and for follows-or-self the
+         short rule (yR), which the 1879 print sets directly under the
+         upper letter, above the tilde (p. 71). -->
+    <xsl:variable name="ors" as="xs:boolean" select="exists(self::follows-or-self)"/>
+    <xsl:variable name="yG" as="xs:decimal"
+                  select="if ($ors) then 0 - $bodysize * 0.42 else 0 - $bodysize * 0.36"/>
+    <xsl:variable name="yR" as="xs:decimal" select="0 - $bodysize * 0.14"/>
+    <xsl:variable name="yT" as="xs:decimal"
+                  select="if ($ors) then $bodysize * 0.09 else 0"/>
+    <xsl:variable name="yB" as="xs:decimal"
+                  select="if ($ors) then $bodysize * 0.84 else $bodysize * 0.78"/>
+
+    <xsl:variable name="N" as="xs:decimal" select="0 - $yG + 0.75 * $smallsize"/>
+    <xsl:variable name="S" as="xs:decimal" select="$yB + 0.25 * $smallsize + 0.5"/>
+    <xsl:variable name="E" as="xs:decimal"
+                  select="$fx + kb:fa-width($fname, ($v1, $v2),
+                          if (@subscripts = 'no') then () else ($d1, $d2))"/>
+    <xsl:variable name="W" as="xs:decimal" select="0"/>
+
+    <xsl:variable name="this-g" as="element(svg:g)">
+      <svg:g id="{$ID}">
+        <svg:title>
+          <xsl:apply-templates select="." mode="serialized"/>
+        </svg:title>
+        <xsl:processing-instruction name="kb">
+          <xsl:sequence select="$ID, $N, $S, $E, $W"/>
+        </xsl:processing-instruction>
+        <svg:g>
+          <xsl:sequence select="kb:centred-letter($d1, $cw div 2, $yG, $smallsize)"/>
+          <xsl:if test="$ors">
+            <svg:line x1="{$x0}" y1="{$yR}" x2="{$x0 + $tw}" y2="{$yR}"/>
+          </xsl:if>
+          <svg:path d="M {$x0},{$yT} q {$tw div 4},{-2 * $amp} {$tw div 2},0 t {$tw div 2},0"/>
+          <xsl:sequence select="kb:centred-letter($d2, $cw div 2, $yB, $smallsize)"/>
+          <svg:text transform="translate({$fx + $padding}, {$sink})"
+                    xml:space="preserve"><xsl:sequence
+                    select="kb:fa-tspans($fname, ($v1, $v2),
+                            if (@subscripts = 'no') then () else ($d1, $d2))"
+                    /></svg:text>
+        </svg:g>
+      </svg:g>
+    </xsl:variable>
+
+    <xsl:sequence select="$this-g"/>
+  </xsl:template>
+
+  <!--................................................................
+      4.3 unambiguous (single-valued procedure)
+      -->
+  <xsl:template match="unambiguous" as="element(svg:g)+">
+    <xsl:variable name="ID" as="xs:string" select="kb:id(.)"/>
+
+    <xsl:variable name="fname" as="xs:string"
+                  select="normalize-space(function)"/>
+    <xsl:variable name="d1" as="xs:string"
+                  select="normalize-space(dummy-var[1])"/>
+    <xsl:variable name="d2" as="xs:string"
+                  select="normalize-space(dummy-var[2])"/>
+
+    <!-- cw:  width of the column (delta, I, epsilon); ix:  its centre;
+         itop, ibot:  ends of the I; fx:  where f(...) starts -->
+    <xsl:variable name="cw" as="xs:decimal" select="$bodysize * 0.8"/>
+    <xsl:variable name="ix" as="xs:decimal" select="$cw div 2"/>
+    <xsl:variable name="itop" as="xs:decimal" select="0 - $bodysize * 0.4"/>
+    <xsl:variable name="ibot" as="xs:decimal" select="$sink"/>
+    <xsl:variable name="serif" as="xs:decimal" select="$bodysize * 0.15"/>
+    <xsl:variable name="fx" as="xs:decimal" select="$cw + $p3gap div 2"/>
+
+    <xsl:variable name="N" as="xs:decimal" select="$bodysize * 1.35"/>
+    <xsl:variable name="S" as="xs:decimal" select="$bodysize * 1.15"/>
+    <xsl:variable name="E" as="xs:decimal"
+                  select="$fx + kb:fa-width($fname, ($d1, $d2), ())"/>
+    <xsl:variable name="W" as="xs:decimal" select="0"/>
+
+    <xsl:variable name="this-g" as="element(svg:g)">
+      <svg:g id="{$ID}">
+        <svg:title>
+          <xsl:apply-templates select="." mode="serialized"/>
+        </svg:title>
+        <xsl:processing-instruction name="kb">
+          <xsl:sequence select="$ID, $N, $S, $E, $W"/>
+        </xsl:processing-instruction>
+        <svg:g>
+          <xsl:sequence select="kb:centred-letter($d1, $ix,
+                                0 - $bodysize * 0.55, $bodysize * 0.85)"/>
+          <!-- the I, with serifs -->
+          <svg:line x1="{$ix}" y1="{$itop}" x2="{$ix}" y2="{$ibot}"
+                    style="stroke-width: {$strokewidth * 2}"/>
+          <svg:line x1="{$ix - $serif}" y1="{$itop}"
+                    x2="{$ix + $serif}" y2="{$itop}"/>
+          <svg:line x1="{$ix - $serif}" y1="{$ibot}"
+                    x2="{$ix + $serif}" y2="{$ibot}"/>
+          <xsl:sequence select="kb:centred-letter($d2, $ix,
+                                $bodysize * 0.95, $bodysize * 0.85)"/>
+          <svg:text transform="translate({$fx + $padding}, {$sink})"
+                    xml:space="preserve"><xsl:sequence
+                    select="kb:fa-tspans($fname, ($d1, $d2), ())"
+                    /></svg:text>
+        </svg:g>
+      </svg:g>
+    </xsl:variable>
+
+    <xsl:sequence select="$this-g"/>
+  </xsl:template>
+
+  <!--................................................................
+      4.4 new-notation:  pass through to the sign
+      -->
+  <xsl:template match="new-notation" as="element(svg:g)+">
+    <xsl:apply-templates select="*"/>
+  </xsl:template>
+
+  <!--................................................................
+      4.5 Definitions
+      -->
+  <!--* Mode equiv-block:  the bracketed equivalence ((formula) ≡ sign),
+      * attached at the left end of the outer bracket, on the vertical
+      * centre line. *-->
+  <xsl:template match="notation-declaration | analytic" mode="equiv-block"
+                as="element(svg:g)+">
+    <xsl:variable name="ID" as="xs:string" select="concat(kb:id(.), '-eq')"/>
+
+    <xsl:variable name="lhs-etal" as="element(svg:g)+">
+      <xsl:apply-templates select="* except (new-notation, equiv-sign)"/>
+    </xsl:variable>
+    <xsl:variable name="rhs-etal" as="element(svg:g)+">
+      <xsl:apply-templates select="new-notation/*"/>
+    </xsl:variable>
+    <xsl:variable name="L" as="xs:string*"
+                  select="tokenize(normalize-space(
+                          $lhs-etal[1]/processing-instruction(kb)), '\s+')"/>
+    <xsl:variable name="R" as="xs:string*"
+                  select="tokenize(normalize-space(
+                          $rhs-etal[1]/processing-instruction(kb)), '\s+')"/>
+    <xsl:variable name="lN" as="xs:decimal" select="xs:decimal($L[2])"/>
+    <xsl:variable name="lS" as="xs:decimal" select="xs:decimal($L[3])"/>
+    <xsl:variable name="lE" as="xs:decimal" select="xs:decimal($L[4])"/>
+    <xsl:variable name="lW" as="xs:decimal" select="xs:decimal($L[5])"/>
+    <xsl:variable name="rN" as="xs:decimal" select="xs:decimal($R[2])"/>
+    <xsl:variable name="rS" as="xs:decimal" select="xs:decimal($R[3])"/>
+    <xsl:variable name="rE" as="xs:decimal" select="xs:decimal($R[4])"/>
+    <xsl:variable name="rW" as="xs:decimal" select="xs:decimal($R[5])"/>
+
+    <!-- Vertical layout:  the defining formula is centred on the
+         centre line; the new sign sits on it. -->
+    <xsl:variable name="lY" as="xs:decimal" select="($lN - $lS) div 2"/>
+    <xsl:variable name="ihalf" as="xs:decimal"
+                  select="($lN + $lS) div 2 + $p3gap"/>
+    <xsl:variable name="ohalf" as="xs:decimal"
+                  select="max(($ihalf, $rN, $rS)) + $p3gap * 1.5"/>
+
+    <!-- Horizontal layout -->
+    <xsl:variable name="xi1" as="xs:decimal" select="$bracketwidth + $p3gap"/>
+    <xsl:variable name="xl" as="xs:decimal"
+                  select="$xi1 + $bracketwidth + $p3gap"/>
+    <xsl:variable name="xi2" as="xs:decimal"
+                  select="$xl + $lW + $lE + $p3gap"/>
+    <xsl:variable name="xeq" as="xs:decimal"
+                  select="$xi2 + $bracketwidth + 2 * $p3gap"/>
+    <xsl:variable name="eqw" as="xs:decimal"
+                  select="$bodysize * 0.85 * kb:textwidth('≡')"/>
+    <xsl:variable name="xr" as="xs:decimal" select="$xeq + $eqw + 2 * $p3gap"/>
+    <xsl:variable name="xo2" as="xs:decimal"
+                  select="$xr + $rW + $rE + $p3gap"/>
+
+    <xsl:variable name="N" as="xs:decimal" select="$ohalf"/>
+    <xsl:variable name="S" as="xs:decimal" select="$ohalf"/>
+    <xsl:variable name="E" as="xs:decimal" select="$xo2 + $bracketwidth"/>
+    <xsl:variable name="W" as="xs:decimal" select="0"/>
+
+    <xsl:variable name="this-g" as="element(svg:g)">
+      <svg:g id="{$ID}">
+        <svg:title>
+          <xsl:apply-templates select="." mode="serialized"/>
+        </svg:title>
+        <xsl:processing-instruction name="kb">
+          <xsl:sequence select="$ID, $N, $S, $E, $W"/>
+        </xsl:processing-instruction>
+        <svg:g>
+          <xsl:sequence select="kb:paren(0, 0 - $ohalf, $ohalf, 'left')"/>
+          <xsl:sequence select="kb:paren($xi1, 0 - $ihalf, $ihalf, 'left')"/>
+          <svg:use xlink:href="#{$L[1]}" transform="translate({$xl}, {$lY})"/>
+          <xsl:sequence select="kb:paren($xi2, 0 - $ihalf, $ihalf, 'right')"/>
+          <svg:text transform="translate({$xeq}, {$sink})">≡</svg:text>
+          <svg:use xlink:href="#{$R[1]}" transform="translate({$xr}, 0)"/>
+          <xsl:sequence select="kb:paren($xo2, 0 - $ohalf, $ohalf, 'right')"/>
+        </svg:g>
+      </svg:g>
+    </xsl:variable>
+
+    <xsl:sequence select="$this-g, $lhs-etal, $rhs-etal"/>
+  </xsl:template>
+
+  <!--* analytic:  a definition used as a premise.  The judgement
+      * stroke comes from the enclosing yes; we add the content stroke
+      * and the bracketed equivalence. *-->
+  <xsl:template match="analytic" as="element(svg:g)+">
+    <xsl:variable name="ID" as="xs:string" select="kb:id(.)"/>
+    <xsl:variable name="block-etal" as="element(svg:g)+">
+      <xsl:apply-templates select="." mode="equiv-block"/>
+    </xsl:variable>
+    <xsl:variable name="B" as="xs:string*"
+                  select="tokenize(normalize-space(
+                          $block-etal[1]/processing-instruction(kb)), '\s+')"/>
+
+    <xsl:variable name="this-g" as="element(svg:g)">
+      <svg:g id="{$ID}">
+        <svg:title>
+          <xsl:apply-templates select="." mode="serialized"/>
+        </svg:title>
+        <xsl:processing-instruction name="kb">
+          <xsl:sequence select="$ID, $B[2], $B[3], $B[4], $opwidth"/>
+        </xsl:processing-instruction>
+        <svg:g>
+          <svg:line x1="0" y1="0" x2="{$opwidth}" y2="0"/>
+          <svg:use xlink:href="#{$B[1]}"
+                   transform="translate({$opwidth}, 0)"/>
+        </svg:g>
+      </svg:g>
+    </xsl:variable>
+
+    <xsl:sequence select="$this-g, $block-etal"/>
+  </xsl:template>
+
+  <!--* notation-declaration:  the definition itself, with the double
+      * judgement stroke (Frege's 'Verdoppelung des Urtheilsstrichs',
+      * p. 56).  At the top of a document it becomes an SVG image, like
+      * a formula. *-->
+  <xsl:template match="/notation-declaration" priority="2">
+    <xsl:call-template name="formula">
+      <xsl:with-param name="defs-override" as="element(svg:g)+">
+        <xsl:apply-templates select="." mode="decl"/>
+      </xsl:with-param>
+    </xsl:call-template>
+  </xsl:template>
+
+  <xsl:template match="notation-declaration" as="element(svg:g)+">
+    <xsl:apply-templates select="." mode="decl"/>
+  </xsl:template>
+
+  <xsl:template match="notation-declaration" mode="decl"
+                as="element(svg:g)+">
+    <xsl:variable name="ID" as="xs:string" select="kb:id(.)"/>
+    <xsl:variable name="block-etal" as="element(svg:g)+">
+      <xsl:apply-templates select="." mode="equiv-block"/>
+    </xsl:variable>
+    <xsl:variable name="B" as="xs:string*"
+                  select="tokenize(normalize-space(
+                          $block-etal[1]/processing-instruction(kb)), '\s+')"/>
+    <!-- ds:  distance between the two judgement strokes -->
+    <xsl:variable name="ds" as="xs:decimal" select="$affstroke * 2"/>
+    <xsl:variable name="stem" as="xs:decimal" select="$ds + $opwidth"/>
+
+    <xsl:variable name="this-g" as="element(svg:g)">
+      <svg:g id="{$ID}">
+        <svg:title>
+          <xsl:apply-templates select="." mode="serialized"/>
+        </svg:title>
+        <xsl:processing-instruction name="kb">
+          <xsl:sequence select="$ID,
+                                max((xs:decimal($B[2]), $lineheight div 2)),
+                                max((xs:decimal($B[3]), $lineheight div 2)),
+                                $B[4], $stem"/>
+        </xsl:processing-instruction>
+        <svg:g>
+          <svg:line x1="0" y1="{0 - $lineheight div 2}"
+                    x2="0" y2="{$lineheight div 2}"
+                    style="stroke-width: {$affstroke}"/>
+          <svg:line x1="{$ds}" y1="{0 - $lineheight div 2}"
+                    x2="{$ds}" y2="{$lineheight div 2}"
+                    style="stroke-width: {$affstroke}"/>
+          <svg:line x1="0" y1="0" x2="{$stem}" y2="0"/>
+          <svg:use xlink:href="#{$B[1]}" transform="translate({$stem}, 0)"/>
+        </svg:g>
+      </svg:g>
+    </xsl:variable>
+
+    <xsl:sequence select="$this-g, $block-etal"/>
+  </xsl:template>
 
   <!--................................................................
       text() 
@@ -1965,6 +2570,86 @@
     <xsl:sequence select="string-join( ('expr ', $ss) )"/>
   </xsl:template>
 
+  <!-- bound variables written as elements (see 3.7) -->
+  <xsl:template match="bound-var" mode="serialized" as="xs:string">
+    <xsl:sequence select="normalize-space(.)"/>
+  </xsl:template>
+
+  <!--................................................................
+      8.x Part III (mode='serialized'):  kB syntax, as in the
+      transcripts, so that titles and alt text read back as written.
+      -->
+  <xsl:template match="notation-declaration" mode="serialized"
+                as="xs:string">
+    <xsl:variable name="lhs" as="xs:string*">
+      <xsl:apply-templates select="* except new-notation" mode="serialized"/>
+    </xsl:variable>
+    <xsl:variable name="rhs" as="xs:string*">
+      <xsl:apply-templates select="new-notation" mode="serialized"/>
+    </xsl:variable>
+    <xsl:sequence select="concat('let us denote: ', string-join($lhs),
+                          ' with the expression: ', string-join($rhs),
+                          if (@n) then concat(' (=', @n, ')') else '')"/>
+  </xsl:template>
+
+  <xsl:template match="analytic" mode="serialized" as="xs:string">
+    <xsl:variable name="lhs" as="xs:string*">
+      <xsl:apply-templates select="* except (new-notation, equiv-sign)"
+                           mode="serialized"/>
+    </xsl:variable>
+    <xsl:variable name="rhs" as="xs:string*">
+      <xsl:apply-templates select="new-notation" mode="serialized"/>
+    </xsl:variable>
+    <xsl:sequence select="concat('(', string-join($lhs), ') ≡ ',
+                          string-join($rhs))"/>
+  </xsl:template>
+
+  <xsl:template match="new-notation" mode="serialized" as="xs:string">
+    <xsl:variable name="ss" as="xs:string*">
+      <xsl:apply-templates select="*" mode="serialized"/>
+    </xsl:variable>
+    <xsl:sequence select="string-join($ss)"/>
+  </xsl:template>
+
+  <xsl:template match="is-inherited" mode="serialized" as="xs:string">
+    <xsl:variable name="prop" as="xs:string*">
+      <xsl:choose>
+        <xsl:when test="property/*">
+          <xsl:apply-templates select="property/*" mode="serialized"/>
+        </xsl:when>
+        <xsl:otherwise>
+          <xsl:sequence select="normalize-space(property)"/>
+        </xsl:otherwise>
+      </xsl:choose>
+    </xsl:variable>
+    <xsl:sequence select="concat('inherited(', string-join($prop), ', ',
+                          normalize-space(function), ', ',
+                          normalize-space(dummy-var[1]), ', ',
+                          normalize-space(dummy-var[2]), ', ',
+                          normalize-space(order-argument), ')')"/>
+  </xsl:template>
+
+  <xsl:template match="follows | follows-or-self" mode="serialized"
+                as="xs:string">
+    <xsl:sequence select="concat(
+                          if (self::follows) then 'follows-in-seq('
+                          else 'follows-or-same(',
+                          string-join((normalize-space(*[1]),
+                                       normalize-space(*[2]),
+                                       normalize-space(function),
+                                       normalize-space(dummy-var[1]),
+                                       normalize-space(dummy-var[2])), ', '),
+                          ')')"/>
+  </xsl:template>
+
+  <xsl:template match="unambiguous" mode="serialized" as="xs:string">
+    <xsl:sequence select="concat('unambiguous(',
+                          string-join((normalize-space(function),
+                                       normalize-space(dummy-var[1]),
+                                       normalize-space(dummy-var[2])), ', '),
+                          ')')"/>
+  </xsl:template>
+
   <!--****************************************************************
       * 9 Functions
       ****************************************************************
@@ -2015,6 +2700,140 @@
         <xsl:sequence select="0"/>
       </xsl:when>
     </xsl:choose>
+  </xsl:function>
+
+  <!-- 9.2a kb:em-size($w, $h):  CSS width and height, in ems of the
+       surrounding text, for an image whose viewBox is $w by $h user
+       units.  $bodysize user units (the body size of the SVG text) make
+       one em, so the formula's text matches the text around it in any
+       reader and at any font size.  (Ems rather than rems:  rems are
+       not supported by some older e-book reading systems, and every
+       formula sits in a block of body-sized text anyway.) -->
+  <xsl:function name="kb:em-size" as="xs:string">
+    <xsl:param name="w" as="xs:decimal"/>
+    <xsl:param name="h" as="xs:decimal"/>
+    <xsl:sequence select="concat('width: ', round($w div $bodysize, 3),
+                          'em; height: ', round($h div $bodysize, 3), 'em;')"/>
+  </xsl:function>
+
+  <!-- 9.3 Helpers for Part III (section 4) -->
+
+  <!-- kb:is-upright($s):  Fraktur letters (bound variables) and digits
+       are set upright; everything else Frege writes in these signs
+       is italic. -->
+  <xsl:function name="kb:is-upright" as="xs:boolean">
+    <xsl:param name="s" as="xs:string"/>
+    <xsl:sequence select="matches($s,
+        '^[&#x1D504;-&#x1D537;&#x1D56C;-&#x1D59F;&#x212D;&#x210C;&#x2111;&#x211C;&#x2128;0-9]+$')"/>
+  </xsl:function>
+
+  <!-- kb:letter-tspan($s):  a tspan for one variable or functor -->
+  <xsl:function name="kb:letter-tspan" as="element(svg:tspan)">
+    <xsl:param name="s" as="xs:string"/>
+    <svg:tspan>
+      <xsl:if test="not(kb:is-upright($s))">
+        <xsl:attribute name="style" select="'font-style: italic;'"/>
+      </xsl:if>
+      <xsl:value-of select="$s"/>
+    </svg:tspan>
+  </xsl:function>
+
+  <!-- kb:centred-letter($s, $x, $y, $size):  a letter centred on x,
+       with its baseline at y -->
+  <xsl:function name="kb:centred-letter" as="element(svg:text)">
+    <xsl:param name="s" as="xs:string"/>
+    <xsl:param name="x" as="xs:decimal"/>
+    <xsl:param name="y" as="xs:decimal"/>
+    <xsl:param name="size" as="xs:decimal"/>
+    <svg:text transform="translate({$x}, {$y})"
+              style="text-anchor: middle; font-size: {$size}px;{
+                     if (kb:is-upright($s)) then ''
+                     else ' font-style: italic;'}">
+      <xsl:value-of select="$s"/>
+    </svg:text>
+  </xsl:function>
+
+  <!-- kb:fa-tspans($functor, $args, $subs):  tspans for a function
+       application such as f(x_gamma, y_beta).  $subs is empty, or
+       holds one subscript per argument.  The baseline shift of a
+       subscript is undone on the tspan that follows it. -->
+  <xsl:function name="kb:fa-tspans" as="element(svg:tspan)+">
+    <xsl:param name="functor" as="xs:string"/>
+    <xsl:param name="args" as="xs:string*"/>
+    <xsl:param name="subs" as="xs:string*"/>
+    <xsl:sequence select="kb:letter-tspan($functor)"/>
+    <svg:tspan>(</svg:tspan>
+    <xsl:for-each select="$args">
+      <xsl:variable name="i" as="xs:integer" select="position()"/>
+      <xsl:if test="$i gt 1">
+        <svg:tspan>
+          <xsl:if test="exists($subs[$i - 1])">
+            <xsl:attribute name="dy" select="0 - $subshift"/>
+          </xsl:if>
+          <xsl:text>,&#x200A;</xsl:text>
+        </svg:tspan>
+      </xsl:if>
+      <xsl:sequence select="kb:letter-tspan(.)"/>
+      <xsl:if test="exists($subs[$i])">
+        <svg:tspan dy="{$subshift}"
+                   style="font-size: {$smallsize}px; font-style: italic;">
+          <xsl:value-of select="$subs[$i]"/>
+        </svg:tspan>
+      </xsl:if>
+    </xsl:for-each>
+    <svg:tspan>
+      <xsl:if test="exists($subs[count($args)])">
+        <xsl:attribute name="dy" select="0 - $subshift"/>
+      </xsl:if>
+      <xsl:text>)</xsl:text>
+    </svg:tspan>
+  </xsl:function>
+
+  <!-- kb:fa-width($functor, $args, $subs):  estimated width of the
+       same, in the units used by kb:textwidth() elsewhere -->
+  <xsl:function name="kb:fa-width" as="xs:decimal">
+    <xsl:param name="functor" as="xs:string"/>
+    <xsl:param name="args" as="xs:string*"/>
+    <xsl:param name="subs" as="xs:string*"/>
+    <xsl:sequence select="$bodysize * 0.85
+                          * kb:textwidth(string-join(($functor, '()', $args,
+                              for $i in 2 to count($args) return ',')))
+                          + $smallsize * 0.85 * kb:textwidth(string-join($subs))
+                          + 2 * $padding"/>
+  </xsl:function>
+
+  <!-- kb:has-content-stroke($e):  is $e the sign of a basic statement
+       inside a formula (and not in a substitution table or a mere
+       mention)? -->
+  <xsl:function name="kb:has-content-stroke" as="xs:boolean">
+    <xsl:param name="e" as="element()"/>
+    <xsl:sequence select="exists($e/parent::leaf[not(parent::given
+                          or parent::mention)])"/>
+  </xsl:function>
+
+  <!-- kb:paren($x, $top, $bottom, $side):  a tall round bracket,
+       drawn as a filled crescent, from $x to $x + $bracketwidth.
+       $side is 'left' for an opening bracket, 'right' for a closing
+       one. -->
+  <xsl:function name="kb:paren" as="element(svg:path)">
+    <xsl:param name="x" as="xs:decimal"/>
+    <xsl:param name="top" as="xs:decimal"/>
+    <xsl:param name="bottom" as="xs:decimal"/>
+    <xsl:param name="side" as="xs:string"/>
+    <xsl:variable name="w" as="xs:decimal" select="$bracketwidth"/>
+    <xsl:variable name="k" as="xs:decimal"
+                  select="min((($bottom - $top) * 0.3, $w * 3))"/>
+    <!-- t:  thickness of the bracket at its middle -->
+    <xsl:variable name="t" as="xs:decimal" select="$strokewidth * 2"/>
+    <!-- xe:  the tips;  xo, xi:  outer and inner edges of the bulge -->
+    <xsl:variable name="xe" as="xs:decimal"
+                  select="if ($side eq 'left') then $x + $w else $x"/>
+    <xsl:variable name="xo" as="xs:decimal"
+                  select="if ($side eq 'left') then $x else $x + $w"/>
+    <xsl:variable name="xi" as="xs:decimal"
+                  select="if ($side eq 'left') then $x + $t else $x + $w - $t"/>
+    <svg:path style="fill: black; stroke-width: {$strokewidth div 2};"
+              d="M {$xe},{$top} C {$xo},{$top + $k} {$xo},{$bottom - $k} {$xe},{$bottom} C {$xi},{$bottom - $k} {$xi},{$top + $k} {$xe},{$top} Z"/>
   </xsl:function>
 
 </xsl:stylesheet>

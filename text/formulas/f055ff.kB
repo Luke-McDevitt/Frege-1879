@@ -17,7 +17,7 @@ we have:
           
           yes f(c) if f(d) 
                    if (c equiv d) 
-                   if (f(c) if f(c) if (d equiv c)) (=56),
+                   if (f(c) if f(d) if (d equiv c)) (=56),
 
           from which via (52 [replacing
               (d with c)

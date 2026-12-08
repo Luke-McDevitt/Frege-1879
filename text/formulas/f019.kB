@@ -6,4 +6,4 @@ we have:
           (c with b if c)]):
           we infer:
           yes a if c if d if (a if b)
-          if (b if c if c) (=19).
+          if (b if c if d) (=19).

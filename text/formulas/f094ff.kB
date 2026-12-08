@@ -22,17 +22,17 @@ we have:
           yes follows-in-seq(x, z, f, gamma, beta)
               if follows-in-seq(x, y, f, gamma, beta)
               if f(y, z)
-              if all FF satisfy
-                     (FF(z) 
+              if (all FF satisfy
+                     (FF(z)
                      if inherited(FF, f, delta, alpha, 1)
                      if all fa satisfy
                      (FF(fa) if f(x, fa)))
-              if follows-in-seq(x, y, f, gamma, beta)
-              if f(y, z) (=94),
+                  if follows-in-seq(x, y, f, gamma, beta)
+                  if f(y, z)) (=94),
           
           from which via (88 [replacing
               (F with FF)
-          ]):
+          ])::
           we infer:
           
           yes follows-in-seq(x, z, f, gamma, beta)

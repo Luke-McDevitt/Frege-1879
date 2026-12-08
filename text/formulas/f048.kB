@@ -6,7 +6,8 @@ we have: (47=)
           from which via (23 [replacing
               (b with a if c)
               (c with a if b)
-              (d with b if not c)]):
+              (d with b if not c)
+              (e with d)]):
           we infer: |p49|
           
           yes a if d if (a if c) if (a if b)

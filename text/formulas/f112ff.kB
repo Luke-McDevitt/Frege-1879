@@ -32,7 +32,7 @@ we have:
           from which via (104 [replacing
               (x with z)
               (z with x)
-          ]):
+          ])::
           we infer:
           
           yes follows-or-same(x, z, f, gamma, beta)

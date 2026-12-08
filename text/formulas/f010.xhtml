@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -53,7 +56,7 @@
       <p>This document shows an inference 
 written out in Frege's ‘concept notation’.  The input was:</p>
       <pre>we have: 
-(8=) yes b if d if e if (b if e if c),
+(8=) yes b if d if e if (b if e if d),
 
 from which via (9
 [replacing: 
@@ -67,10 +70,14 @@ yes a if (b if e if d) if (a if (b if d if e)) (=10)</pre>
          <div class="premise">
             <div class="premise-label">
                <div class="left-label">8</div>
-               <img src="f010_st01.svg" alt="[replacing: (a with b) (b with e) ]"/>
+               <img src="f010_st01.svg"
+                    alt="[replacing: (a with b) (b with e) ]"
+                    style="width: 3.05em; height: 3.7em;"/>
             </div>
             <div class="premise-formula">
-               <img src="f010_01.svg" alt="(8=) yes b if d if e if (b if e if c)"/>
+               <img src="f010_01.svg"
+                    alt="(8=) yes b if d if e if (b if e if d)"
+                    style="width: 6.71em; height: 7.7em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -84,11 +91,13 @@ yes a if (b if e if d) if (a if (b if d if e)) (=10)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f010_st02.svg"
-                    alt="[replacing: (b with b if d if e) (c with b if e if d) ]"/>
+                    alt="[replacing: (b with b if d if e) (c with b if e if d) ]"
+                    style="width: 6.65em; height: 8.5em;"/>
             </div>
             <div class="conclusion-formula">
                <img src="f010_02.svg"
-                    alt="yes a if (b if e if d) if (a if (b if d if e)) (=10)"/>
+                    alt="yes a if (b if e if d) if (a if (b if d if e)) (=10)"
+                    style="width: 8.03em; height: 10.1em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(10.</div>
@@ -97,6 +106,6 @@ yes a if (b if e if d) if (a if (b if d if e)) (=10)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:15:55.130117-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.235-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

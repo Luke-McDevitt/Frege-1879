@@ -33,7 +33,10 @@
                   vertical-align: sub;
               }
               hr.double {
-                  border-top: 5px double black;
+                  border: none;
+                  height: 0.2em;
+                  border-top: 0.1em solid black;
+                  border-bottom: 0.1em solid black;
               }
 
               div.conclusion { display: table-row; }
@@ -68,10 +71,14 @@ yes a if d if b if c if (a if b if c if d) (=17)</pre>
          <div class="premise">
             <div class="premise-label">
                <div class="left-label">8</div>
-               <img src="f017_st01.svg" alt="[replacing: (a with a if b) (b with c) ]"/>
+               <img src="f017_st01.svg"
+                    alt="[replacing: (a with a if b) (b with c) ]"
+                    style="width: 5.45em; height: 4.9em;"/>
             </div>
             <div class="premise-formula">
-               <img src="f017_01.svg" alt="(8=) yes a if b if d if c if (a if b if c if d)"/>
+               <img src="f017_01.svg"
+                    alt="(8=) yes a if b if d if c if (a if b if c if d)"
+                    style="width: 8.03em; height: 10.1em;"/>
             </div>
          </div>
          <div class="inference-step">
@@ -85,11 +92,13 @@ yes a if d if b if c if (a if b if c if d) (=17)</pre>
          <div class="conclusion">
             <div class="premise-subs">
                <img src="f017_st02.svg"
-                    alt="[replacing: (c with d) (d with c) (e with a if b if c if d) ]"/>
+                    alt="[replacing: (c with d) (d with c) (e with a if b if c if d) ]"
+                    style="width: 7.85em; height: 8.5em;"/>
             </div>
             <div class="conclusion-formula">
                <img src="f017_02.svg"
-                    alt="yes a if d if b if c if (a if b if c if d) (=17)"/>
+                    alt="yes a if d if b if c if (a if b if c if d) (=17)"
+                    style="width: 8.03em; height: 10.1em;"/>
             </div>
             <div class="conclusion-label">
                <div class="right-label">(17.</div>
@@ -98,6 +107,6 @@ yes a if d if b if c if (a if b if c if d) (=17)</pre>
       </div>
       <hr/>
       <p>End of demo.</p>
-      <p>Generated 2023-04-27T06:16:02.760319-06:00 by svg-x-kb.xsl.</p>
+      <p>Generated 2026-12-07T23:51:51.358-05:00 by svg-x-kb.xsl.</p>
    </body>
 </html>

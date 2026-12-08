@@ -22,7 +22,7 @@ we have:
               (b with F(y) if inherited(F, f, delta, alpha, 1))
               (c with all fa satisfy (F(fa) if f(x, fa)))
               (d with follows-in-seq(x, y, f, gamma, beta))
-              (e with F(z) if f(y, z) if inherited(F, f, delta, alpha, 1))
+              (a with F(z) if f(y, z) if inherited(F, f, delta, alpha, 1))
           ]):
           we infer:
           
@@ -40,7 +40,7 @@ we have:
           from which via (73 [replacing
               (y with z)
               (x with y)
-          ]):
+          ])::
           we infer:
           
           yes F(z)

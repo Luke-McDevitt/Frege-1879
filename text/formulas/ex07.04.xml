@@ -1,1 +1,1 @@
-<formula><maybe><conditional><consequent><leaf><var>Α</var></leaf></consequent><antecedent><not><leaf><var>Β</var></leaf></not></antecedent></conditional></maybe></formula>
+<formula><yes><conditional><consequent><leaf><var>Α</var></leaf></consequent><antecedent><not><leaf><var>Β</var></leaf></not></antecedent></conditional></yes></formula>

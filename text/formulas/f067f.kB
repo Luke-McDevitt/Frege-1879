@@ -24,5 +24,4 @@ we have:
           we infer:
           
           yes f(c) if b
-                   if b
                    if [(all fa satisfy f(fa)) EQUIV b] (=68).

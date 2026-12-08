@@ -2,7 +2,7 @@ we have:
           (8 [replacing
           (a with b)
           (b with e)] =)
-          yes b if d if e if (b if e if c),
+          yes b if d if e if (b if e if d),
           
           from which via
           (9 [replacing

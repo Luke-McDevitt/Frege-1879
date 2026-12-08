@@ -9,10 +9,10 @@ we have:
           inherited(F, f, delta, alpha, 1)
           
           from which via (52 [replacing
-              (c with all fd satisfy 
-                      (all fa satisfy 
-                      (F(fa) if f(fd, fa))) 
-                      if F(fd))
+              (c with all fd satisfy
+                      ((all fa satisfy
+                      (F(fa) if f(fd, fa)))
+                      if F(fd)))
               (d with inherited(F, f, delta, alpha, 1))
               (f(Gamma) with Gamma)
           ]):

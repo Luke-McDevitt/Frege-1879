@@ -9,7 +9,7 @@ we have:
 
           
           from which via (68 [replacing
-              (a with FF)
+              (fa with FF)
               (f(Gamma) with Gamma(y) 
                              if all fa satisfy 
                                 (Gamma(fa) if f(x, fa))

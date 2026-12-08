@@ -1,6 +1,8 @@
 we have:
           (108=)
           yes follows-or-same(z, v, f, gamma, beta)
+              if f(y, v)
+              if follows-or-same(z, y, f, gamma, beta)
           
           from which via (25 [replacing
               (a with follows-or-same(z, v, f, gamma, beta))

@@ -6,12 +6,19 @@ we have:
               (h(Gamma) with all fa satisfy (Gamma(fa) if f(x, fa)))
               (b with FF)
           ] =)
-          yes a if b if c
+          yes all FF satisfy
+                  (FF(y)
+                  if all fa satisfy (FF(fa) if f(x, fa))
+                  if inherited(FF, f, delta, alpha, 1))
+              if all FF satisfy
+                  (FF(y)
+                  if inherited(FF, f, delta, alpha, 1)
+                  if all fa satisfy (FF(fa) if f(x, fa)))
           
           from which via (90 [replacing
               (c with all FF satisfy 
                              (FF(y) 
-                             if inherited(Gamma, f, delta, alpha, 1)
+                             if inherited(FF, f, delta, alpha, 1)
                              if all fa satisfy (FF(fa) if f(x, fa))))
           ]):
           we infer: |p70|

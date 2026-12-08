@@ -41,7 +41,7 @@ we have:
               (z with v)
           ], 92 [replacing
               (x with z)
-              (z with w)
+              (z with x)
               (y with v)
           ])::
           we infer:
